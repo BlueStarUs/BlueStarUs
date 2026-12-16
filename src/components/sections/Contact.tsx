@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Mail, Phone, MapPin, ArrowRight, CheckCircle2, Loader2, ChevronDown } from "lucide-react";
-import { WhatsAppIcon } from "@/components/ui/Icons";
 import { SITE_CONFIG } from "@/lib/constants";
 import { submitContactForm } from "@/services/api";
 import { trackContactFormSubmission } from "@/lib/analytics";
@@ -113,16 +112,6 @@ export function Contact() {
                     className="hover:text-brand-blue transition-colors"
                   >
                     {SITE_CONFIG.contact.phone}
-                  </a>
-                  <a
-                    href="https://wa.me/14154269444?text=Hi%20Blue%20Stars%2C%20I%20am%20interested%20in%20college%20admissions%20counseling."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[4px] bg-[#25D366] hover:bg-[#20ba5a] text-white text-[11px] font-bold font-heading transition-colors"
-                    title="Chat on WhatsApp"
-                  >
-                    <WhatsAppIcon className="w-3 h-3" />
-                    <span>WhatsApp</span>
                   </a>
                 </div>
               </li>

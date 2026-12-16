@@ -23,7 +23,6 @@ import {
   PinterestIcon,
   LinkedinIcon,
   YoutubeIcon,
-  WhatsAppIcon,
 } from "@/components/ui/Icons";
 import { SITE_CONFIG, HUBSPOT_CONSULTATION_URL } from "@/lib/constants";
 import { submitContactForm } from "@/services/api";
@@ -174,7 +173,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {/* Telephone & WhatsApp Card */}
+                {/* Telephone Card */}
                 <div className="p-4 sm:p-4.5 rounded-[5px] bg-white border border-[#e9e3d8] shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
                   <div className="flex items-center gap-3.5 min-w-0">
                     <div className="w-10 h-10 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] flex items-center justify-center flex-shrink-0 shadow-xs">
@@ -182,7 +181,7 @@ export default function ContactPage() {
                     </div>
                     <div className="min-w-0">
                       <div className="text-[11px] font-bold text-brand-navy/70 uppercase tracking-wider font-heading flex items-center gap-1.5">
-                        <span>Telephone &amp; WhatsApp</span>
+                        <span>Telephone</span>
                         <span className="px-1.5 py-0.2 rounded-[3px] bg-[#f3eee5] text-[#2F9E5C] text-[9.5px] font-extrabold uppercase">
                           Available
                         </span>
@@ -201,7 +200,7 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  {/* Direct Contact Actions: Call & WhatsApp */}
+                  {/* Direct Contact Action: Call */}
                   <div className="flex items-center gap-2 self-start sm:self-auto flex-shrink-0 pt-1 sm:pt-0 border-t sm:border-t-0 border-[#e9e3d8] w-full sm:w-auto justify-end">
                     <a
                       href={`tel:${SITE_CONFIG.contact.phone.replace(/[^0-9+]/g, "")}`}
@@ -210,16 +209,6 @@ export default function ContactPage() {
                     >
                       <Phone className="w-3.5 h-3.5 text-brand-blue" />
                       <span>Call</span>
-                    </a>
-                    <a
-                      href="https://wa.me/14154269444?text=Hi%20Blue%20Stars%2C%20I%20am%20interested%20in%20college%20admissions%20counseling."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[5px] bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold font-heading transition-colors shadow-2xs"
-                      title="Chat on WhatsApp"
-                    >
-                      <WhatsAppIcon className="w-3.5 h-3.5" />
-                      <span>WhatsApp</span>
                     </a>
                   </div>
                 </div>
@@ -416,7 +405,7 @@ export default function ContactPage() {
 
                       <div>
                         <label htmlFor="contact-phone" className="block text-xs font-bold text-brand-navy font-heading uppercase tracking-wider mb-1.5">
-                          Phone / WhatsApp <span className="text-brand-text/60 lowercase font-normal">(optional)</span>
+                          Phone <span className="text-brand-text/60 lowercase font-normal">(optional)</span>
                         </label>
                         <input
                           id="contact-phone"
@@ -424,7 +413,7 @@ export default function ContactPage() {
                           name="phone"
                           value={formData.phone || ""}
                           onChange={handleChange}
-                          placeholder="(415) 000-0000 (Call or WhatsApp)"
+                          placeholder="(415) 000-0000"
                           className="w-full px-3.5 py-2.5 rounded-[5px] border border-[#e9e3d8] bg-[#f5f1ea] text-xs sm:text-sm text-brand-navy placeholder:text-brand-text/50 focus:outline-none focus:ring-2 focus:ring-brand-blue/30 focus:bg-white focus:border-brand-ink transition-all"
                         />
                       </div>
@@ -519,14 +508,14 @@ export default function ContactPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Telephone & WhatsApp */}
+            {/* Telephone */}
             <div className="p-6 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] hover:border-brand-blue/40 hover:shadow-sm transition-all text-center flex flex-col justify-between">
               <div>
                 <div className="w-11 h-11 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] flex items-center justify-center mx-auto mb-3 shadow-xs">
                   <Phone className="w-5 h-5" />
                 </div>
                 <h3 className="font-heading font-bold text-brand-navy text-sm sm:text-base mb-1">
-                  Telephone &amp; WhatsApp
+                  Telephone
                 </h3>
                 <p className="text-[14px] sm:text-[15px] text-brand-text mb-2">
                   Monday – Friday, 9:00 AM – 6:00 PM PST
@@ -547,16 +536,6 @@ export default function ContactPage() {
                 >
                   <Phone className="w-3.5 h-3.5 text-brand-blue" />
                   <span>Call</span>
-                </a>
-                <a
-                  href="https://wa.me/14154269444?text=Hi%20Blue%20Stars%2C%20I%20am%20interested%20in%20college%20admissions%20counseling."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[5px] bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold font-heading transition-colors shadow-2xs"
-                  title="Chat on WhatsApp"
-                >
-                  <WhatsAppIcon className="w-3.5 h-3.5" />
-                  <span>WhatsApp</span>
                 </a>
               </div>
             </div>
