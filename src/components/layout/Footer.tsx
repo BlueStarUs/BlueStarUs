@@ -22,7 +22,6 @@ import {
   PinterestIcon,
   LinkedinIcon,
   YoutubeIcon,
-  WhatsAppIcon,
 } from "@/components/ui/Icons";
 import { FooterNewsletter } from "@/components/ui/FooterNewsletter";
 import { SITE_CONFIG } from "@/lib/constants";
@@ -240,7 +239,7 @@ export function Footer() {
                 </span>
               </a>
 
-              {/* Phone & WhatsApp */}
+              {/* Phone */}
               <div className="w-full bg-[#0a4570]/50 hover:bg-[#0c4e7e]/70 backdrop-blur-md border border-[#1b6d9e]/40 hover:border-[#2a8fd6]/60 rounded-[14px] p-2 pr-3 sm:p-2.5 sm:pr-4 flex items-center justify-between gap-2 transition-all group">
                 <a
                   href={`tel:${SITE_CONFIG.contact.phone.replace(/[^0-9+]/g, "")}`}
@@ -253,16 +252,6 @@ export function Footer() {
                   <span className="text-[14.5px] sm:text-[15.5px] leading-[24px] sm:leading-[26px] font-medium text-white tracking-wide truncate">
                     {SITE_CONFIG.contact.phone}
                   </span>
-                </a>
-                <a
-                  href="https://wa.me/14154269444?text=Hi%20Blue%20Stars%2C%20I%20am%20interested%20in%20college%20admissions%20counseling."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-[#25D366] hover:bg-[#20ba5a] text-white text-[11px] font-bold font-heading transition-colors flex-shrink-0 shadow-xs"
-                  title="Chat on WhatsApp"
-                >
-                  <WhatsAppIcon className="w-3.5 h-3.5" />
-                  <span className="hidden sm:inline">WhatsApp</span>
                 </a>
               </div>
 

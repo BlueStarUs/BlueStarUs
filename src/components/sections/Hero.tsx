@@ -95,7 +95,9 @@ export async function Hero({ customConfig }: HeroProps = {}) {
               className="object-contain object-right-bottom"
             />
           </div>
-          <figcaption className="relative z-10 px-6 sm:px-10 pb-4 pt-2 lg:absolute lg:bottom-5 lg:left-16 xl:left-20 lg:px-0 lg:pb-0 text-[12px] sm:text-[13px] text-[#6b7280] lg:text-white/85 italic font-display text-right lg:text-left">
+          {/* Anchored to the right so the whole caption sits on the blue panel (the panel's left edge
+              curves away, so a left-anchored caption ran onto the ivory background). */}
+          <figcaption className="relative z-10 px-6 sm:px-10 pb-4 pt-2 lg:absolute lg:bottom-5 lg:right-8 xl:right-10 lg:left-auto lg:max-w-[70%] lg:px-0 lg:pb-0 text-[12px] sm:text-[13px] text-[#636973] lg:text-white/90 italic font-display text-right">
             Dr. Amy Morgenstern with Helen Ingerson, Samuel Ortiz &amp; Wai Cheng
           </figcaption>
         </figure>
