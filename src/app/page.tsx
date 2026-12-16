@@ -8,6 +8,7 @@ import { FounderNote } from "@/components/sections/FounderNote";
 import { ResultsWall } from "@/components/sections/ResultsWall";
 import { TeamIntro } from "@/components/sections/TeamIntro";
 import { Services } from "@/components/sections/Services";
+import { StudentJourneys } from "@/components/sections/StudentJourneys";
 import { CoreAreasSection } from "@/components/sections/CoreAreasSection";
 import { Process } from "@/components/sections/Process";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -59,6 +60,7 @@ export default function HomePage() {
         <FounderNote />
         <ResultsWall />
         <Services />
+        <StudentJourneys />
         <TeamIntro />
         <Testimonials />
         <Process />

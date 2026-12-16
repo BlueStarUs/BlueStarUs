@@ -40,12 +40,12 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["Montserrat", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
-        heading: ["Montserrat", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
-        display: ["Fraunces", "Georgia", "'Times New Roman'", "serif"],
-        montserrat: ["Montserrat", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
-        jakarta: ["Montserrat", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
-        inter: ["Montserrat", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
+        sans: ["var(--font-montserrat)"],
+        heading: ["var(--font-montserrat)"],
+        display: ["var(--font-display)"],
+        montserrat: ["var(--font-montserrat)"],
+        jakarta: ["var(--font-montserrat)"],
+        inter: ["var(--font-montserrat)"],
       },
       boxShadow: {
         card: "0 8px 28px rgba(2, 82, 105, 0.08)",

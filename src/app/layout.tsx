@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/constants";
 import { GA_TRACKING_ID } from "@/lib/analytics";
@@ -7,6 +8,28 @@ import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import { ChatBot } from "@/components/ui/ChatBot";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/seo/JsonLd";
+
+// Fonts are served from this site (preloaded, no render-blocking request to Google Fonts).
+// Same families and axes as before: Fraunces with optical size + weight, Montserrat weight.
+const fraunces = localFont({
+  src: [
+    { path: "./fonts/fraunces-latin-opsz-normal.woff2", style: "normal", weight: "100 900" },
+    { path: "./fonts/fraunces-latin-opsz-italic.woff2", style: "italic", weight: "100 900" },
+  ],
+  variable: "--font-fraunces-local",
+  display: "swap",
+  fallback: ["Georgia", "Times New Roman", "serif"],
+});
+
+const montserrat = localFont({
+  src: [
+    { path: "./fonts/montserrat-latin-wght-normal.woff2", style: "normal", weight: "100 900" },
+    { path: "./fonts/montserrat-latin-wght-italic.woff2", style: "italic", weight: "100 900" },
+  ],
+  variable: "--font-montserrat-local",
+  display: "swap",
+  fallback: ["system-ui", "Segoe UI", "Roboto", "sans-serif"],
+});
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -80,14 +103,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${fraunces.variable} ${montserrat.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap"
-          rel="stylesheet"
-        />
         <OrganizationJsonLd />
         <WebSiteJsonLd />
       </head>
