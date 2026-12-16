@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
@@ -186,20 +185,9 @@ export function ServicesProgramsGrid() {
                   </h3>
 
                   {/* Description */}
-                  <p className="text-[14.5px] sm:text-[15.5px] leading-[23px] sm:leading-[25px] text-brand-text font-sans mb-4 min-h-[58px]">
+                  <p className="text-[14.5px] sm:text-[15.5px] leading-[23px] sm:leading-[25px] text-brand-text font-sans mb-6">
                     {item.description}
                   </p>
-
-                  {/* Program Image (From public/images/services) with smooth scale */}
-                  <div className="relative w-full aspect-[16/9] rounded-[5px] overflow-hidden mb-4 border border-[#e9e3d8] bg-[#f5f1ea] shadow-2xs">
-                    <Image
-                      src={item.image}
-                      alt={item.title}
-                      fill
-                      className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    />
-                  </div>
                 </div>
 
                 {/* View Details Action Button with Hover Micro-Interaction */}

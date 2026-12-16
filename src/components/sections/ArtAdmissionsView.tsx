@@ -7,8 +7,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Sparkles,
-  Award,
-  Star,
   Quote,
 } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
@@ -263,7 +261,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.2 }}
-            className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-14 xl:gap-16 items-center"
+            className="max-w-[820px]"
           >
             {/* Left Narrative */}
             <div>
@@ -320,25 +318,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               </div>
             </div>
 
-            {/* Right Image Container */}
-            <div className="relative rounded-[5px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] group aspect-[4/3] bg-[#f5f1ea]">
-              <Image
-                src="/images/services/others_images/Dream_art_Programs.png"
-                alt="Student developing art portfolio for dream college admissions"
-                fill
-                sizes="(max-width: 1024px) 100vw, 600px"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A3D6B]/50 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[5px] bg-white/90 backdrop-blur-md border border-white/40">
-                <span className="block text-xs font-bold text-brand-navy font-heading">
-                  Dream College Art Portfolio Mentorship
-                </span>
-                <span className="block text-[11px] text-brand-text font-sans">
-                  Structured studio guidance that turns creative ideas into admissions offers.
-                </span>
-              </div>
-            </div>
+            
           </motion.div>
         </div>
       </section>
@@ -351,27 +331,9 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.2 }}
-            className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-14 xl:gap-16 items-center"
+            className="max-w-[820px]"
           >
-            {/* Left Image Container */}
-            <div className="relative rounded-[5px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] group aspect-[4/3] bg-[#f5f1ea] order-2 lg:order-1">
-              <Image
-                src="/images/services/others_images/Early_art_Development.png"
-                alt="Early high school art development and sketchbook mentorship"
-                fill
-                sizes="(max-width: 1024px) 100vw, 600px"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A3D6B]/50 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[5px] bg-white/90 backdrop-blur-md border border-white/40">
-                <span className="block text-xs font-bold text-brand-navy font-heading">
-                  Early Artistic Profile Cultivation
-                </span>
-                <span className="block text-[11px] text-brand-text font-sans">
-                  From 8th–10th grade sketches to polished 12th-grade SlideRoom portfolios.
-                </span>
-              </div>
-            </div>
+            
 
             {/* Right Narrative */}
             <div className="order-1 lg:order-2">
@@ -524,14 +486,8 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
         <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-6 sm:p-10 shadow-[0_1px_3px_rgba(18,48,90,0.05)] relative overflow-hidden">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6 pb-4 border-b border-[#e9e3d8]">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] text-xs font-bold font-heading">
-                <Award className="w-3.5 h-3.5" />
+              <div className="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-brand-ink/80">
                 <span>Admitted to Dream School: Rhode Island School of Design (RISD)</span>
-              </div>
-              <div className="flex items-center gap-1" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#f59e0b] text-[#f59e0b]" />
-                ))}
               </div>
             </div>
 

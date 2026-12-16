@@ -13,8 +13,8 @@ import {
   FilterX,
 } from "lucide-react";
 import { BlogPost } from "@/types";
-import { BLOG_CATEGORIES, findBlogCategory, getDefaultBlogImage } from "@/lib/blogs-data";
-import { BlogImageWithFallback } from "@/components/ui/BlogImageWithFallback";
+import { BLOG_CATEGORIES, findBlogCategory } from "@/lib/blogs-data";
+import { TextCover } from "@/components/ui/TextCover";
 import { Constellation } from "@/components/ui/Constellation";
 import { trackBlogSearch, trackSearchResultClick } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
@@ -305,24 +305,8 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
             <div className="group relative rounded-[22px] bg-white border border-[#ece6db] overflow-hidden shadow-[0_14px_44px_rgba(18,48,90,0.08)] hover:shadow-[0_24px_60px_rgba(18,48,90,0.14)] transition-shadow duration-300">
               <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
                 {/* Image side */}
-                <div className="lg:col-span-6 relative min-h-[260px] sm:min-h-[340px] lg:min-h-[400px] overflow-hidden bg-brand-sky">
-                  <BlogImageWithFallback
-                    src={featuredPost.coverImage || getDefaultBlogImage(featuredPost.category, featuredPost.title)}
-                    fallbackSrc={getDefaultBlogImage(featuredPost.category, featuredPost.title)}
-                    alt={featuredPost.title}
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent lg:hidden" />
-                  
-                  {/* Floating Badge */}
-                  <div className="absolute top-4 left-4 z-10">
-                    <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.16em] font-sans bg-white/95 text-brand-ink shadow-md backdrop-blur-sm">
-                      <span>Featured</span>
-                    </span>
-                  </div>
+                <div className="lg:col-span-6 relative min-h-[220px] sm:min-h-[280px] lg:min-h-[380px] overflow-hidden">
+                  <TextCover label={featuredPost.category} kicker="Featured article" size="lg" />
                 </div>
 
                 {/* Content side */}
@@ -425,10 +409,6 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
           <div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 lg:gap-8">
               {currentGridPosts.map((post) => {
-                const coverImage =
-                  post.coverImage || getDefaultBlogImage(post.category, post.title);
-                const fallbackImage = getDefaultBlogImage(post.category, post.title);
-
                 return (
                   <article
                     key={post.slug}
@@ -442,21 +422,9 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                           trackSearchResultClick(post.slug, post.title, debouncedQuery);
                         }
                       }}
-                      className="relative block aspect-[16/10] overflow-hidden bg-brand-sky flex-shrink-0"
+                      className="relative block aspect-[16/9] overflow-hidden flex-shrink-0"
                     >
-                      <BlogImageWithFallback
-                        src={coverImage}
-                        fallbackSrc={fallbackImage}
-                        alt={post.title}
-                        fill
-                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                      <div className="absolute top-3 left-3 z-10">
-                        <span className="px-3 py-1 rounded-full text-[10.5px] font-semibold uppercase tracking-[0.14em] font-sans bg-white/95 text-brand-ink shadow-xs backdrop-blur-xs">
-                          {post.category}
-                        </span>
-                      </div>
+                      <TextCover label={post.category} kicker="Blue Stars Journal" />
                     </Link>
 
                     {/* Content Section */}

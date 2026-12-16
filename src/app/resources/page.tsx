@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   Play,
 } from "lucide-react";
+import { TextCover } from "@/components/ui/TextCover";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 import { ServiceFAQAccordion } from "@/components/sections/ServiceFAQAccordion";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
@@ -296,22 +297,8 @@ export default function ResourcesPage() {
                 className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/30 transition-all duration-300 overflow-hidden flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
-                    <Image
-                      src={guide.coverImage}
-                      alt={guide.title}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-                    <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
-                      <span>{guide.category}</span>
-                    </div>
-                    <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-xs font-semibold">
-                      <span>{guide.pages} Pages</span>
-                      <span>Free PDF Guide</span>
-                    </div>
+                  <div className="relative aspect-[16/9] w-full overflow-hidden">
+                    <TextCover label={guide.category} kicker={`Free guide · ${guide.pages} pages`} />
                   </div>
 
                   <div className="p-6">

@@ -595,12 +595,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 >
                   <Quote className="w-8 h-8 text-[#b9dbf7] mb-3" />
 
-                  {/* 5 Stars */}
-                  <div className="flex items-center gap-1 mb-3 text-[#f59e0b]">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-current" />
-                    ))}
-                  </div>
 
                   <p className="text-[15px] sm:text-[16px] leading-[24px] sm:leading-[26px] text-brand-text font-sans italic mb-6">
                     &ldquo;{t.quote}&rdquo;
@@ -615,9 +609,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                         {t.role}
                       </p>
                     </div>
-                    <span className="px-2.5 py-1 rounded-[4px] bg-[#f3eee5] text-[#2F9E5C] text-[11px] font-bold font-heading">
-                      Verified Admit
-                    </span>
                   </div>
                 </div>
               ))}

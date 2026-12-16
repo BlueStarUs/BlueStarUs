@@ -16,12 +16,12 @@ import {
   BookOpen,
   ArrowLeft,
   User,
-  Compass,
   FileText,
 } from "lucide-react";
 import { CTA } from "@/components/sections/CTA";
 import { BlogShareButtons } from "@/components/ui/BlogShareButtons";
 import { BlogImageWithFallback } from "@/components/ui/BlogImageWithFallback";
+import { TextCover } from "@/components/ui/TextCover";
 import { BrandStar } from "@/components/ui/Icons";
 import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import {
@@ -894,9 +894,6 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {relatedPosts.map((related) => {
-                const relatedFallback = getDefaultBlogImage(related.category, related.title);
-                const relatedCover = related.coverImage || relatedFallback;
-
                 return (
                   <article
                     key={related.slug}
@@ -905,21 +902,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
                     <div>
                       <Link
                         href={`/blogs/${related.slug}`}
-                        className="relative block w-full h-[170px] overflow-hidden bg-brand-sky"
+                        className="relative block w-full h-[150px] overflow-hidden"
                       >
-                        <BlogImageWithFallback
-                          src={relatedCover}
-                          fallbackSrc={relatedFallback}
-                          alt={related.title}
-                          fill
-                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px"
-                          className="object-cover transition-transform duration-500 group-hover:scale-105"
-                        />
-                        <div className="absolute top-3 left-3 z-10">
-                          <span className="px-2 py-0.5 rounded-[5px] text-[10px] font-bold uppercase tracking-wider font-heading bg-brand-sky text-brand-blue shadow-xs">
-                            {related.category}
-                          </span>
-                        </div>
+                        <TextCover label={related.category} kicker="Blue Stars Journal" size="sm" />
                       </Link>
 
                     <div className="p-5">

@@ -47,21 +47,7 @@ interface EssayGuidanceViewProps {
   service: ServiceDetail;
 }
 
-// 4 Images for Core Pillars (What We Focus On)
-const ESSAY_PILLAR_IMAGES = [
-  "/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png",
-  "/images/services/essay-guidance/Common_App_Personal_Statement_Architecture.png",
-  "/images/services/essay-guidance/Supplemental_Essays_Why_Us_Mastery.png",
-  "/images/services/essay-guidance/Multi_Tier_Editorial_Senior_Review.png",
-];
 
-// 4 Images for Methodology (How We Guide You Step-by-Step)
-const ESSAY_STEP_IMAGES = [
-  "/images/services/essay-guidance/step_images/Discovery_Socratic_Brainstorming.png",
-  "/images/services/essay-guidance/step_images/Structural_Outlining_Narrative_Arc.png",
-  "/images/services/essay-guidance/step_images/Iterative_Drafting_Developmental_Feedback.png",
-  "/images/services/essay-guidance/step_images/Senior_Editorial_Polish_Final_Sign_Off.png",
-];
 
 // Motion Variants for Scroll Down and Scroll Up Re-triggering
 const fadeUpVariants: Variants = {
@@ -312,8 +298,6 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
             className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7 lg:gap-8 items-stretch"
           >
             {service.pillars.map((pillar, idx) => {
-              const imageSrc =
-                ESSAY_PILLAR_IMAGES[idx] || ESSAY_PILLAR_IMAGES[0];
 
               return (
                 <motion.div
@@ -354,17 +338,6 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
                         {pillar.description}
                       </p>
 
-                      {/* Compact Responsive Pillar Image from essay-guidance folder */}
-                      <div className="relative w-full h-[170px] sm:h-[200px] rounded-[6px] overflow-hidden mb-4 border border-[#e9e3d8] bg-[#f5f1ea] shadow-2xs group-hover:shadow-xs transition-shadow">
-                        <Image
-                          src={imageSrc}
-                          alt={pillar.title}
-                          fill
-                          className="object-cover object-top group-hover:scale-104 transition-transform duration-500 ease-out"
-                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
-                      </div>
                     </div>
 
                     {/* Highlights List */}
@@ -422,8 +395,6 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-7 items-stretch"
           >
             {service.methodology.map((step, sIdx) => {
-              const stepImageSrc =
-                ESSAY_STEP_IMAGES[sIdx] || ESSAY_STEP_IMAGES[0];
 
               return (
                 <motion.div
@@ -446,16 +417,6 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
                     </p>
                   </div>
 
-                  {/* Step Image from step_images folder */}
-                  <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                    <Image
-                      src={stepImageSrc}
-                      alt={step.title}
-                      fill
-                      className="object-cover object-right group-hover:scale-104 transition-transform duration-500 ease-out"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                    />
-                  </div>
                 </motion.div>
               );
             })}

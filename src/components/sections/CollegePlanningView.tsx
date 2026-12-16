@@ -48,13 +48,6 @@ interface CollegePlanningViewProps {
   service: ServiceDetail;
 }
 
-// 4 Images from public/images/services/college-planning
-const COLLEGE_PLANNING_PILLAR_IMAGES = [
-  "/images/services/college-planning/Academic_Coursework_Curriculum_Mapping.png",
-  "/images/services/college-planning/Extracurricular_Leadership_Positioning.png",
-  "/images/services/college-planning/Summer_Enrichment_Internship_Strategy.png",
-  "/images/services/college-planning/Standardized_Testing_Strategy.png",
-];
 
 // Motion Variants for Scroll Down and Scroll Up Re-triggering
 const fadeUpVariants: Variants = {
@@ -305,9 +298,6 @@ export function CollegePlanningView({ service }: CollegePlanningViewProps) {
             className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7 lg:gap-8 items-stretch"
           >
             {service.pillars.map((pillar, idx) => {
-              const imageSrc =
-                COLLEGE_PLANNING_PILLAR_IMAGES[idx] ||
-                COLLEGE_PLANNING_PILLAR_IMAGES[0];
 
               return (
                 <motion.div
@@ -347,18 +337,6 @@ export function CollegePlanningView({ service }: CollegePlanningViewProps) {
                       <p className="text-[15px] sm:text-[16px] leading-[23px] sm:leading-[26px] text-brand-text font-sans mb-4">
                         {pillar.description}
                       </p>
-
-                      {/* Pillar Image from public/images/services/college-planning */}
-                      <div className="relative w-full aspect-[16/8] sm:aspect-[16/6] rounded-[6px] overflow-hidden mb-5 border border-[#e9e3d8] bg-[#f5f1ea] shadow-2xs group-hover:shadow-xs transition-shadow">
-                        <Image
-                          src={imageSrc}
-                          alt={pillar.title}
-                          fill
-                          className="object-cover object-top transition-transform duration-500 ease-out"
-                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
-                      </div>
                     </div>
 
                     {/* Highlights List */}
