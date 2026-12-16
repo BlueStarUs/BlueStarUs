@@ -6,12 +6,7 @@ import Link from "next/link";
 import {
   Download,
   CheckCircle2,
-  Sparkles,
-  BookOpen,
   ArrowRight,
-  ShieldCheck,
-  FileText,
-  Star,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -82,26 +77,24 @@ export function FreeWorkbookSection({ className }: { className?: string }) {
     <section
       id="free-workbook"
       className={cn(
-        "relative w-full py-12 sm:py-16 lg:py-20 bg-white border-y border-[#e9e3d8] overflow-hidden",
+        "relative w-full py-20 sm:py-24 bg-white border-y border-[#e9e3d8]",
         className
       )}
     >
       {/* Decorative Background Lighting */}
 
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="mx-auto max-w-[1160px] px-6 sm:px-10 relative z-10">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#f5f1ea] text-brand-blue text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
-            <span>FREE ADMISSIONS WORKBOOK</span>
-          </div>
-
-          <h2 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[38px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[44px] mb-3">
-            Free Workbook for Students: College Planning Foundations
+        <div className="max-w-[640px] mb-12">
+          <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
+            Free workbook
+          </p>
+          <h2 className="text-[32px] sm:text-[40px] leading-[1.12] text-brand-ink mb-5">
+            College Planning Foundations
           </h2>
-
-          <p className="text-[14.5px] sm:text-[16px] leading-[23px] sm:leading-[26px] text-brand-text font-sans">
-            Start today! Go through these strategic exercises designed by Dr. Amy Morgenstern to sketch out your plans for all four years of high school and build a profile that stands out to top colleges.
+          <p className="text-[16px] leading-[1.7] text-[#5b6472]">
+            The exercises Dr. Morgenstern designed for our own one-on-one work: self-reflection, activity planning
+            and early essay thinking, to help your student sketch all four years of high school.
           </p>
         </div>
 
@@ -127,37 +120,27 @@ export function FreeWorkbookSection({ className }: { className?: string }) {
 
               {/* Overview Narrative */}
               <div>
-                <span className="inline-block text-xs font-bold text-[#2F9E5C] uppercase tracking-wider font-heading mb-1.5">
-                  &bull; 100% Free &bull; Instant Access
+                <span className="block text-[11.5px] font-semibold tracking-[0.16em] uppercase text-[#636973] mb-2">
+                  Free PDF
                 </span>
-                <h3 className="text-xl sm:text-[22px] font-extrabold text-brand-navy font-heading leading-snug mb-2">
+                <h3 className="font-display !font-medium text-[22px] !text-brand-ink leading-snug mb-2">
                   Blue Stars College Planning Foundations Workbook
                 </h3>
                 <p className="text-[14.5px] sm:text-[16px] leading-[23px] sm:leading-[26px] text-brand-text font-sans mb-4">
                   This comprehensive workbook walks college-bound teens through essential self-reflection, activity planning, and essay exploration exercises used in our signature 1-on-1 counseling programs.
                 </p>
-
-                <div className="flex items-center gap-2 text-xs sm:text-[13px] font-semibold text-brand-navy">
-                  <div className="flex items-center gap-0.5" aria-hidden="true">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-[#f59e0b] text-[#f59e0b]" />
-                    ))}
-                  </div>
-                  <span>Guided by 16+ Years of Admissions Experience</span>
-                </div>
               </div>
             </div>
 
             {/* 5 Strategic Exercises List */}
-            <div className="space-y-3 mb-6 bg-white p-5 rounded-[5px] border border-[#e9e3d8] shadow-xs">
-              <h4 className="text-[15px] sm:text-[18px] font-bold text-brand-navy font-heading flex items-center gap-2 mb-4">
-                <BookOpen className="w-4 h-4 text-brand-blue" />
-                <span>What&apos;s Inside This 4-Year Strategic Toolkit:</span>
+            <div className="space-y-3 mb-6 border-t border-[#ece6db] pt-6">
+              <h4 className="text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-4">
+                What&apos;s inside
               </h4>
               <ul className="space-y-2">
                 {WORKBOOK_EXERCISES.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 text-[14.5px] sm:text-[16px] leading-[23px] sm:leading-[26px] text-brand-text font-sans">
-                    <CheckCircle2 className="w-4 h-4 text-[#2F9E5C] flex-shrink-0 mt-0.5" />
+                    <span className="mt-[0.75em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -166,7 +149,6 @@ export function FreeWorkbookSection({ className }: { className?: string }) {
 
             {/* Direct Instant Download Fallback Link */}
             <div className="flex items-center gap-3 text-xs sm:text-[13px] text-brand-text font-sans">
-              <ShieldCheck className="w-4 h-4 text-brand-blue flex-shrink-0" />
               <span>
                 Need immediate access? You can also{" "}
                 <a

@@ -2,7 +2,12 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { Mail, Phone, MapPin, ArrowRight, CheckCircle2, Loader2, ChevronDown } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  Loader2,
+  ChevronDown,
+} from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 import { submitContactForm } from "@/services/api";
 import { trackContactFormSubmission } from "@/lib/analytics";
@@ -55,107 +60,57 @@ export function Contact() {
 
   return (
     <section
-      className="relative w-full py-12 sm:py-14 lg:py-18 bg-white overflow-hidden"
+      className="relative w-full py-20 sm:py-24 bg-white"
       id="contact"
     >
-      {/* Decorative Organic Wave Shapes in Background (Matching Services & Process) */}
-
-      {/* 1360px Max Width Container */}
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_1fr] gap-8 lg:gap-6 xl:gap-8 items-center">
-          {/* Left Column: Info & Contact Details */}
-          <div className="flex flex-col items-start text-left z-20">
-            {/* Pill Kicker with flanking line */}
-            <div className="flex items-center gap-3 mb-1.5.5">
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                GET IN TOUCH
-              </span>
-              <span className="w-10 sm:w-14 h-[1.5px] bg-brand-navy/30 rounded-full" aria-hidden="true" />
-            </div>
-
-            {/* Main Heading with Signature Curved Arc Highlight */}
-            <div className="relative inline-block mb-1.5.5">
-              <h2 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[38px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[44px]">
-                Let&apos;s Discuss<br />
-                <span className="text-brand-blue relative inline-block">
-                  Your College Goals
-                </span>
-              </h2>
-            </div>
-
-            {/* Description */}
-            <p className="text-[15px] sm:text-[16px] leading-[24px] sm:leading-[26px] text-brand-text mb-6 sm:mb-7 max-w-[340px] font-sans mt-1">
-              Have questions or want to learn more? Fill out the form and we&apos;ll get back to you soon.
+      <div className="mx-auto max-w-[1160px] px-6 sm:px-10">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.05fr] gap-12 lg:gap-20 items-start">
+          {/* Left: a short, personal invitation and the plain contact details */}
+          <div>
+            <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
+              Get in touch
+            </p>
+            <h2 className="text-[32px] sm:text-[40px] leading-[1.12] text-brand-ink mb-5">
+              Tell us about your student.
+            </h2>
+            <p className="text-[16px] leading-[1.7] text-[#5b6472] max-w-[440px] mb-10">
+              Write to us with a question, or a little about your student and where you are in the process. A member
+              of our team will reply personally.
             </p>
 
-            {/* Contact Details List with Squircle Icon Badges */}
-            <ul className="space-y-4 sm:space-y-6">
-              <li className="flex items-center gap-3 text-[15px] sm:text-[16px] text-brand-navy font-bold font-heading">
-                <span className="w-9 h-9 rounded-[12px] bg-[#f5f1ea] grid place-items-center flex-shrink-0 text-brand-blue shadow-xs">
-                  <Mail className="w-4 h-4" />
-                </span>
-                <a
-                  href={`mailto:${SITE_CONFIG.contact.email}`}
-                  className="hover:text-brand-blue transition-colors"
-                >
-                  {SITE_CONFIG.contact.email}
-                </a>
-              </li>
-
-              <li className="flex items-center gap-3 text-[15px] sm:text-[16px] text-brand-navy font-bold font-heading">
-                <span className="w-9 h-9 rounded-[12px] bg-[#f3eee5] grid place-items-center flex-shrink-0 text-[#2F9E5C] shadow-xs">
-                  <Phone className="w-4 h-4" />
-                </span>
-                <div className="flex items-center gap-2.5 flex-wrap">
+            <dl className="space-y-6 border-t border-[#ece6db] pt-8">
+              <div>
+                <dt className="text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-1">Email</dt>
+                <dd>
+                  <a
+                    href={`mailto:${SITE_CONFIG.contact.email}`}
+                    className="font-display text-[22px] text-brand-ink hover:text-brand-blue transition-colors"
+                  >
+                    {SITE_CONFIG.contact.email}
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-1">Telephone</dt>
+                <dd>
                   <a
                     href={`tel:${SITE_CONFIG.contact.phone.replace(/[^0-9+]/g, "")}`}
-                    className="hover:text-brand-blue transition-colors"
+                    className="font-display text-[22px] text-brand-ink hover:text-brand-blue transition-colors"
                   >
                     {SITE_CONFIG.contact.phone}
                   </a>
-                </div>
-              </li>
-
-              <li className="flex items-center gap-3 text-[15px] sm:text-[16px] text-brand-navy font-bold font-heading">
-                <span className="w-9 h-9 rounded-[12px] bg-[#f3eee5] grid place-items-center flex-shrink-0 text-[#2F9E5C] shadow-xs">
-                  <MapPin className="w-4 h-4" />
-                </span>
-                <span>{SITE_CONFIG.contact.address}</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Center Column: Family Advising Photograph */}
-          <div className="relative w-full aspect-[4/3] sm:aspect-[17/10] lg:aspect-[1.15/1] rounded-[16px] overflow-hidden shadow-[0_1px_3px_rgba(18,48,90,0.05)] flex items-center justify-center">
-            {/* Desktop Left Soft Fade Mask */}
-            <div
-              className="hidden lg:block absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-white via-white/40 to-transparent z-10 pointer-events-none"
-              aria-hidden="true"
-            />
-
-            <div className="relative w-full h-full min-h-[260px] sm:min-h-[300px] lg:min-h-[360px]">
-              <Image
-                src="/images/teams/blue-stars-team-montage.webp"
-                alt="Dr. Amy Morgenstern with Blue Stars counselors Helen Ingerson, Samuel Ortiz and Wai Cheng"
-                fill
-                priority
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 480px"
-                className="object-contain object-bottom"
-              />
-            </div>
-
-            {/* Desktop Right Soft Fade Mask */}
-            <div
-              className="hidden lg:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-white via-white/40 to-transparent z-10 pointer-events-none"
-              aria-hidden="true"
-            />
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-1">Office</dt>
+                <dd className="font-display text-[22px] text-brand-ink">San Francisco, California</dd>
+              </div>
+            </dl>
           </div>
 
           {/* Right Column: Modern Elevated Form Card */}
-          <div className="bg-white rounded-[15px] shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] p-6 sm:p-7 relative z-20 overflow-hidden">
-            <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy mb-4 font-heading tracking-tight relative z-10 mb-6">
-              Send Us a Message
-            </h3>
+          <div className="bg-white rounded-[10px] border border-[#e9e3d8] p-6 sm:p-8 relative">
+            <h3 className="font-display !font-medium text-[22px] !text-brand-ink mb-6">Send us a message</h3>
 
             <form onSubmit={handleSubmit} className="space-y-3.5 relative z-10">
               {/* Full Name */}

@@ -116,7 +116,7 @@ export function Footer() {
 
             {/* Description */}
             <p className="text-[14.5px] sm:text-[16px] leading-[23px] sm:leading-[26px] text-[#d0e6f7] max-w-[340px] font-sans mb-6">
-              Personalized college admissions consulting to help you achieve your academic goals and build a brighter future.
+              Boutique college counseling in San Francisco, led by Dr. Amy Morgenstern since 2010.
             </p>
 
             <BrandTagline className="mb-6 max-w-[340px] text-[#9ed5ff]" />

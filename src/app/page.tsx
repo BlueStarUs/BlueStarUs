@@ -9,12 +9,9 @@ import { ResultsWall } from "@/components/sections/ResultsWall";
 import { TeamIntro } from "@/components/sections/TeamIntro";
 import { Services } from "@/components/sections/Services";
 import { StudentJourneys } from "@/components/sections/StudentJourneys";
-import { CoreAreasSection } from "@/components/sections/CoreAreasSection";
 import { Process } from "@/components/sections/Process";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FreeWorkbookSection } from "@/components/sections/FreeWorkbookSection";
-import { Resources } from "@/components/sections/Resources";
-import { CTA } from "@/components/sections/CTA";
 import { FAQ } from "@/components/sections/FAQ";
 import { Contact } from "@/components/sections/Contact";
 
@@ -64,10 +61,7 @@ export default function HomePage() {
         <TeamIntro />
         <Testimonials />
         <Process />
-        <CoreAreasSection />
         <FreeWorkbookSection />
-        <Resources />
-        <CTA />
         <FAQ />
         <Contact />
       </main>
