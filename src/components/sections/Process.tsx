@@ -1,58 +1,36 @@
-"use client";
-
 import React from "react";
-import { Calendar, Compass, Award, GraduationCap } from "lucide-react";
-import { HUBSPOT_CONSULTATION_URL } from "@/lib/constants";
 
 interface ProcessStepItem {
-  step: string;
   stepNumber: string;
   title: string;
   description: string;
-  icon: React.ComponentType<{ className?: string }>;
-  accent: "blue" | "green";
-  ctaText?: string;
-  ctaHref?: string;
 }
 
+// Written in the practice's own calm, first-person voice (brief: "Tone").
 const GET_STARTED_STEPS: ProcessStepItem[] = [
   {
-    step: "Step 1",
     stepNumber: "01",
-    title: "Initial Consultation",
+    title: "A first conversation",
     description:
-      "Let’s get together to discuss your teen's background, ambitions, and family goals. Meet one of our expert counselors and get to know our philosophy. If there is strong mutual fit, we schedule the next step: a comprehensive 75-minute Strategy Consultation.",
-    icon: Calendar,
-    accent: "blue",
-    ctaText: "Book Your Initial Consultation",
-    ctaHref: HUBSPOT_CONSULTATION_URL,
+      "You tell us about your student: their interests, their school, what worries you and what you hope for. We explain how we work, and together we decide whether we are the right fit.",
   },
   {
-    step: "Step 2",
     stepNumber: "02",
-    title: "75-Minute In-Depth Strategy Consultation",
+    title: "A 75-minute Strategy Consultation",
     description:
-      "Following your Initial Consultation, we meet for an in-depth 75-minute diagnostic Strategy Consultation. Our lead counselor evaluates transcripts, extracurricular themes, and target colleges to create an actionable, bespoke admissions roadmap.",
-    icon: Compass,
-    accent: "green",
+      "If we are, our lead counselor spends 75 minutes with your family reviewing transcripts, activities and early college ideas, and sketches a plan around who your student already is.",
   },
   {
-    step: "Step 3",
     stepNumber: "03",
-    title: "Solidify success. The future awaits great people",
+    title: "One counselor, start to finish",
     description:
-      "Once you accept the proposal, we’ll celebrate our partnership and get started working with a designated counselor just for you and your teen.",
-    icon: Award,
-    accent: "blue",
+      "Your family works with one dedicated counselor, often from 8th grade through the final decision, with regular one-on-one check-ins along the way.",
   },
   {
-    step: "Step 4",
     stepNumber: "04",
-    title: "Strategic & aligned for successful admissions applications",
+    title: "Growth first, then applications",
     description:
-      "Support. Skills development. Confidence. Self-reliance. Personal development leads the way to a desired college and becoming the leader the world needs your child to be.",
-    icon: GraduationCap,
-    accent: "green",
+      "Courses, summers and projects build real confidence. When applications arrive, the same counselor guides the college list, essays and deadlines, and your student writes in their own voice.",
   },
 ];
 

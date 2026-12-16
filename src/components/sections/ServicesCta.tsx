@@ -93,8 +93,7 @@ export function ServicesCta() {
                 transition={{ duration: 0.45, delay: 0.1 }}
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-[#38bdf8] animate-pulse" aria-hidden="true" />
-                <span>READY TO TAKE THE NEXT STEP?</span>
+                <span>The next step</span>
               </motion.div>
 
               {/* Main Heading */}
@@ -105,7 +104,7 @@ export function ServicesCta() {
                 transition={{ duration: 0.5, delay: 0.15 }}
                 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[36px] font-extrabold text-white mb-3 font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[44px]"
               >
-                Let&apos;s Plan Your Brighter Future Together
+                Start with a conversation.
               </motion.h2>
 
               {/* Description */}

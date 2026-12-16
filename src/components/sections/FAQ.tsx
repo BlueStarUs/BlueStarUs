@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import { Plus } from "lucide-react";
-import { BrandStar } from "@/components/ui/Icons";
 import { FAQS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
@@ -15,43 +14,25 @@ export function FAQ() {
 
   return (
     <section
-      className="relative w-full py-12 sm:py-14 lg:py-18 bg-white overflow-hidden"
+      className="relative w-full py-20 sm:py-24 bg-brand-ivory border-t border-[#ece6db]"
       id="faq"
     >
       {/* Decorative Organic Wave & Ambient Backdrops */}
 
       {/* 1360px Max Width Container */}
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="mx-auto max-w-[1160px] px-6 sm:px-10 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] xl:grid-cols-[1fr_1.35fr] gap-10 lg:gap-14 xl:gap-16 items-start relative">
-          {/* Left Column: Section Title & Kicker */}
-          <div className="flex flex-col items-start text-left relative">
-            {/* Pill Kicker with flanking line */}
-            <div className="flex items-center gap-3 mb-3">
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                FREQUENTLY ASKED QUESTIONS
-              </span>
-              <span className="w-10 sm:w-14 h-[1.5px] bg-brand-navy/30 rounded-full" aria-hidden="true" />
-            </div>
-
-            {/* Main Heading (Exact font hierarchy maintained) */}
-            <h2 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[38px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[44px] relative z-10">
-              Got Questions?<br />
-              We&apos;ve Got Answers.
+          {/* Left Column: Section Title */}
+          <div>
+            <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
+              Frequently asked questions
+            </p>
+            <h2 className="text-[32px] sm:text-[40px] leading-[1.12] text-brand-ink mb-5">
+              What families ask us first
             </h2>
-
-            {/* Floating 4-Point Brand Stars (Matching reference position next to heading) */}
-            <div
-              className="hidden sm:block absolute -right-8 lg:-right-12 -top-4 w-[110px] h-[110px] sm:w-[130px] sm:h-[130px] lg:w-[145px] lg:h-[145px] text-[#7ec2f5] opacity-35 pointer-events-none select-none z-0"
-              aria-hidden="true"
-            >
-              <BrandStar className="w-full h-full fill-current" />
-            </div>
-            <div
-              className="hidden sm:block absolute right-4 lg:right-6 top-28 sm:top-24 w-[75px] h-[75px] sm:w-[85px] sm:h-[85px] lg:w-[95px] lg:h-[95px] text-[#7ec2f5] opacity-25 pointer-events-none select-none z-0"
-              aria-hidden="true"
-            >
-              <BrandStar className="w-full h-full fill-current" />
-            </div>
+            <p className="text-[16px] leading-[1.7] text-[#5b6472] max-w-[400px]">
+              If your question isn&apos;t here, write to us or ask in the Initial Consultation.
+            </p>
           </div>
 
           {/* Right Column: Unified Elevated FAQ Card */}

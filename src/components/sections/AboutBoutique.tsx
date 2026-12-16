@@ -1,7 +1,12 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, GraduationCap, Minus, Star } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  GraduationCap,
+  Minus,
+} from "lucide-react";
 import { TESTIMONIALS } from "@/lib/constants";
 import { BrandStar } from "@/components/ui/Icons";
 
@@ -236,12 +241,6 @@ export function AboutBoutique() {
                 >
                   &ldquo;
                 </span>
-
-                <div className="mb-4 flex items-center gap-0.5" aria-label="5 stars">
-                  {[0, 1, 2, 3, 4].map((i) => (
-                    <Star key={i} className="h-3.5 w-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
-                  ))}
-                </div>
 
                 <p className="mb-6 line-clamp-6 font-display text-[17.5px] italic leading-[1.65] text-[#3f4a5a]">
                   {t.quote}
