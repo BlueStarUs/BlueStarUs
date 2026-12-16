@@ -6,6 +6,7 @@ import { AboutBoutique } from "@/components/sections/AboutBoutique";
 import { ResultsWall } from "@/components/sections/ResultsWall";
 import { TeamMembersGrid } from "@/components/sections/TeamMembersGrid";
 import { CTA } from "@/components/sections/CTA";
+import { DifferencePanel } from "@/components/ui/DifferencePanel";
 import { TEAM_MEMBERS } from "@/lib/team-data";
 
 export const metadata: Metadata = {
@@ -107,6 +108,25 @@ export default function AboutPage() {
       <div id="why-us">
         <AboutBoutique />
       </div>
+
+      {/* Admit rates vs. each college's published rate (figures from the "11x" results post) */}
+      <section className="border-t border-[#ece6db] bg-brand-ivory py-20 sm:py-24">
+        <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-12 px-6 sm:px-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-16">
+          <div>
+            <p className="mb-4 text-[11.5px] font-semibold uppercase tracking-[0.22em] text-brand-blue">
+              Admit rates
+            </p>
+            <h2 className="mb-5 text-[32px] leading-[1.12] text-brand-ink sm:text-[40px]">
+              How our students fare at the most selective colleges
+            </h2>
+            <p className="max-w-[440px] text-[16px] leading-[1.7] text-[#5b6472]">
+              At the colleges families ask us about most, our students are admitted at several times the rate each
+              college publishes. The full comparison covers 25 colleges.
+            </p>
+          </div>
+          <DifferencePanel />
+        </div>
+      </section>
 
       <ResultsWall />
 
