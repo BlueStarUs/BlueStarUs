@@ -55,7 +55,6 @@ export const NAV_LINKS: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Our Services", href: "/services", hasDropdown: true },
   { label: "Successes", href: "/successes" },
-  { label: "Testimonials", href: "/testimonials" },
   { label: "Blog", href: "/blogs" },
   { label: "About", href: "/about" },
 ];

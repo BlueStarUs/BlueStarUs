@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SUCCESS_CYCLES } from "@/lib/successes-data";
+import { OUTCOMES, TOP25_STUDENT_SHARE } from "@/lib/outcomes-data";
 
 const SELECTIVE_TAGS = ["Ivy League", "Elite Privates"];
 
@@ -15,7 +16,6 @@ export function ResultsWall() {
 
   const offers = cycle.admissions.reduce((sum, a) => sum + (a.count ?? 1), 0);
   const colleges = cycle.admissions.length;
-  const programs = cycle.summerPrograms?.length ?? 0;
   const selective = Array.from(
     new Set(
       cycle.admissions
@@ -25,11 +25,13 @@ export function ResultsWall() {
     )
   ).sort((a, b) => a.localeCompare(b));
 
+  // Long-run figures across every class (src/lib/outcomes-data.ts), then this season's list.
+  const fmt = (n: number) => n.toLocaleString("en-US");
   const stats = [
-    { value: offers, label: `offers of admission in ${cycle.year}` },
-    { value: colleges, label: "different colleges and universities" },
-    ...(programs ? [{ value: programs, label: "selective summer programs" }] : []),
-    { value: new Date().getFullYear() - 2010, label: "years guiding families" },
+    { value: fmt(OUTCOMES.offers), label: `offers of admission, Classes of ${OUTCOMES.firstClass} to ${OUTCOMES.lastClass}` },
+    { value: `${TOP25_STUDENT_SHARE}%`, label: "of our students admitted to at least one top-25 university" },
+    { value: fmt(OUTCOMES.ivyLeagueOffers), label: "Ivy League offers" },
+    { value: fmt(OUTCOMES.colleges), label: "different colleges and universities" },
   ];
 
   return (
@@ -41,7 +43,7 @@ export function ResultsWall() {
               Results, in numbers
             </p>
             <h2 className="text-[32px] sm:text-[42px] leading-[1.1] text-white max-w-[620px]">
-              Our {cycle.year} admissions season
+              {OUTCOMES.lastClass - OUTCOMES.firstClass + 1} graduating classes, {fmt(OUTCOMES.students)} students
             </h2>
           </div>
           <Link
@@ -64,8 +66,12 @@ export function ResultsWall() {
           ))}
         </dl>
 
+        <p className="-mt-8 mb-14 text-[12.5px] text-white/60 max-w-[640px]">
+          Counts include only offers earned while the student worked with Blue Stars.
+        </p>
+
         <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-white/60 mb-5">
-          Highly selective admits in {cycle.year} include
+          In {cycle.year}: {offers} offers from {colleges} colleges, including
         </p>
         <ul className="columns-2 sm:columns-3 lg:columns-4 gap-8 text-[15px] leading-[2.1] text-white/90 font-display">
           {selective.map((name) => (

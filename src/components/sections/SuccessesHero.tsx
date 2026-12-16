@@ -13,7 +13,7 @@ export function SuccessesHero() {
       actions={
         <HeroActions
           primary={{ label: "Book a Consultation", href: HUBSPOT_CONSULTATION_URL }}
-          secondary={{ label: "Explore Yearly Acceptances", href: "#cycles-records" }}
+          secondary={{ label: "Read Families' Stories", href: "/testimonials" }}
         />
       }
     />

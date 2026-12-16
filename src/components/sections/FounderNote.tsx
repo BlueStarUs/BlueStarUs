@@ -49,8 +49,19 @@ export function FounderNote() {
             churn out hundreds of formulaic applications, our senior team limits our student cohort to mentor each
             teenager with deep Socratic inquiry, institutional data, and unwavering personal care.&rdquo;
           </blockquote>
-          <p className="font-display text-[22px] text-brand-ink mb-1">Dr. Amy M.</p>
-          <p className="text-[13px] text-[#636973] mb-12">Founder &amp; Principal Consultant</p>
+          {/* Dr. Morgenstern's own signature, traced to a vector so it stays sharp at any size. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/teams/dr-amy-morgenstern-signature.svg"
+            alt="Signature of Dr. Amy Morgenstern"
+            width={2210}
+            height={360}
+            className="w-[200px] sm:w-[230px] h-auto -ml-1 mb-2"
+            loading="lazy"
+          />
+          <p className="text-[13px] text-[#636973] mb-12">
+            Dr. Amy Morgenstern &middot; Founder &amp; Principal Consultant
+          </p>
 
           <dl className="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-[#ece6db] pt-8">
             {PILLARS.map((p) => (

@@ -130,7 +130,7 @@ export function Resources() {
                       aria-label={`Read more: ${article.title}`}
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] bg-brand-ink hover:bg-brand-blue text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98]"
                     >
-                      <span>Read More</span>
+                      <span>Read article</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
