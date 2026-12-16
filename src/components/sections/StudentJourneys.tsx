@@ -8,7 +8,8 @@ import { STUDENT_JOURNEYS } from "@/lib/journeys-data";
  * Hidden until consented stories exist in src/lib/journeys-data.ts.
  */
 export function StudentJourneys() {
-  const journeys = STUDENT_JOURNEYS.filter((j) => j.consentDate).slice(0, 3);
+  // Anonymous journeys can always show; a named one only with a recorded consent date.
+  const journeys = STUDENT_JOURNEYS.filter((j) => !j.name || j.consentDate).slice(0, 3);
   if (!journeys.length) return null;
 
   return (
@@ -22,7 +23,8 @@ export function StudentJourneys() {
             Every plan starts with who the student already is.
           </h2>
           <p className="text-[16px] leading-[1.7] text-[#5b6472]">
-            A few of the paths our students have taken, from a first interest to the final decision.
+            A few of the paths our students have taken, from a first interest to the final decision. We share them
+            without names, to protect our families&rsquo; privacy.
           </p>
         </div>
 
@@ -33,11 +35,11 @@ export function StudentJourneys() {
               className="grid grid-cols-1 lg:grid-cols-[minmax(0,320px)_1fr] gap-8 lg:gap-16 border-t border-[#e3dccf] pt-10"
             >
               <div>
-                <p className="font-display text-[28px] leading-tight text-brand-ink">{j.name}</p>
-                <p className="mt-2 text-[12px] font-semibold tracking-[0.16em] uppercase text-[#636973]">
-                  Class of {j.classOf}
+                <p className="font-display text-[28px] leading-tight text-brand-ink">{j.title}</p>
+                <p className="mt-3 text-[12px] font-semibold tracking-[0.16em] uppercase text-[#636973]">
+                  {j.started}
                 </p>
-                <p className="mt-4 text-[15px] leading-[1.6] text-[#4a5568]">{j.theme}</p>
+                {j.name && <p className="mt-4 text-[15px] leading-[1.6] text-[#4a5568]">{j.name}</p>}
               </div>
 
               <div>
