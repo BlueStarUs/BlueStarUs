@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Image from "next/image";
+import { TextCover } from "@/components/ui/TextCover";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -195,23 +195,9 @@ export function ServiceResourcesBanner({
                 }}
                 className="bg-white rounded-[8px] border border-[#e9e3d8] shadow-[0_14px_40px_rgba(7,61,99,0.25)] hover:shadow-[0_22px_55px_rgba(7,61,99,0.38)] overflow-hidden flex flex-col justify-between group transition-shadow duration-300"
               >
-                {/* Top Image Container with Badge */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
-                  <Image
-                    src={item.image}
-                    alt={item.alt}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 420px"
-                    className="object-cover object-center transition-transform duration-500 group-hover:scale-104"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
-
-                  {/* Floating Glassmorphic Pill Badge */}
-                  <div className="absolute bottom-3.5 left-3.5 inline-flex items-center px-3 py-1 rounded-[5px] bg-brand-ink/85 backdrop-blur-md text-white shadow-sm">
-                    <span className="text-xs sm:text-[12.5px] font-bold font-heading tracking-wide">
-                      {item.badge}
-                    </span>
-                  </div>
+                {/* Typographic cover (no generated imagery) */}
+                <div className="relative aspect-[16/9] w-full overflow-hidden">
+                  <TextCover label={item.badge} kicker="Blue Stars resources" />
                 </div>
 
                 {/* Card Content Body */}

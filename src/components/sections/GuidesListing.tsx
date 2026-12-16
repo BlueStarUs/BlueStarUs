@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
+import { TextCover } from "@/components/ui/TextCover";
 import Link from "next/link";
 import {
   Download,
@@ -98,27 +98,9 @@ export function GuidesListing() {
               className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
             >
               <div>
-                {/* Cover Image Container */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
-                  <Image
-                    src={guide.coverImage}
-                    alt={guide.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent pointer-events-none" />
-
-                  {/* Category Pill */}
-                  <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
-                    <span>{guide.category}</span>
-                  </div>
-
-                  {/* Metadata Banner */}
-                  <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-[11.5px] font-semibold">
-                    <span>{guide.pages} Pages PDF</span>
-                    <span>Free Admissions Guide</span>
-                  </div>
+                {/* Typographic cover (no generated imagery) */}
+                <div className="relative aspect-[16/9] w-full overflow-hidden">
+                  <TextCover label={guide.category} kicker={`Free guide · ${guide.pages} pages`} />
                 </div>
 
                 {/* Content Body */}

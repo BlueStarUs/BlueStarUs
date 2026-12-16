@@ -47,21 +47,7 @@ interface ResearchInternshipsViewProps {
   service: ServiceDetail;
 }
 
-// 4 Images for Core Pillars (What We Focus On)
-const RESEARCH_PILLAR_IMAGES = [
-  "/images/services/research-internships/Original_Independent_Research_Capstone.png",
-  "/images/services/research-internships/Faculty_Outreach_University_Lab_Placements.png",
-  "/images/services/research-internships/Prestigious_Summer_Research_Programs.png",
-  "/images/services/research-internships/Journal_Publishing_Competition_Submissions.png",
-];
 
-// 4 Images for Methodology (How We Guide You Step-by-Step from step_img)
-const RESEARCH_STEP_IMAGES = [
-  "/images/services/research-internships/step_img/Curiosity_Assessment_Domain_Exploration.png",
-  "/images/services/research-internships/step_img/Hypothesis_Formulation_Literature_Review.png",
-  "/images/services/research-internships/step_img/Execution_Mentorship_Faculty_Outreach.png",
-  "/images/services/research-internships/step_img/Scholarly_Paper_Publication_Admissions_Integration.png",
-];
 
 // Motion Variants for Scroll Down and Scroll Up Re-triggering
 const fadeUpVariants: Variants = {
@@ -312,8 +298,6 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
             className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7 lg:gap-8 items-stretch"
           >
             {service.pillars.map((pillar, idx) => {
-              const imageSrc =
-                RESEARCH_PILLAR_IMAGES[idx] || RESEARCH_PILLAR_IMAGES[0];
 
               return (
                 <motion.div
@@ -354,17 +338,6 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                         {pillar.description}
                       </p>
 
-                      {/* Compact Responsive Pillar Image from research-internships folder */}
-                      <div className="relative w-full h-[140px] sm:h-[180px] md:h-[200px] rounded-[6px] overflow-hidden mb-4 border border-[#e9e3d8] bg-[#f5f1ea] shadow-2xs group-hover:shadow-xs transition-shadow">
-                        <Image
-                          src={imageSrc}
-                          alt={pillar.title}
-                          fill
-                          className="object-cover object-top group-hover:scale-104 transition-transform duration-500 ease-out"
-                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
-                      </div>
                     </div>
 
                     {/* Highlights List */}
@@ -422,8 +395,6 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-7 items-stretch"
           >
             {service.methodology.map((step, sIdx) => {
-              const stepImageSrc =
-                RESEARCH_STEP_IMAGES[sIdx] || RESEARCH_STEP_IMAGES[0];
 
               return (
                 <motion.div
@@ -446,16 +417,6 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                     </p>
                   </div>
 
-                  {/* Step Image from step_img folder */}
-                  <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                    <Image
-                      src={stepImageSrc}
-                      alt={step.title}
-                      fill
-                      className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                    />
-                  </div>
                 </motion.div>
               );
             })}

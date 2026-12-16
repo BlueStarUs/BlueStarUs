@@ -7,7 +7,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Quote,
-  Star,
 } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
 import gsap from "gsap";
@@ -535,26 +534,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-[#f5f1ea] border-y border-[#e9e3d8]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
-            {/* Image Left (Ready_to_get_competitive_edge.png) */}
-            <motion.div
-              initial={{ opacity: 0, x: -25 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: false, amount: 0.2 }}
-              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group"
-            >
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Ready_to_get_competitive_edge.png"
-                  alt="Students discussing college prep on campus"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 600px"
-                  className="object-cover object-center transition-transform duration-700 group-hover:scale-104 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </motion.div>
+          <div className="max-w-[820px]">
 
             {/* Text Right (Exact Previous Font Size) */}
             <motion.div
@@ -593,7 +573,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           ======================================================== */}
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
+          <div className="max-w-[820px]">
             {/* Text Left (Exact Previous Font Size) */}
             <motion.div
               initial={{ opacity: 0, x: -25 }}
@@ -651,25 +631,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
             </motion.div>
 
-            {/* Image Right (Admissions_Process_Students_Discussion.png) */}
-            <motion.div
-              initial={{ opacity: 0, x: 25 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: false, amount: 0.2 }}
-              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group order-1 lg:order-2"
-            >
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Admissions_Process_Students_Discussion.png"
-                  alt="Student working on laptop preparing admissions plan"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 600px"
-                  className="object-cover object-center transition-transform duration-700 group-hover:scale-104 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -679,7 +640,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-[#f5f1ea] border-y border-[#e9e3d8]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
+          <div className="max-w-[820px]">
             {/* Text Left (Exact Previous Font Size) */}
             <motion.div
               initial={{ opacity: 0, x: -25 }}
@@ -749,25 +710,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
             </motion.div>
 
-            {/* Image Right (Curious_To_See_How_We_Work.png) */}
-            <motion.div
-              initial={{ opacity: 0, x: 25 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: false, amount: 0.2 }}
-              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group w-full"
-            >
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Curious_To_See_How_We_Work.png"
-                  alt="Students group with global admissions background"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 600px"
-                  className="object-cover object-center transition-transform duration-700 group-hover:scale-104 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -816,12 +758,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                   <div>
                     <Quote className="w-8 h-8 text-[#b9dbf7] mb-3" />
 
-                    {/* 5 Stars */}
-                    <div className="flex items-center gap-1 mb-3 text-[#f59e0b]">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 fill-current" />
-                      ))}
-                    </div>
 
                     <p className="text-[15px] sm:text-[16px] leading-[24px] sm:leading-[26px] text-brand-text font-sans italic mb-6">
                       &ldquo;{t.quote}&rdquo;
@@ -837,9 +773,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                         {t.role}
                       </p>
                     </div>
-                    <span className="px-2.5 py-1 rounded-[4px] bg-[#f3eee5] text-[#2F9E5C] text-[11px] font-bold font-heading">
-                      Verified Admit
-                    </span>
                   </div>
                 </motion.div>
               ))}
@@ -901,16 +834,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 </p>
               </div>
 
-              {/* Step 1 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Initial_Consultation.png"
-                  alt="Initial Consultation discussion"
-                  fill
-                  className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                />
-              </div>
             </motion.div>
 
             {/* Step 2 */}
@@ -933,16 +856,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 </p>
               </div>
 
-              {/* Step 2 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Personalized_Strategy_Planning.png"
-                  alt="Personalized Strategy and Planning roadmap"
-                  fill
-                  className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                />
-              </div>
             </motion.div>
 
             {/* Step 3 */}
@@ -965,16 +878,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 </p>
               </div>
 
-              {/* Step 3 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Profile_&_Application_Support.png"
-                  alt="Profile and Application Support writing assistance"
-                  fill
-                  className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                />
-              </div>
             </motion.div>
 
             {/* Step 4 */}
@@ -997,16 +900,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 </p>
               </div>
 
-              {/* Step 4 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
-                <Image
-                  src="/images/services/College_Admissions_Consulting/Final_Review_&_Submission.png"
-                  alt="Final Review and Submission confirmation"
-                  fill
-                  className="object-cover group-hover:scale-104 transition-transform duration-500 ease-out"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                />
-              </div>
             </motion.div>
           </motion.div>
         </div>
