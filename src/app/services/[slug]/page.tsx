@@ -615,9 +615,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                         {t.role}
                       </p>
                     </div>
-                    <span className="px-2.5 py-1 rounded-[4px] bg-[#f3eee5] text-[#2F9E5C] text-[11px] font-bold font-heading">
-                      Verified Admit
-                    </span>
                   </div>
                 </div>
               ))}
