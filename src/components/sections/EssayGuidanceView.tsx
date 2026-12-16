@@ -16,6 +16,7 @@ import { ServiceResourcesBanner } from "@/components/sections/ServiceResourcesBa
 import { BrandStar } from "@/components/ui/Icons";
 import { ServiceDetail } from "@/lib/services-data";
 import { cn } from "@/lib/utils";
+import { PhotoBackdropSection, BackdropHeading } from "@/components/ui/PhotoBackdropSection";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -278,30 +279,11 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
           3. WHAT WE FOCUS ON DURING YOUR PROGRAM (CORE PILLARS)
              (With 4 Images from essay-guidance, compact height)
           ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-y border-[#e9e3d8] relative overflow-hidden">
+      <PhotoBackdropSection image="/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png" className="py-12 sm:py-16 lg:py-20">
         {/* Background Organic Waves */}
 
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Section Header */}
-          <motion.div
-            variants={fadeUpVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: false, amount: 0.2 }}
-            className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16"
-          >
-            <div className="flex items-center gap-2.5 mb-2.5">
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                CORE PILLARS
-              </span>
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-            </div>
-
-            <h2 className="text-2xl sm:text-3xl md:text-[32px] lg:text-[35px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:!leading-[45px] mb-4">
-              What We Focus On During Your Program
-            </h2>
-          </motion.div>
+          <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* 4 Pillar Cards Grid - 2x2 with Compact Images */}
           <motion.div
@@ -385,7 +367,7 @@ export function EssayGuidanceView({ service }: EssayGuidanceViewProps) {
             })}
           </motion.div>
         </div>
-      </section>
+      </PhotoBackdropSection>
 
       {/* ========================================================
           4. METHODOLOGY SECTION (How We Guide You Step-by-Step)

@@ -17,6 +17,7 @@ import { ServiceFAQAccordion } from "@/components/sections/ServiceFAQAccordion";
 import { ServiceResourcesBanner } from "@/components/sections/ServiceResourcesBanner";
 import { BrandStar } from "@/components/ui/Icons";
 import { ServiceDetail } from "@/lib/services-data";
+import { PhotoBackdropSection, BackdropHeading } from "@/components/ui/PhotoBackdropSection";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -285,41 +286,12 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           3. WHAT WE FOCUS ON DURING YOUR PROGRAM (CORE PILLARS)
              (With Student_Collaboration_&_Teamwork.png in Fixed Modern Background)
           ======================================================== */}
-      <section
-        className="py-14 sm:py-18 lg:py-24 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-local sm:bg-fixed border-y border-[#e9e3d8]"
-        style={{
-          backgroundImage: "url('/images/services/College_Admissions_Consulting/Student_Collaboration_&_Teamwork.png')",
-        }}
-      >
-        {/* Modern Soft Blur & Gradient Overlay for readability */}
-        <div
-          className="absolute inset-0 bg-gradient-to-b from-[#faf7f2]/94 via-white/90 to-[#faf7f2]/95 backdrop-blur-[2px] pointer-events-none"
-          aria-hidden="true"
-        />
+      <PhotoBackdropSection image="/images/services/College_Admissions_Consulting/Student_Collaboration_&_Teamwork.png" className="py-14 sm:py-18 lg:py-24">
 
         {/* Ambient subtle glow lights */}
 
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Section Header */}
-          <motion.div
-            variants={fadeUpVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: false, amount: 0.2 }}
-            className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 sm:mb-14"
-          >
-            <div className="flex items-center gap-2.5 mb-2.5">
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-white font-heading">
-                CORE PILLARS
-              </span>
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-            </div>
-
-            <h2 className="text-2xl sm:text-3xl md:text-[32px] lg:text-[35px] font-extrabold text-white font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:!leading-[45px]">
-              What We Focus On During Your Program
-            </h2>
-          </motion.div>
+          <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* 4 Cards Grid - 2x2 responsive across the full width */}
           <motion.div
@@ -450,7 +422,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             </motion.div>
           </motion.div>
         </div>
-      </section>
+      </PhotoBackdropSection>
 
       {/* ========================================================
           4. MAKE COLLEGE ADMISSIONS STRESS-FREE & EXCITING! (Banner)
