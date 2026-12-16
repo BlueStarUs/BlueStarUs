@@ -62,7 +62,7 @@ export function AdmitsTicker() {
         <div className="shrink-0 px-6 sm:px-10 lg:pl-16 xl:pl-24 pt-6 md:py-6 md:pr-8 md:border-r md:border-[#ece6db]">
           <p
             id="admits-ticker-label"
-            className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#7a7f88] leading-relaxed"
+            className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#636973] leading-relaxed"
           >
             Blue Stars students
             <br className="hidden md:block" /> have been admitted to

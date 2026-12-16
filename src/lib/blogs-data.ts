@@ -17,6 +17,25 @@ export const BLOG_CATEGORIES = [
 
 export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 
+/** "UC PIQs & Essays" -> "uc-piqs-essays". Used for URLs so "&" never has to be escaped. */
+export function blogCategorySlug(category: string): string {
+  return category
+    .toLowerCase()
+    .replace(/&/g, " ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+/**
+ * Finds the category for a ?category= value, accepting the display name in any case
+ * ("STEM & Research") or its slug ("stem-research"), which legacy redirects use.
+ */
+export function findBlogCategory(value: string | null | undefined): BlogCategory | undefined {
+  if (!value) return undefined;
+  const key = blogCategorySlug(value);
+  return BLOG_CATEGORIES.find((c) => blogCategorySlug(c) === key);
+}
+
 export const BLOG_POSTS: BlogPost[] = rawBlogsData as unknown as BlogPost[];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

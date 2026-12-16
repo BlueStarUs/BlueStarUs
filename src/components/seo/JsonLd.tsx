@@ -16,7 +16,7 @@ export function OrganizationJsonLd({ url = SITE_CONFIG.url }: OrganizationJsonLd
     alternateName: ["Blue Stars", "Blue Stars Consulting"],
     url: url,
     logo: `${SITE_CONFIG.url}/images/BlueStars_Admission_Consulting_Logo.webp`,
-    image: `${SITE_CONFIG.url}/images/og-image.png`,
+    image: `${SITE_CONFIG.url}/images/og-image.jpg`,
     description: SITE_CONFIG.description,
     slogan: BRAND_TAGLINE,
     telephone: `+1-${SITE_CONFIG.contact.phone}`,
@@ -144,7 +144,7 @@ export function ArticleJsonLd({
     ? imageUrl.startsWith("http")
       ? imageUrl
       : `${SITE_CONFIG.url}${imageUrl}`
-    : `${SITE_CONFIG.url}/images/og-image.png`;
+    : `${SITE_CONFIG.url}/images/og-image.jpg`;
 
   const schema = {
     "@context": "https://schema.org",

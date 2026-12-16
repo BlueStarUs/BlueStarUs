@@ -72,7 +72,7 @@ export async function Hero({ customConfig }: HeroProps = {}) {
               </Link>
             </div>
 
-            <ul className="flex flex-wrap gap-x-4 gap-y-2 pt-6 border-t border-[#e6dfd3] text-[11px] font-semibold tracking-[0.16em] uppercase text-[#7a7f88]">
+            <ul className="flex flex-wrap gap-x-4 gap-y-2 pt-6 border-t border-[#e6dfd3] text-[11px] font-semibold tracking-[0.16em] uppercase text-[#636973]">
               {CREDENTIALS.map((c, i) => (
                 <li key={c} className="flex items-center gap-4">
                   {i > 0 && <span className="text-brand-mint" aria-hidden="true">&#9733;</span>}

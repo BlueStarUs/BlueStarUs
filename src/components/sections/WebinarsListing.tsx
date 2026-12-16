@@ -5,8 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   Radio,
-  Calendar,
-  Clock,
   ArrowRight,
   Video,
   Play,
@@ -140,11 +138,10 @@ export function WebinarsListing() {
 
                           {/* Top Badges */}
                           <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 pointer-events-none">
-                            <span className="px-2.5 py-0.5 rounded-[4px] bg-white/95 backdrop-blur-xs text-[10.5px] font-bold font-heading text-brand-blue uppercase tracking-wider shadow-xs">
+                            <span className="px-2.5 py-0.5 rounded-[4px] bg-white/95 backdrop-blur-xs text-[10.5px] font-semibold font-heading text-brand-ink uppercase tracking-wider shadow-xs">
                               {webinar.category}
                             </span>
-                            <span className="px-2 py-0.5 rounded-[4px] bg-black/75 backdrop-blur-xs text-[10.5px] font-medium text-white flex items-center gap-1">
-                              <Clock className="w-3 h-3 text-[#38bdf8]" />
+                            <span className="px-2 py-0.5 rounded-[4px] bg-black/70 backdrop-blur-xs text-[10.5px] font-medium text-white">
                               <span>{webinar.duration.replace(" on-demand replay", "").replace(" full recording", "")}</span>
                             </span>
                           </div>
@@ -158,11 +155,10 @@ export function WebinarsListing() {
                       ) : (
                         /* Top Strip for Cards Without Images (Clean & Space-Saving) */
                         <div className="p-4 pb-0 flex items-center justify-between gap-2">
-                          <span className="px-2.5 py-1 rounded-[4px] bg-[#f5f1ea] text-[10.5px] font-bold font-heading text-brand-blue uppercase tracking-wider">
+                          <span className="text-[10.5px] font-semibold font-heading text-brand-ink/80 uppercase tracking-[0.14em]">
                             {webinar.category}
                           </span>
-                          <span className="text-xs font-semibold text-brand-text flex items-center gap-1">
-                            <Clock className="w-3 h-3 text-brand-blue" />
+                          <span className="text-xs font-medium text-[#636973]">
                             <span>{webinar.duration.replace(" on-demand replay", "").replace(" full recording", "")}</span>
                           </span>
                         </div>
@@ -171,9 +167,8 @@ export function WebinarsListing() {
                       {/* Content Area */}
                       <div className="p-4 sm:p-5">
                         {/* Date */}
-                        <div className="flex items-center gap-1.5 text-xs font-bold text-brand-blue mb-1.5">
-                          <Calendar className="w-3.5 h-3.5 shrink-0" />
-                          <span className="truncate">{webinar.date}</span>
+                        <div className="text-xs font-medium text-[#636973] mb-1.5">
+                          <span className="truncate block">{webinar.date}</span>
                         </div>
 
                         {/* Title */}

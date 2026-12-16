@@ -32,7 +32,7 @@ export function FounderNote() {
               className="object-cover object-top"
             />
           </div>
-          <p className="mt-4 text-center lg:text-left text-[12px] tracking-[0.16em] uppercase text-[#7a7f88] font-semibold">
+          <p className="mt-4 text-center lg:text-left text-[12px] tracking-[0.16em] uppercase text-[#636973] font-semibold">
             Ph.D. Philosophy &middot; MFA Contemporary Art
           </p>
         </div>
@@ -50,7 +50,7 @@ export function FounderNote() {
             teenager with deep Socratic inquiry, institutional data, and unwavering personal care.&rdquo;
           </blockquote>
           <p className="font-display text-[22px] text-brand-ink mb-1">Dr. Amy M.</p>
-          <p className="text-[13px] text-[#7a7f88] mb-12">Founder &amp; Principal Consultant</p>
+          <p className="text-[13px] text-[#636973] mb-12">Founder &amp; Principal Consultant</p>
 
           <dl className="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-[#ece6db] pt-8">
             {PILLARS.map((p) => (

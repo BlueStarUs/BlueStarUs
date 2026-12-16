@@ -1,5 +1,17 @@
 [
   {
+    "source": "/legally-preparing-your-child-for-college-with-estate-planning",
+    "destination": "/events/legally-preparing-your-child-for-college-with-estate-planning",
+    "permanent": true,
+    "note": "Legacy event page"
+  },
+  {
+    "source": "/making-college-campus-tours-worth-your-time",
+    "destination": "/events/making-college-campus-tours-worth-your-time",
+    "permanent": true,
+    "note": "Legacy event page"
+  },
+  {
     "source": "/about-us",
     "destination": "/about",
     "permanent": true,
@@ -301,19 +313,19 @@
   },
   {
     "source": "/category/application-essay-writing",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Category: application-essay-writing"
   },
   {
     "source": "/category/series/application-essay-writing",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Hierarchical Category: series/application-essay-writing"
   },
   {
     "source": "/category/college-admissions-tips/application-essay-writing",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/application-essay-writing"
   },
@@ -481,37 +493,37 @@
   },
   {
     "source": "/category/extracurriculars-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Category: extracurriculars-summer-programs"
   },
   {
     "source": "/category/series/extracurriculars-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: series/extracurriculars-summer-programs"
   },
   {
     "source": "/category/college-admissions-tips/extracurriculars-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/extracurriculars-summer-programs"
   },
   {
     "source": "/category/extracurriculars-and-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Category: extracurriculars-and-summer-programs"
   },
   {
     "source": "/category/series/extracurriculars-and-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: series/extracurriculars-and-summer-programs"
   },
   {
     "source": "/category/college-admissions-tips/extracurriculars-and-summer-programs",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/extracurriculars-and-summer-programs"
   },
@@ -589,19 +601,19 @@
   },
   {
     "source": "/category/medical-school-admissions",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Category: medical-school-admissions"
   },
   {
     "source": "/category/series/medical-school-admissions",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: series/medical-school-admissions"
   },
   {
     "source": "/category/college-admissions-tips/medical-school-admissions",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/medical-school-admissions"
   },
@@ -625,19 +637,19 @@
   },
   {
     "source": "/category/research",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Category: research"
   },
   {
     "source": "/category/series/research",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: series/research"
   },
   {
     "source": "/category/college-admissions-tips/research",
-    "destination": "/blogs?category=STEM+%26+Research",
+    "destination": "/blogs?category=stem-research",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/research"
   },
@@ -733,19 +745,19 @@
   },
   {
     "source": "/category/uc-personal-insight-question",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Category: uc-personal-insight-question"
   },
   {
     "source": "/category/series/uc-personal-insight-question",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Hierarchical Category: series/uc-personal-insight-question"
   },
   {
     "source": "/category/college-admissions-tips/uc-personal-insight-question",
-    "destination": "/blogs?category=UC+PIQs+%26+Essays",
+    "destination": "/blogs?category=uc-piqs-essays",
     "permanent": true,
     "note": "Old Hierarchical Category: college-admissions-tips/uc-personal-insight-question"
   },
@@ -1294,6 +1306,12 @@
     "destination": "/blogs/11x-higher-than-standfords-own-admission-rate",
     "permanent": true,
     "note": "Legacy Blog Root Slug: 11x-higher-than-standfords-own-admission-rate"
+  },
+  {
+    "source": "/11x-higher-than-stanfords-own-admission-rate-its-the-blue-stars-way",
+    "destination": "/blogs/11x-higher-than-standfords-own-admission-rate",
+    "permanent": true,
+    "note": "Legacy Blog Root Slug (original WordPress permalink)"
   },
   {
     "source": "/brown-ed-3-cornell-admits-berkeley-duke-nyu-stern-and-more-highlights-from-our-2025-successes-ivy-league-acceptances",

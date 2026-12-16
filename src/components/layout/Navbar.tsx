@@ -301,6 +301,8 @@ export function Navbar() {
             alt="Blue Stars Admissions Consulting"
             width={900}
             height={434}
+            // Shown at most ~120px wide: without this the browser downloads the 1920px version.
+            sizes="(min-width: 1024px) 121px, (min-width: 640px) 108px, 92px"
             priority
             className="h-[44px] sm:h-[52px] lg:h-[58px] w-auto object-contain transition-opacity duration-300 group-hover:opacity-85"
           />

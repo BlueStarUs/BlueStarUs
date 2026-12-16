@@ -3,7 +3,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import {
-  MessageSquare,
   X,
   Send,
   RotateCcw,
@@ -18,6 +17,7 @@ import { BrandStar } from "@/components/ui/Icons";
 import { useVoiceInput } from "@/components/ui/useVoiceInput";
 import { useSpeech } from "@/components/ui/useSpeech";
 import { HUBSPOT_CONSULTATION_URL } from "@/lib/constants";
+import { isSafeChatLink } from "@/lib/links";
 import { cn } from "@/lib/utils";
 
 interface ChatMessage {
@@ -98,36 +98,37 @@ const QUESTION_CATEGORIES: { id: string; label: string; questions: string[] }[] 
   },
 ];
 
-// Exact 3 initial greeting messages from bluestars.us Chatbase bot
+// Opening note: calm and first-person, in the voice of the practice rather than a sales bot.
 const INITIAL_MESSAGES: ChatMessage[] = [
   {
     id: "init-1",
     sender: "bot",
     timestamp: "Just now",
-    text: "Welcome to Blue Stars Admissions Consulting!",
+    text: "Welcome to Blue Stars. I'm Dr. Amy Morgenstern's virtual assistant, and I can answer questions about how we work with families, our services, and the admissions process.",
   },
   {
     id: "init-2",
     sender: "bot",
     timestamp: "Just now",
-    text: "I am Dr. Amy Morgenstern's virtual assistant. I can help you learn about our college admissions consulting services, understand how we support students, and find the right next step for your family.",
-  },
-  {
-    id: "init-3",
-    sender: "bot",
-    timestamp: "Just now",
-    text: "How can I help you today?",
+    text: "What would you like to know?",
   },
 ];
 
-const BOOKING_LINK = { label: "Book a consultation", href: HUBSPOT_CONSULTATION_URL };
+const BOOKING_LINK = { label: "Book an Initial Consultation", href: HUBSPOT_CONSULTATION_URL };
 
 const FALLBACK_ERROR =
   "Sorry, I couldn't answer just now. Please try again in a moment, or book a consultation and our team will help you directly.";
 
-/** The model is asked for plain text; strip any stray markdown emphasis just in case. */
+/**
+ * The model is asked for plain text; strip any stray markdown emphasis just in case, and drop
+ * raw URLs: the only links shown are the vetted button under each reply (see isSafeChatLink).
+ */
 function cleanBotText(text: string): string {
-  return text.replace(/\*\*(.+?)\*\*/g, "$1").replace(/^#{1,6}\s+/gm, "");
+  return text
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/^#{1,6}\s+/gm, "")
+    .replace(/\(?\bhttps?:\/\/[^\s)]+\)?/g, "")
+    .replace(/[ \t]{2,}/g, " ");
 }
 
 /** How long a voice transcript waits in the input (cancellable) before it is sent. */
@@ -140,6 +141,11 @@ function isUsableTranscript(text: string): boolean {
   const normalized = text.toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
   if (normalized.replace(/\s/g, "").length < 3) return false;
   return !FILLER_TRANSCRIPT.test(normalized);
+}
+
+/** Belt and braces: only site pages or the Initial Consultation, whatever the server sends. */
+function safeLink(link: ChatMessage["actionLink"] | undefined): ChatMessage["actionLink"] {
+  return link && isSafeChatLink(link.href) ? link : BOOKING_LINK;
 }
 
 type StreamEvent =
@@ -360,9 +366,9 @@ export function ChatBot() {
             answer += event.text;
             update({ text: cleanBotText(answer) });
           } else if (event.type === "done") {
-            update({ actionLink: event.actionLink });
+            update({ actionLink: safeLink(event.actionLink) });
           } else if (event.type === "error") {
-            update({ text: event.message, actionLink: event.actionLink ?? BOOKING_LINK });
+            update({ text: event.message, actionLink: safeLink(event.actionLink) });
           }
         }
       }
@@ -406,12 +412,7 @@ export function ChatBot() {
 
   return (
     <>
-      {/* =========================================================================
-          1. FLOATING CHAT TRIGGER BUTTON (Replicates bluestars.us Chatbase Pill)
-          - Rounded pill button: [Chat Icon] Chat
-          - Uses BlueStars Brand Blue (#1166B0) and Montserrat Font
-          - Online pulsating green indicator
-          ========================================================================= */}
+      {/* Launcher: a quiet navy pill in the boutique style (no gradient, pulse or bounce). */}
       <div
         className={cn(
           "fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 sm:bottom-6 sm:right-6 z-50",
@@ -423,40 +424,21 @@ export function ChatBot() {
           ref={launcherRef}
           type="button"
           onClick={() => setIsOpen(true)}
-          aria-label="Open chat"
+          aria-label="Open chat: ask a question"
           className={cn(
-            "group relative flex items-center gap-2.5 px-4 sm:px-5 py-3 rounded-full",
-            "bg-gradient-to-r from-brand-navy via-[#07466F] to-brand-blue text-white",
-            "shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)]",
-            "hover:scale-[1.03] active:scale-[0.97] transition-all duration-200 cursor-pointer",
-            "font-heading font-bold text-sm tracking-wide focus:outline-none focus:ring-4 focus:ring-brand-blue/30"
+            "flex items-center gap-2 pl-3.5 pr-4 py-2.5 rounded-full cursor-pointer",
+            "bg-brand-ink text-white border border-white/10",
+            "shadow-[0_6px_18px_rgba(18,48,90,0.18)] hover:bg-[#0e2547] transition-colors duration-200",
+            "font-heading font-semibold text-[13.5px] tracking-wide",
+            "focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-ink/50"
           )}
         >
-          {/* Live Green Status Badge */}
-          <span
-            className="absolute -top-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#7BC144] ring-2 ring-white animate-pulse"
-            aria-hidden="true"
-          />
-
-          {/* Chat Speech Bubble with Brand Star */}
-          <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
-            <MessageSquare className="w-5 h-5 text-white fill-white/20 transition-transform group-hover:scale-110" />
-          </div>
-
-          {/* "Chat" Text matching bluestars.us */}
-          <span className="font-heading font-bold text-[14.5px] leading-none text-white">
-            Chat
-          </span>
+          <BrandStar className="w-4 h-4 text-white/90 fill-white/90 flex-shrink-0" />
+          <span className="leading-none">Ask a question</span>
         </button>
       </div>
 
-      {/* =========================================================================
-          2. CHAT MODAL WINDOW (Replicates bluestars.us Chatbase UI & Structure)
-          - Border radius 20px (--cb-radius: 20px)
-          - Header: Blue Stars Admissions Consulting + controls
-          - Body: 3 initial messages + 5 suggested prompt cards
-          - Input: Pill input with "Message..." placeholder
-          ========================================================================= */}
+      {/* Chat drawer: ivory paper, navy ink, serif title. Full screen on mobile, right drawer on desktop. */}
       {/* Stays mounted so it can slide in and out; `inert` + `invisible` keep it
           out of the tab order and away from screen readers while closed. */}
       <div
@@ -465,12 +447,12 @@ export function ChatBot() {
         aria-hidden={!isOpen}
         inert={!isOpen}
         className={cn(
-          "fixed z-[60] flex flex-col overflow-hidden bg-white font-sans",
+          "fixed z-[60] flex flex-col overflow-hidden bg-brand-ivory font-sans",
           // Base size for the whole drawer; text and controls inside use em, so they scale together.
           "text-[13.5px] xl:text-[14.5px] 2xl:text-[15.5px]",
           // Mobile: full-screen, slides up | Desktop: full-height right drawer, slides in from the right
           "inset-0 h-[100dvh]",
-          "sm:left-auto sm:w-[clamp(380px,26vw,520px)] sm:supports-[width:round(1px,1px)]:w-[round(clamp(380px,26vw,520px),1px)] sm:border-l sm:border-brand-border sm:shadow-[-8px_0_24px_rgba(18,48,90,0.12)]",
+          "sm:left-auto sm:w-[clamp(380px,26vw,520px)] sm:supports-[width:round(1px,1px)]:w-[round(clamp(380px,26vw,520px),1px)] sm:border-l sm:border-brand-border sm:shadow-[-12px_0_32px_rgba(18,48,90,0.10)]",
           "transition-[transform,visibility] duration-300 ease-out motion-reduce:transition-none",
           isOpen
             ? "visible transform-none"
@@ -478,30 +460,24 @@ export function ChatBot() {
         )}
       >
         {/* Header */}
-        <header className="px-3 sm:px-4 py-3 sm:py-3.5 pt-[max(0.75rem,env(safe-area-inset-top))] sm:pt-3.5 bg-gradient-to-r from-brand-navy via-[#07466F] to-brand-blue text-white flex items-center justify-between gap-3 flex-shrink-0 relative overflow-hidden">
-          {/* Ambient Star Glow */}
-
-          <div className="flex items-center gap-2.5 min-w-0 z-10">
-            {/* Profile Avatar with Brand Star */}
-            <div className="w-[2.65em] h-[2.65em] rounded-full bg-white/15 border border-white/30 flex items-center justify-center flex-shrink-0 relative shadow-xs">
-              <BrandStar className="w-[1.5em] h-[1.5em] text-white fill-white" />
-              <span className="w-2.5 h-2.5 rounded-full bg-[#7BC144] absolute -bottom-0.5 -right-0.5 ring-2 ring-brand-navy" />
+        <header className="px-4 sm:px-5 py-3.5 pt-[max(0.875rem,env(safe-area-inset-top))] sm:pt-4 sm:pb-3.5 bg-brand-ivory text-brand-ink border-b border-brand-border flex items-center justify-between gap-3 flex-shrink-0">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="w-[2.4em] h-[2.4em] rounded-full bg-brand-ink flex items-center justify-center flex-shrink-0">
+              <BrandStar className="w-[1.25em] h-[1.25em] text-white fill-white" />
             </div>
 
             <div className="min-w-0">
-              <h3 className="text-[1.07em] font-bold font-heading leading-tight text-white [text-wrap:balance]">
-                <span className="sm:hidden">Blue Stars</span>
-                <span className="hidden sm:inline">Blue Stars Admissions Consulting</span>
+              <h3 className="font-display !font-medium text-[1.22em] leading-tight !text-brand-ink truncate">
+                Blue Stars
               </h3>
-              <div className="text-[0.81em] text-[#f3eee5] font-sans truncate flex items-center gap-1.5 mt-0.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#7BC144] animate-pulse" />
-                <span>Dr. Amy Morgenstern&apos;s Assistant</span>
+              <div className="text-[0.8em] text-[#636973] font-sans truncate mt-0.5">
+                Dr. Amy Morgenstern&apos;s assistant
               </div>
             </div>
           </div>
 
           {/* Header Action Controls */}
-          <div className="flex items-center gap-0.5 sm:gap-1 z-10 flex-shrink-0">
+          <div className="flex items-center gap-0.5 sm:gap-1 flex-shrink-0">
             {speech.supported && (
               <button
                 type="button"
@@ -511,7 +487,7 @@ export function ChatBot() {
                 aria-pressed={speech.autoRead}
                 className={cn(
                   "w-10 h-10 sm:w-[2.1em] sm:h-[2.1em] rounded-[6px] flex items-center justify-center transition-colors cursor-pointer",
-                  speech.autoRead ? "bg-white/20 text-white" : "text-white/80 hover:text-white hover:bg-white/15"
+                  speech.autoRead ? "bg-brand-ink text-white" : "text-brand-ink/60 hover:text-brand-ink hover:bg-[#f3eee5]"
                 )}
               >
                 {speech.autoRead ? <Volume2 className="w-[1.05em] h-[1.05em]" /> : <VolumeX className="w-[1.05em] h-[1.05em]" />}
@@ -523,7 +499,7 @@ export function ChatBot() {
               onClick={handleResetChat}
               title="Restart conversation"
               aria-label="Restart conversation"
-              className="w-10 h-10 sm:w-[2.1em] sm:h-[2.1em] rounded-[6px] text-white/80 hover:text-white hover:bg-white/15 flex items-center justify-center transition-colors cursor-pointer"
+              className="w-10 h-10 sm:w-[2.1em] sm:h-[2.1em] rounded-[6px] text-brand-ink/60 hover:text-brand-ink hover:bg-[#f3eee5] flex items-center justify-center transition-colors cursor-pointer"
             >
               <RotateCcw className="w-[1.05em] h-[1.05em]" />
             </button>
@@ -533,7 +509,7 @@ export function ChatBot() {
               onClick={closeChat}
               title="Close chat"
               aria-label="Close chat"
-              className="w-10 h-10 sm:w-[2.1em] sm:h-[2.1em] rounded-[6px] text-white/80 hover:text-white hover:bg-white/15 flex items-center justify-center transition-colors cursor-pointer"
+              className="w-10 h-10 sm:w-[2.1em] sm:h-[2.1em] rounded-[6px] text-brand-ink/60 hover:text-brand-ink hover:bg-[#f3eee5] flex items-center justify-center transition-colors cursor-pointer"
             >
               <X className="w-[1.05em] h-[1.05em]" />
             </button>
@@ -541,13 +517,7 @@ export function ChatBot() {
         </header>
 
         {/* Conversation Body */}
-        <div className="flex-1 overflow-y-auto custom-scrollbar p-3.5 sm:p-4 space-y-3.5 bg-brand-bg font-sans">
-          {/* Timestamp Badge */}
-          <div className="text-center my-1">
-            <span className="text-[0.81em] font-semibold text-brand-gray font-heading bg-white px-3 py-1 rounded-full border border-brand-border shadow-2xs">
-              Today
-            </span>
-          </div>
+        <div className="flex-1 overflow-y-auto custom-scrollbar px-4 py-5 sm:px-5 space-y-4 bg-brand-ivory font-sans">
 
           {/* Rendered Messages */}
           {messages.map((message, index) => {
@@ -564,33 +534,31 @@ export function ChatBot() {
                 <div className="flex items-end gap-2 max-w-[88%] sm:max-w-[85%]">
                   {/* Bot Avatar Icon */}
                   {!isUser && (
-                    <div className="w-[1.8em] h-[1.8em] rounded-full bg-brand-navy flex items-center justify-center flex-shrink-0 shadow-2xs mb-0.5">
-                      <BrandStar className="w-[1.05em] h-[1.05em] text-white fill-white" />
+                    <div className="w-[1.7em] h-[1.7em] rounded-full border border-brand-ink/20 bg-white flex items-center justify-center flex-shrink-0 mb-0.5">
+                      <BrandStar className="w-[0.95em] h-[0.95em] text-brand-ink fill-brand-ink" />
                     </div>
                   )}
 
-                  {/* Bubble with Chatbase radii: 20px rounded, 4px tail */}
                   <div
                     className={cn(
-                      "rounded-[20px] p-[0.9em] text-[1em] leading-[1.48] font-sans shadow-2xs transition-all",
+                      "rounded-[14px] px-[1em] py-[0.8em] text-[1em] font-sans",
                       isUser
-                        ? "bg-brand-ink !text-white rounded-tr-[4px]"
-                        : "bg-white border border-brand-border text-brand-navy rounded-tl-[4px]"
+                        ? "bg-brand-ink !text-white rounded-br-[4px]"
+                        : "bg-white border border-brand-border text-brand-ink rounded-bl-[4px]"
                     )}
                   >
                     <p
                       className={cn(
-                        "whitespace-pre-line font-[500] text-[1em] leading-[1.48]",
-                        isUser ? "text-white !text-white" : "text-brand-navy"
+                        "whitespace-pre-line font-normal text-[1em] leading-[1.6]",
+                        isUser ? "!text-white" : "!text-brand-ink"
                       )}
-                      style={isUser ? { color: "#ffffff" } : { color: "#025269" }}
                     >
                       {message.text}
                     </p>
 
                     {/* Attached Action Link */}
                     {message.actionLink && (
-                      <div className="mt-3 pt-2.5 border-t border-brand-border/60">
+                      <div className="mt-3 pt-2.5 border-t border-brand-border">
                         <Link
                           href={message.actionLink.href}
                           target={
@@ -611,9 +579,9 @@ export function ChatBot() {
                           className={cn(
                             message.actionLink.href === HUBSPOT_CONSULTATION_URL
                               ? // Booking is the real CTA, so it stays a (compact) button
-                                "inline-block px-3.5 py-1.5 rounded-full text-[0.89em] font-bold font-heading transition-all shadow-xs bg-brand-ink hover:bg-brand-blue text-white"
+                                "inline-block px-3.5 py-1.5 rounded-full text-[0.87em] font-semibold font-heading transition-colors bg-brand-ink hover:bg-[#0e2547] !text-white"
                               : // "Learn more" pages are plain text links: wrap cleanly on mobile
-                                "inline text-[0.89em] font-semibold font-heading text-brand-blue underline underline-offset-2 decoration-brand-blue/40 hover:decoration-brand-blue break-words transition-colors"
+                                "inline text-[0.87em] font-semibold font-heading text-brand-ink underline underline-offset-4 decoration-brand-ink/30 hover:decoration-brand-ink break-words transition-colors"
                           )}
                         >
                           {message.actionLink.label}
@@ -638,10 +606,10 @@ export function ChatBot() {
                         aria-label={speech.speakingId === message.id ? "Stop reading" : "Read this reply aloud"}
                         className={cn(
                           "w-[1.8em] h-[1.8em] mb-0.5 rounded-full flex items-center justify-center flex-shrink-0 transition-colors cursor-pointer",
-                          "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40",
+                          "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-ink/40",
                           speech.speakingId === message.id
                             ? "bg-brand-ink text-white"
-                            : "text-brand-gray hover:text-brand-ink hover:bg-white"
+                            : "text-brand-ink/40 hover:text-brand-ink hover:bg-white"
                         )}
                       >
                         {speech.speakingId === message.id ? (
@@ -659,8 +627,8 @@ export function ChatBot() {
           {/* Topic pills: pick a topic to see its questions, tap a question to send it */}
           {!hasInteracted && (
             <div className="pt-2 space-y-2.5">
-              <div className="text-[0.81em] font-bold uppercase tracking-wider text-brand-gray font-heading px-1">
-                Choose a topic
+              <div className="text-[0.74em] font-semibold uppercase tracking-[0.16em] text-[#636973] font-heading px-0.5">
+                Common questions
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {QUESTION_CATEGORIES.map((cat) => (
@@ -681,15 +649,15 @@ export function ChatBot() {
                       type="button"
                       onClick={() => handleSendMessage(question)}
                       className={cn(
-                        "w-full text-left px-[1em] py-[0.7em] rounded-[12px] bg-white hover:bg-brand-sky",
-                        "border border-brand-border hover:border-brand-blue/40",
-                        "text-[0.96em] font-[500] text-brand-navy font-heading",
-                        "transition-all duration-150 shadow-2xs hover:shadow-xs",
+                        "w-full text-left px-[1em] py-[0.7em] rounded-[10px] bg-white hover:bg-[#f3eee5]",
+                        "border border-brand-border hover:border-brand-ink/30",
+                        "text-[0.95em] font-normal text-brand-ink font-sans",
+                        "transition-colors duration-150",
                         "flex items-center justify-between gap-2 group cursor-pointer"
                       )}
                     >
                       <span className="flex-1 leading-snug">{question}</span>
-                      <ChevronRight className="w-[1.1em] h-[1.1em] text-brand-blue/60 group-hover:text-brand-blue group-hover:translate-x-0.5 transition-transform flex-shrink-0" />
+                      <ChevronRight className="w-[1em] h-[1em] text-brand-ink/30 group-hover:text-brand-ink/70 transition-colors flex-shrink-0" />
                     </button>
                   ))}
                 </div>
@@ -700,13 +668,17 @@ export function ChatBot() {
           {/* Typing Indicator */}
           {isTyping && (
             <div className="flex items-end gap-2 animate-in fade-in duration-200">
-              <div className="w-[1.8em] h-[1.8em] rounded-full bg-brand-navy flex items-center justify-center flex-shrink-0 shadow-2xs mb-0.5">
-                <BrandStar className="w-[1.05em] h-[1.05em] text-white fill-white" />
+              <div className="w-[1.7em] h-[1.7em] rounded-full border border-brand-ink/20 bg-white flex items-center justify-center flex-shrink-0 mb-0.5">
+                <BrandStar className="w-[0.95em] h-[0.95em] text-brand-ink fill-brand-ink" />
               </div>
-              <div className="bg-white border border-brand-border rounded-[20px] rounded-tl-[4px] px-3.5 py-2.5 text-xs shadow-2xs flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink animate-bounce" />
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink animate-bounce [animation-delay:0.15s]" />
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink animate-bounce [animation-delay:0.3s]" />
+              <div
+                className="bg-white border border-brand-border rounded-[14px] rounded-bl-[4px] px-3.5 py-3 flex items-center gap-1.5"
+                role="status"
+                aria-label="Writing a reply"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink/50 animate-pulse" />
+                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink/50 animate-pulse [animation-delay:0.2s]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink/50 animate-pulse [animation-delay:0.4s]" />
               </div>
             </div>
           )}
@@ -718,17 +690,17 @@ export function ChatBot() {
         {hasInteracted && activeCategory && (
           <div
             id="chat-topic-questions"
-            className="max-h-[40%] overflow-y-auto custom-scrollbar bg-brand-bg border-t border-brand-border/60 px-3 py-2 flex flex-col gap-1"
+            className="max-h-[40%] overflow-y-auto custom-scrollbar bg-brand-ivory border-t border-brand-border px-3 py-2 flex flex-col gap-1"
           >
             {activeCategory.questions.map((question) => (
               <button
                 key={question}
                 type="button"
                 onClick={() => handleSendMessage(question)}
-                className="w-full text-left px-[0.9em] py-[0.55em] rounded-[10px] bg-white hover:bg-brand-sky border border-brand-border hover:border-brand-blue/40 text-[0.9em] leading-snug font-[500] font-heading text-brand-navy transition-colors flex items-center justify-between gap-2 group cursor-pointer"
+                className="w-full text-left px-[0.9em] py-[0.55em] rounded-[10px] bg-white hover:bg-[#f3eee5] border border-brand-border hover:border-brand-ink/30 text-[0.9em] leading-snug font-normal font-sans text-brand-ink transition-colors flex items-center justify-between gap-2 group cursor-pointer"
               >
                 <span className="flex-1">{question}</span>
-                <ChevronRight className="w-[1em] h-[1em] text-brand-blue/60 group-hover:text-brand-blue flex-shrink-0" />
+                <ChevronRight className="w-[1em] h-[1em] text-brand-ink/30 group-hover:text-brand-ink/70 flex-shrink-0" />
               </button>
             ))}
           </div>
@@ -736,7 +708,7 @@ export function ChatBot() {
         {hasInteracted && (
           <div
             className={cn(
-              "pl-3 py-2 bg-white border-t border-brand-border/60 flex items-center gap-1.5 overflow-x-auto",
+              "pl-3 py-2 bg-brand-ivory border-t border-brand-border flex items-center gap-1.5 overflow-x-auto",
               "[scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
               // Soft fade on the right edge hints that more chips scroll into view.
               "[mask-image:linear-gradient(to_right,black_calc(100%-2rem),transparent)]"
@@ -778,14 +750,14 @@ export function ChatBot() {
                   ? "Listening... tap stop when done"
                   : voice.state === "transcribing"
                     ? "Transcribing..."
-                    : "Message..."
+                    : "Type your question"
               }
               aria-label="Type your message"
               className={cn(
-                "w-full pl-4 py-2.5 rounded-full bg-brand-bg border border-brand-border",
+                "w-full pl-4 py-2.5 rounded-full bg-brand-ivory border border-brand-border",
                 voice.supported ? "pr-[5.5rem] sm:pr-[5.4em]" : "pr-12 sm:pr-[3em]",
-                "text-base sm:text-[1em] text-brand-navy placeholder:text-brand-gray",
-                "focus:outline-none focus:border-brand-ink focus:bg-white font-sans transition-all"
+                "text-base sm:text-[1em] text-brand-ink placeholder:text-[#636973] placeholder:text-[0.95em]",
+                "focus:outline-none focus:border-brand-ink/50 focus:bg-white font-sans transition-colors"
               )}
             />
 
@@ -807,12 +779,12 @@ export function ChatBot() {
                 title={voice.state === "recording" ? "Stop recording" : "Speak your question (English)"}
                 className={cn(
                   "absolute right-11 sm:right-[2.95em] w-9 h-9 sm:w-[2.1em] sm:h-[2.1em] rounded-full flex items-center justify-center transition-all",
-                  "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40",
+                  "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-ink/40",
                   voice.state === "recording"
                     ? "bg-red-500 text-white animate-pulse cursor-pointer"
                     : voice.state === "transcribing"
                       ? "text-brand-ink cursor-wait"
-                      : "text-brand-gray hover:text-brand-ink hover:bg-brand-sky cursor-pointer"
+                      : "text-brand-ink/50 hover:text-brand-ink hover:bg-[#f3eee5] cursor-pointer"
                 )}
               >
                 {voice.state === "recording" ? (
@@ -833,8 +805,8 @@ export function ChatBot() {
               className={cn(
                 "absolute right-1.5 w-9 h-9 sm:w-[2.1em] sm:h-[2.1em] rounded-full flex items-center justify-center transition-all",
                 inputValue.trim()
-                  ? "bg-brand-ink hover:bg-brand-blue text-white cursor-pointer shadow-2xs hover:scale-105"
-                  : "bg-transparent text-brand-gray/40 cursor-not-allowed"
+                  ? "bg-brand-ink hover:bg-[#0e2547] text-white cursor-pointer"
+                  : "bg-transparent text-brand-ink/25 cursor-not-allowed"
               )}
             >
               <Send className="w-[1.05em] h-[1.05em] ml-0.5" />
@@ -842,7 +814,7 @@ export function ChatBot() {
           </div>
 
           {voicePending ? (
-            <div role="status" className="px-3 flex items-center gap-2 text-[0.81em] leading-snug font-sans text-brand-navy">
+            <div role="status" className="px-3 flex items-center gap-2 text-[0.81em] leading-snug font-sans text-brand-ink">
               <Loader2 className="w-3 h-3 animate-spin text-brand-ink flex-shrink-0" />
               <span className="flex-1">Sending… tap the message to edit it.</span>
               <button
@@ -851,7 +823,7 @@ export function ChatBot() {
                   setVoicePending(false);
                   inputRef.current?.focus();
                 }}
-                className="px-2 py-1 -my-1 rounded-full font-bold font-heading text-brand-blue hover:bg-brand-sky cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40"
+                className="px-2 py-1 -my-1 rounded-full font-semibold font-heading text-brand-ink underline underline-offset-2 hover:bg-[#f3eee5] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-ink/40"
               >
                 Edit
               </button>
@@ -862,7 +834,7 @@ export function ChatBot() {
             </p>
           ) : (
             voice.supported && (
-              <p className="px-3 text-[0.74em] leading-snug text-brand-gray font-sans [@media(max-height:500px)]:hidden">
+              <p className="px-3 text-[0.72em] leading-snug text-[#636973] font-sans [@media(max-height:500px)]:hidden">
                 Voice input is English only. Audio is sent to Groq for transcription and not stored.
               </p>
             )
@@ -894,12 +866,12 @@ function CategoryPill({
       aria-expanded={active}
       aria-controls={active ? controls : undefined}
       className={cn(
-        "rounded-full font-[600] font-heading whitespace-nowrap border transition-colors flex-shrink-0 cursor-pointer shadow-2xs",
-        "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/40",
+        "rounded-full font-medium font-heading whitespace-nowrap border transition-colors flex-shrink-0 cursor-pointer",
+        "focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-ink/40",
         compact ? "px-[0.9em] py-[0.3em] text-[0.85em]" : "px-[1em] py-[0.45em] text-[0.9em]",
         active
           ? "bg-brand-ink border-brand-ink text-white"
-          : "bg-white border-brand-border text-brand-navy hover:border-brand-blue/50 hover:bg-brand-sky"
+          : "bg-white border-brand-border text-brand-ink hover:border-brand-ink/30 hover:bg-[#f3eee5]"
       )}
     >
       {label}

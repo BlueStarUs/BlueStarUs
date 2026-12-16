@@ -207,3 +207,32 @@ Running `node scripts/validate-seo-migration.js` yields:
 5. **Monitor Coverage Report:** Over the first 14 days, check the *Pages* report for 301 redirect confirmation and ensure 0 legacy URLs 404 unexpectedly.
 6. **GA4 Realtime Verification:** Perform a test search on `/blogs` and submit a test inquiry on `/contact` to confirm events register in GA4 Realtime DebugView.
 
+
+---
+
+## 8. Pre-Launch Re-Check (December 16, 2026)
+
+Run against a production build with `node scripts/prelaunch-check.mjs <base-url>` (the
+`scripts/validate-seo-migration.js` referenced in section 6 is not in the repository; the new
+script replaces it and tests the running site rather than the config).
+
+- **Redirects:** 372 rules, each requested with and without the trailing slash WordPress used:
+  744/744 land on the expected page with permanent (308) redirects in at most two hops.
+  - Fixed: the 36 old category URLs for *UC PIQs & Essays* and *STEM & Research* were landing on
+    a broken filter, because Next.js decodes `%26` in redirect destinations and the `&` split the
+    query string. They now use category slugs (`/blogs?category=uc-piqs-essays`,
+    `/blogs?category=stem-research`), which the blog listing accepts.
+  - Added: `/11x-higher-than-stanfords-own-admission-rate-its-the-blue-stars-way` (the original
+    permalink, still linked from a UCLA post) and the two event redirects that were in
+    `redirects-data.ts` but missing from `redirect-map.json`.
+  - Note: Next.js answers `permanent: true` with **308**, not 301. Search engines treat both as
+    permanent moves.
+- **Links:** all 249 sitemap pages crawled; 376 internal links and images checked; 0 broken.
+  89 absolute `https://bluestars.us/...` links inside blog posts now point straight at their
+  final pages, so they no longer depend on a redirect.
+- **Strategy Consultation:** 62 blog links to the private 75-minute Strategy Consultation booking
+  page (HubSpot `discovery-session`) now point to the Initial Consultation, and blog pages rewrite
+  any that are re-added through the admin.
+- **Still to do at launch:** point both `bluestars.us` and `www.bluestars.us` at Vercel with one
+  set as the primary domain (that redirect is configured in Vercel, not in code), then follow the
+  checklist in section 7.

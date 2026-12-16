@@ -268,17 +268,17 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   },
   {
     source: "/category/application-essay-writing",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
     source: "/category/series/application-essay-writing",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/application-essay-writing",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
@@ -418,32 +418,32 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   },
   {
     source: "/category/extracurriculars-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/series/extracurriculars-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/extracurriculars-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/extracurriculars-and-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/series/extracurriculars-and-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/extracurriculars-and-summer-programs",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
@@ -508,17 +508,17 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   },
   {
     source: "/category/medical-school-admissions",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/series/medical-school-admissions",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/medical-school-admissions",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
@@ -538,17 +538,17 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   },
   {
     source: "/category/research",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/series/research",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/research",
-    destination: "/blogs?category=STEM+%26+Research",
+    destination: "/blogs?category=stem-research",
     permanent: true,
   },
   {
@@ -628,17 +628,17 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   },
   {
     source: "/category/uc-personal-insight-question",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
     source: "/category/series/uc-personal-insight-question",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
     source: "/category/college-admissions-tips/uc-personal-insight-question",
-    destination: "/blogs?category=UC+PIQs+%26+Essays",
+    destination: "/blogs?category=uc-piqs-essays",
     permanent: true,
   },
   {
@@ -1089,6 +1089,11 @@ export const MIGRATION_REDIRECTS: RedirectRule[] = [
   {
     source: "/16-things-your-11th-grader-should-be-doing-now-for-top-college-admissions",
     destination: "/blogs/16-things-your-11th-grader-should-be-doing-now-for-top-college-admissions",
+    permanent: true,
+  },
+  {
+    source: "/11x-higher-than-stanfords-own-admission-rate-its-the-blue-stars-way",
+    destination: "/blogs/11x-higher-than-standfords-own-admission-rate",
     permanent: true,
   },
   {

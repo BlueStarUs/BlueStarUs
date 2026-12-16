@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://bluestars.us/resources/faq",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Admissions FAQ & Knowledge Base - Blue Stars",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "College Admissions FAQ & Knowledge Base | Blue Stars",
     description:
       "Comprehensive answers to top admissions questions covering college list strategy, Common App personal statements, UC PIQs, testing, and financial aid.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 

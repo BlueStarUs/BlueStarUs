@@ -7,13 +7,9 @@ import {
   ArrowRight,
   CheckCircle2,
   Sparkles,
-  Palette,
   Award,
-  Layers,
   Star,
   Quote,
-  ShieldCheck,
-  Compass,
 } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
 import gsap from "gsap";
@@ -31,6 +27,7 @@ if (typeof window !== "undefined") {
 }
 
 function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: string }) {
+  // Toned down for the boutique look: a thin navy tick, no filled colour disc.
   return (
     <svg
       className={className}
@@ -39,11 +36,11 @@ function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: 
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="10" cy="10" r="10" fill="#1166B0" />
       <path
-        d="M6 10.2L8.7 12.8L14 7.5"
-        stroke="white"
-        strokeWidth="2"
+        d="M5.5 10.4L8.6 13.3L14.5 7"
+        stroke="#12305A"
+        strokeOpacity="0.55"
+        strokeWidth="1.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -449,7 +446,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all duration-300 hover:-translate-y-1.5 p-6 flex flex-col justify-between group"
               >
                 <div>
-                  <span className="inline-block px-2.5 py-1 rounded-[5px] bg-[#f5f1ea] text-brand-blue text-[11px] font-bold font-heading mb-3">
+                  <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-ink/70 font-heading mb-3">
                     {item.kicker}
                   </span>
 
@@ -464,7 +461,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                   <div className="space-y-2.5 pt-4 border-t border-[#e9e3d8] mb-6">
                     {item.bullets.map((b) => (
                       <div key={b} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-brand-navy font-sans leading-snug">
-                        <CheckCircle2 className="w-4 h-4 text-[#2F9E5C] flex-shrink-0 mt-0.5" />
+                        <BlueCircleCheck className="w-4 h-4 flex-shrink-0 mt-0.5" />
                         <span>{b}</span>
                       </div>
                     ))}
@@ -484,7 +481,6 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
-              <Sparkles className="w-3.5 h-3.5 text-[#38bdf8]" />
               <span>THE BLUE STARS FORMULA</span>
             </div>
 

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: `${SITE_CONFIG.url}/terms-of-service`,
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Stars Terms of Service",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Terms of Service | Blue Stars Admissions Consulting",
     description:
       "Review the Terms of Service governing the use of Blue Stars Admissions Consulting services.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 

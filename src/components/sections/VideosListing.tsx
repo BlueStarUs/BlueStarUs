@@ -6,12 +6,8 @@ import Link from "next/link";
 import {
   Video,
   Play,
-  Clock,
-  User,
   X,
   Search,
-  Sparkles,
-  Calendar,
   BookOpen,
   ArrowRight,
   Tv,
@@ -245,19 +241,17 @@ export function VideosListing() {
 
                 {/* Big Animated Play Button */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-blue/95 text-white flex items-center justify-center shadow-[0_1px_3px_rgba(18,48,90,0.05)] group-hover:scale-110 group-hover:bg-brand-blue transition-all duration-300">
-                    <Play className="w-7 h-7 sm:w-8 sm:h-8 fill-current ml-1 text-white" />
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/90 text-brand-ink flex items-center justify-center shadow-sm transition-colors duration-300 group-hover:bg-white">
+                    <Play className="w-7 h-7 sm:w-8 sm:h-8 fill-current ml-1" />
                   </div>
                 </div>
 
                 {/* Badges */}
                 <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-[5px] bg-brand-navy/90 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-wider font-heading border border-white/20">
-                  <Sparkles className="w-3.5 h-3.5 text-[#38bdf8]" />
                   <span>Featured Masterclass</span>
                 </div>
 
                 <div className="absolute bottom-4 right-4 text-white text-xs font-bold px-2.5 py-1 rounded-[5px] bg-black/80 flex items-center gap-1.5 backdrop-blur-xs">
-                  <Clock className="w-3.5 h-3.5" />
                   <span>{featuredVideo.duration}</span>
                 </div>
               </div>
@@ -271,7 +265,7 @@ export function VideosListing() {
                     </span>
                     {featuredVideo.publishedAt && (
                       <span className="text-xs text-brand-text/70 flex items-center gap-1">
-                        &bull; <Calendar className="w-3 h-3 inline" /> {featuredVideo.publishedAt}
+                        &middot; {featuredVideo.publishedAt}
                       </span>
                     )}
                   </div>
@@ -283,8 +277,7 @@ export function VideosListing() {
                     {featuredVideo.title}
                   </h3>
 
-                  <div className="flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-brand-blue font-heading mb-3">
-                    <User className="w-3.5 h-3.5" />
+                  <div className="text-xs sm:text-[13px] font-medium text-brand-ink/80 font-heading mb-3">
                     <span>Speaker: {featuredVideo.speaker}</span>
                   </div>
 
@@ -317,7 +310,6 @@ export function VideosListing() {
                     href="/free-workbook"
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-[5px] text-xs sm:text-[13px] font-bold text-brand-navy bg-[#f5f1ea] hover:bg-[#f3eee5] transition-all font-heading"
                   >
-                    <BookOpen className="w-4 h-4 text-brand-blue" />
                     <span>Download Workbook</span>
                   </Link>
                 </div>
@@ -450,20 +442,18 @@ export function VideosListing() {
 
                           {/* Play Button Overlay */}
                           <div className="absolute inset-0 flex items-center justify-center">
-                            <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-brand-blue/90 text-white flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-brand-blue transition-all duration-300">
-                              <Play className="w-6 h-6 fill-current ml-0.5 text-white" />
+                            <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-white/90 text-brand-ink flex items-center justify-center shadow-sm transition-colors duration-300 group-hover:bg-white">
+                              <Play className="w-5 h-5 fill-current ml-0.5" />
                             </div>
                           </div>
 
                           {/* Playlist / Category Pill */}
-                          <div className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-[5px] bg-brand-navy/90 backdrop-blur-xs text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
-                            <Video className="w-3 h-3 text-[#38bdf8]" />
+                          <div className="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-[5px] bg-brand-ink/85 backdrop-blur-xs text-white text-[10.5px] font-semibold uppercase tracking-wider font-heading">
                             <span>{playlistCat}</span>
                           </div>
 
                           {/* Duration Pill */}
-                          <div className="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2 py-0.5 rounded-[5px] bg-black/80 flex items-center gap-1 backdrop-blur-xs">
-                            <Clock className="w-3 h-3" />
+                          <div className="absolute bottom-3 right-3 text-white text-[11px] font-semibold px-2 py-0.5 rounded-[5px] bg-black/70 backdrop-blur-xs">
                             <span>{video.duration}</span>
                           </div>
                         </div>
@@ -483,9 +473,8 @@ export function VideosListing() {
                             {video.title}
                           </h3>
 
-                          <div className="flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-brand-blue font-heading mb-3">
-                            <User className="w-3.5 h-3.5 flex-shrink-0" />
-                            <span className="truncate">{video.speaker}</span>
+                          <div className="text-xs sm:text-[13px] font-medium text-brand-ink/80 font-heading mb-3">
+                            <span className="truncate block">{video.speaker}</span>
                           </div>
 
                           <p className="text-[13.5px] sm:text-[14px] leading-[22px] text-brand-text font-sans mb-4 line-clamp-3">
@@ -554,20 +543,18 @@ export function VideosListing() {
 
                         {/* Play Button Overlay */}
                         <div className="absolute inset-0 flex items-center justify-center">
-                          <div className="w-12 h-12 rounded-full bg-brand-blue/90 text-white flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-brand-blue transition-all duration-300">
-                            <Play className="w-5 h-5 fill-current ml-0.5 text-white" />
+                          <div className="w-12 h-12 rounded-full bg-white/90 text-brand-ink flex items-center justify-center shadow-sm transition-colors duration-300 group-hover:bg-white">
+                            <Play className="w-5 h-5 fill-current ml-0.5" />
                           </div>
                         </div>
 
                         {/* Playlist Pill */}
                         <div className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-[4px] bg-brand-navy/90 backdrop-blur-xs text-white text-[10px] font-bold uppercase tracking-wider font-heading border border-white/20">
-                          <Video className="w-2.5 h-2.5 text-[#38bdf8]" />
                           <span>{playlistCat}</span>
                         </div>
 
                         {/* Duration Pill */}
                         <div className="absolute bottom-2.5 right-2.5 text-white text-[10.5px] font-bold px-2 py-0.5 rounded-[4px] bg-black/80 flex items-center gap-1 backdrop-blur-xs">
-                          <Clock className="w-3 h-3" />
                           <span>{video.duration}</span>
                         </div>
                       </div>
@@ -581,7 +568,7 @@ export function VideosListing() {
                             </span>
                             {video.publishedAt && (
                               <span className="text-[11.5px] text-brand-text/70 flex items-center gap-1">
-                                <Calendar className="w-3 h-3 inline" /> {video.publishedAt}
+                                {video.publishedAt}
                               </span>
                             )}
                           </div>
@@ -593,8 +580,7 @@ export function VideosListing() {
                             {video.title}
                           </h3>
 
-                          <div className="flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-brand-blue font-heading mb-2">
-                            <User className="w-3.5 h-3.5 flex-shrink-0" />
+                          <div className="text-xs sm:text-[13px] font-medium text-brand-ink/80 font-heading mb-2">
                             <span>Speaker: {video.speaker}</span>
                           </div>
 

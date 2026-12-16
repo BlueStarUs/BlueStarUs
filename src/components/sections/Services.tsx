@@ -78,7 +78,7 @@ export function Services() {
                       <span className="block font-display text-[26px] sm:text-[30px] text-brand-ink leading-tight group-hover:text-brand-blue transition-colors">
                         {s.title}
                       </span>
-                      <span className="block text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#7a7f88] mt-2 mb-3">
+                      <span className="block text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mt-2 mb-3">
                         {s.when}
                       </span>
                       <span className="block text-[15px] leading-[1.7] text-[#5b6472]">{s.description}</span>
@@ -90,7 +90,7 @@ export function Services() {
             </ol>
 
             <div className="mt-8">
-              <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-[#7a7f88] mb-3">
+              <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-3">
                 Included where your student needs it
               </p>
               <ul className="flex flex-wrap gap-x-6 gap-y-2">

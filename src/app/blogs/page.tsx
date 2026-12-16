@@ -6,6 +6,10 @@ import { CTA } from "@/components/sections/CTA";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { BLOG_POSTS } from "@/lib/blogs-data";
 
+// The listing never shows full article bodies, so leave them out of the page payload
+// (they made /blogs about 0.5 MB of HTML on its own).
+const LISTING_POSTS = BLOG_POSTS.map(({ contentHtml: _contentHtml, ...post }) => post);
+
 export const metadata: Metadata = {
   title: "College Admissions Blog & Strategy Guides",
   description:
@@ -62,7 +66,7 @@ export default function BlogsPage() {
           </div>
         }
       >
-        <BlogListing initialPosts={BLOG_POSTS} />
+        <BlogListing initialPosts={LISTING_POSTS} />
       </Suspense>
 
       {/* Consultation CTA */}

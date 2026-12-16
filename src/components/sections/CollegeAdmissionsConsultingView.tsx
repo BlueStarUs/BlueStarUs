@@ -6,11 +6,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   CheckCircle2,
-  Sparkles,
-  Laptop,
-  GraduationCap,
-  ShieldCheck,
-  BarChart3,
   Quote,
   Star,
 } from "lucide-react";
@@ -28,6 +23,7 @@ if (typeof window !== "undefined") {
 }
 
 function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: string }) {
+  // Toned down for the boutique look: a thin navy tick, no filled colour disc.
   return (
     <svg
       className={className}
@@ -36,11 +32,11 @@ function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: 
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="10" cy="10" r="10" fill="#1166B0" />
       <path
-        d="M6 10.2L8.7 12.8L14 7.5"
-        stroke="white"
-        strokeWidth="2"
+        d="M5.5 10.4L8.6 13.3L14.5 7"
+        stroke="#12305A"
+        strokeOpacity="0.55"
+        strokeWidth="1.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -234,7 +230,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
 
               <div className="relative z-10">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-xs font-bold font-heading mb-4">
-                  <Sparkles className="w-3.5 h-3.5" />
                   <span>Key Benefits</span>
                 </div>
 
@@ -341,9 +336,9 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
             >
               <div>
-                <div className="w-[52px] h-[52px] rounded-[6px] bg-[#f5f1ea] text-brand-blue flex items-center justify-center mb-5 shadow-xs transition-transform duration-300 group-hover:scale-105">
-                  <Laptop className="w-6 h-6" />
-                </div>
+                <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
+                  01
+                </span>
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Curiosity &amp; Intellectual Passion
                 </h3>
@@ -371,9 +366,9 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
             >
               <div>
-                <div className="w-[52px] h-[52px] rounded-[6px] bg-[#f3eee5] text-[#2F9E5C] flex items-center justify-center mb-5 shadow-xs transition-transform duration-300 group-hover:scale-105">
-                  <GraduationCap className="w-6 h-6" />
-                </div>
+                <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
+                  02
+                </span>
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Authentic Student Voice
                 </h3>
@@ -401,9 +396,9 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
             >
               <div>
-                <div className="w-[52px] h-[52px] rounded-[6px] bg-[#f5f1ea] text-brand-blue flex items-center justify-center mb-5 shadow-xs transition-transform duration-300 group-hover:scale-105">
-                  <ShieldCheck className="w-6 h-6" />
-                </div>
+                <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
+                  03
+                </span>
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Confidence &amp; Resilience
                 </h3>
@@ -431,9 +426,9 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
             >
               <div>
-                <div className="w-[52px] h-[52px] rounded-[6px] bg-[#f3eee5] text-[#2F9E5C] flex items-center justify-center mb-5 shadow-xs transition-transform duration-300 group-hover:scale-105">
-                  <BarChart3 className="w-6 h-6" />
-                </div>
+                <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
+                  04
+                </span>
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Balanced &amp; Strategic Positioning
                 </h3>
@@ -474,7 +469,6 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-8 items-center relative z-10">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
-                  <Sparkles className="w-3.5 h-3.5 text-[#38bdf8]" />
                   <span>MAKE ADMISSIONS STRESS-FREE</span>
                 </div>
 

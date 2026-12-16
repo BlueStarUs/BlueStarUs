@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "kb:build": "tsx scripts/build-kb.ts",
-    "kb:test": "tsx scripts/test-kb-search.ts"
+    "kb:test": "tsx scripts/test-kb-search.ts",
+    "chat:check-links": "tsx scripts/check-chatbot-links.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.117.2",

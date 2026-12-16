@@ -31,6 +31,7 @@ import {
   BLOG_POSTS,
 } from "@/lib/blogs-data";
 import { HUBSPOT_CONSULTATION_URL } from "@/lib/constants";
+import { rewriteLegacyBookingLinks } from "@/lib/links";
 import { cn } from "@/lib/utils";
 
 interface PageProps {
@@ -115,7 +116,8 @@ function extractHeadingsFromHtml(html?: string): TocItem[] {
 function processBlogContentHtml(html?: string): string {
   if (!html) return "";
 
-  let cleaned = html;
+  // Never link the private 75-minute Strategy Consultation from public pages.
+  let cleaned = rewriteLegacyBookingLinks(html);
 
   // 1. Clean nested double <p><p> and empty paragraphs that create huge gaps
   cleaned = cleaned.replace(/<p>\s*<p>/gi, "<p>");
@@ -154,11 +156,11 @@ function processBlogContentHtml(html?: string): string {
     // Map known team member images to sharp local assets
     if (src) {
       if (src.includes("Helen-Ingerson")) {
-        src = "/images/teams/Helen-Ingerson-Upscaled.png";
+        src = "/images/teams/Helen-Ingerson-Upscaled.webp";
       } else if (src.includes("Dr-M-Upscaled") || src.includes("Dr-Amy-Morgenstern")) {
-        src = "/images/teams/Dr_Amy_Morgenstern.png";
+        src = "/images/teams/Dr_Amy_Morgenstern.webp";
       } else if (src.includes("Samuel-Ori") || src.includes("Samuel-Ortiz")) {
-        src = "/images/teams/Samuel-Ortiz.png";
+        src = "/images/teams/Samuel-Ortiz.webp";
       } else if (src.includes("Wai-Cheng")) {
         src = "/images/teams/Wai-Cheng-Headshot.webp";
       }
