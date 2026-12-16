@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: `${SITE_CONFIG.url}/privacy-policy`,
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Stars Privacy Policy",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy | Blue Stars Admissions Consulting",
     description:
       "Learn how Blue Stars Admissions Consulting protects your personal data and online privacy.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 

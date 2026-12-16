@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: "https://bluestars.us/art-admissions",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Art Admissions Consulting - Blue Stars Admissions Consulting",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Art Admissions Consulting & Portfolio Mentorship | Blue Stars",
     description:
       "Build a stunning visual art portfolio and compelling artist statement with MFA-led mentorship from Dr. Amy Morgenstern. Proven acceptances to RISD, Pratt, and Parsons.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 

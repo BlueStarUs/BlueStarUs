@@ -5,12 +5,7 @@ import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import {
   ArrowRight,
-  Compass,
-  Award,
   CheckCircle2,
-  Calendar,
-  Sparkles,
-  Target,
   Star,
   Quote,
 } from "lucide-react";
@@ -50,7 +45,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const canonicalUrl = `https://bluestars.us/services/${slug}`;
-  const ogImage = "/images/og-image.png";
+  const ogImage = "/images/og-image.jpg";
 
   return {
     title: `${service.title} - Admissions Consulting`,
@@ -81,6 +76,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: string }) {
+  // Toned down for the boutique look: a thin navy tick, no filled colour disc.
   return (
     <svg
       className={className}
@@ -89,11 +85,11 @@ function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: 
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="10" cy="10" r="10" fill="#1166B0" />
       <path
-        d="M6 10.2L8.7 12.8L14 7.5"
-        stroke="white"
-        strokeWidth="2"
+        d="M5.5 10.4L8.6 13.3L14.5 7"
+        stroke="#12305A"
+        strokeOpacity="0.55"
+        strokeWidth="1.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -254,7 +250,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
               <div className="relative z-10">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-xs font-bold font-heading mb-4">
-                  <Sparkles className="w-3.5 h-3.5" />
                   <span>Program Profile</span>
                 </div>
 
@@ -330,18 +325,10 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 </svg>
 
                 <div className="relative z-10">
-                  {/* Icon Squircle Badge */}
-                  <div
-                    className={cn(
-                      "w-[56px] h-[56px] rounded-[5px] grid place-items-center mb-5 transition-transform duration-300 group-hover:scale-105 shadow-xs",
-                      idx % 2 === 0 ? "bg-[#f5f1ea] text-brand-blue" : "bg-[#f3eee5] text-[#2F9E5C]"
-                    )}
-                  >
-                    {idx === 0 && <Compass className="w-6 h-6 stroke-[2.2]" />}
-                    {idx === 1 && <Target className="w-6 h-6 stroke-[2.2]" />}
-                    {idx === 2 && <Calendar className="w-6 h-6 stroke-[2.2]" />}
-                    {idx === 3 && <Award className="w-6 h-6 stroke-[2.2]" />}
-                  </div>
+                  {/* Quiet editorial numeral in place of an icon badge */}
+                  <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
+                    {String(idx + 1).padStart(2, "0")}
+                  </span>
 
                   <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy mb-2.5 font-heading leading-snug">
                     {pillar.title}
@@ -379,7 +366,6 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-8 items-center relative z-10">
                 <div>
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
-                    <Sparkles className="w-3.5 h-3.5 text-[#38bdf8]" />
                     <span>{service.consultationBanner.kicker}</span>
                   </div>
 

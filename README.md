@@ -97,6 +97,21 @@ npm run build
 npm run start
 ```
 
+### Pre-launch checks
+
+```bash
+# With a build running (locally or a Vercel preview URL):
+node scripts/prelaunch-check.mjs http://localhost:3000
+
+# Chatbot never links the private 75-minute Strategy Consultation:
+npm run chat:check-links
+```
+
+`prelaunch-check.mjs` requests every old WordPress URL in `redirects/redirect-map.json` (with and
+without the trailing slash) and checks that it lands on the right page permanently, then crawls
+every page in the sitemap for broken internal links and images. Keep `redirect-map.json` and
+`src/lib/redirects-data.ts` in step when adding redirects.
+
 ## Features
 
 - **Pixel-Accurate Fidelity**: Exact reproduction of typography, color palette, responsive breakpoints, masks, shadows, and content from the provided design.

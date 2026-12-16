@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Personalized admissions consulting to help high school students navigate competitive college applications, build authentic spikes, and gain admission to top universities.",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Stars Admissions Consulting - Expert College Planning & Admissions Guidance",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "Blue Stars Admissions Consulting",
     description:
       "Personalized admissions consulting to help high school students navigate competitive college applications, build authentic spikes, and gain admission to top universities.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
@@ -124,7 +124,7 @@ export default function RootLayout({
         <Script
           id="hs-script-loader"
           strategy="lazyOnload"
-          src="//js.hs-scripts.com/20571161.js"
+          src="https://js.hs-scripts.com/20571161.js"
         />
 
         <ScrollToTop />

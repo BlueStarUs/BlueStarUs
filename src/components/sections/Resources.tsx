@@ -1,16 +1,13 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, CalendarDays, FileEdit, ArrowRight } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { ArrowRight } from "lucide-react";
 
 interface ResourceArticleItem {
   id: string;
   title: string;
   description: string;
   image: string;
-  icon: React.ComponentType<{ className?: string }>;
-  accent: "green" | "blue";
   href: string;
 }
 
@@ -20,8 +17,6 @@ const RESOURCES_DATA: ResourceArticleItem[] = [
     title: "Harvard, Stanford, CMU, NYU & More: Blue Stars 2026 Admissions Results",
     description: "Explore the standout early and regular decision results, top scholarship awards, and strategic insights.",
     image: "/images/resources/guides/Ivy_League_Top_20_Admissions_Playbook.png",
-    icon: GraduationCap,
-    accent: "blue",
     href: "/blogs/college-admissions-results-2026-blue-stars",
   },
   {
@@ -29,8 +24,6 @@ const RESOURCES_DATA: ResourceArticleItem[] = [
     title: "The CS Job Crisis: What Parents & Students Must Know About STEM Careers",
     description: "Strategic insights into AI-resistant majors, tech job market shifts, and high-impact undergraduate positioning.",
     image: "/images/services/research-internships/Original_Independent_Research_Capstone.png",
-    icon: CalendarDays,
-    accent: "green",
     href: "/blogs/cs-job-crisis-future-of-stem-careers-2026",
   },
   {
@@ -38,8 +31,6 @@ const RESOURCES_DATA: ResourceArticleItem[] = [
     title: "Demystifying the University of California Personal Insight Questions",
     description: "A comprehensive guide to answering all 8 UC PIQ prompts, avoiding cliché traps, and highlighting authentic impact.",
     image: "/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png",
-    icon: FileEdit,
-    accent: "blue",
     href: "/blogs/demystifying-the-uc-personal-insight-questions",
   },
 ];
@@ -87,8 +78,6 @@ export function Resources() {
         {/* 3 Articles Grid (Responsive across mobile, tablet, and 1360px viewport) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 lg:gap-8">
           {RESOURCES_DATA.map((article) => {
-            const Icon = article.icon;
-            const isBlue = article.accent === "blue";
 
             return (
               <article
@@ -100,7 +89,7 @@ export function Resources() {
                   <svg viewBox="0 0 100 100" fill="none" className="w-full h-full">
                     <path
                       d="M100 0V100H0C55.23 100 100 55.23 100 0Z"
-                      fill={isBlue ? "#f3eee5" : "#f3eee5"}
+                      fill="#f3eee5"
                       opacity="0.85"
                     />
                   </svg>
@@ -116,53 +105,10 @@ export function Resources() {
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
 
-                  {/* Wave Divider Between Image and Content Area */}
-                  <div className="absolute -bottom-[1px] left-0 right-0 w-full overflow-hidden leading-none z-10 pointer-events-none">
-                    <svg
-                      viewBox="0 0 380 40"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="w-full h-8 sm:h-10 block"
-                      preserveAspectRatio="none"
-                    >
-                      {/* Organic colored accent stroke along the wave */}
-                      <path
-                        d="M0 22C80 34 160 36 240 20C300 9 345 10 380 16"
-                        stroke={isBlue ? "#79bbf0" : "#5eead4"}
-                        strokeWidth="4"
-                        strokeLinecap="round"
-                        opacity="0.85"
-                      />
-                      {/* Crisp White Fill transitioning to Card Body */}
-                      <path
-                        d="M0 22C80 34 160 36 240 20C300 9 345 10 380 16V40H0Z"
-                        fill="#FFFFFF"
-                      />
-                    </svg>
-                  </div>
                 </Link>
 
-                {/* Content Area with Floating Squircle Icon */}
-                <div className="relative p-6 pt-9 sm:p-7 sm:pt-9 flex-1 flex flex-col justify-between z-10">
-                  {/* Floating Squircle Icon Overlapping the Wave */}
-                  <div className="absolute -top-7 left-6 z-20">
-                    <div
-                      className={cn(
-                        "w-[52px] h-[52px] rounded-[16px] border-[3px] border-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] grid place-items-center transition-transform duration-300 group-hover:scale-105",
-                        isBlue
-                          ? "bg-gradient-to-b from-[#faf7f2] to-[#faf7f2]"
-                          : "bg-gradient-to-b from-[#faf7f2] to-[#faf7f2]"
-                      )}
-                    >
-                      <Icon
-                        className={cn(
-                          "w-6 h-6 stroke-[2.2]",
-                          isBlue ? "text-brand-blue" : "text-[#2F9E5C]"
-                        )}
-                      />
-                    </div>
-                  </div>
-
+                {/* Content Area */}
+                <div className="relative p-6 sm:p-7 flex-1 flex flex-col justify-between z-10">
                   <div>
                     {/* Article Title */}
                     <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading leading-[1.3] mb-2.5">
@@ -181,6 +127,7 @@ export function Resources() {
                   <div>
                     <Link
                       href={article.href}
+                      aria-label={`Read more: ${article.title}`}
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] bg-brand-ink hover:bg-brand-blue text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98]"
                     >
                       <span>Read More</span>

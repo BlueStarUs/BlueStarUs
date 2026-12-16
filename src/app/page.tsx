@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     url: "https://bluestars.us",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Stars Admissions Consulting",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Blue Stars Admissions Consulting | College Admissions Counselors",
     description:
       "Personalized admissions consulting to help high school students navigate competitive college applications, build authentic spikes, and gain admission to top universities.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 

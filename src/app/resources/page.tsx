@@ -4,18 +4,9 @@ import Image from "next/image";
 import { Metadata } from "next";
 import {
   ArrowRight,
-  BookOpen,
-  Radio,
-  Video,
-  HelpCircle,
-  Newspaper,
-  Award,
   Download,
   CheckCircle2,
-  Calendar,
-  Clock,
-  Sparkles,
-  ExternalLink,
+  Play,
 } from "lucide-react";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 import { ServiceFAQAccordion } from "@/components/sections/ServiceFAQAccordion";
@@ -41,7 +32,7 @@ export const metadata: Metadata = {
     url: "https://bluestars.us/resources",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Stars Admissions Consulting Resources & Insights",
@@ -53,7 +44,7 @@ export const metadata: Metadata = {
     title: "College Admissions Resources & Toolkits | Blue Stars",
     description:
       "Comprehensive college admissions guides, live webinars, video masterclasses, FAQs, and expert insights designed to guide high school students toward top colleges.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
@@ -66,8 +57,6 @@ const RESOURCE_HUBS = [
       "Comprehensive, downloadable PDF blueprints, UC PIQ handbooks, Common App checklists, and 4-year planning roadmaps.",
     href: "/resources/guides",
     badge: "6 Comprehensive Guides",
-    accent: "blue" as const,
-    icon: BookOpen,
     highlights: [
       "Ivy League & Top 20 Admissions Playbook",
       "UC PIQ Writing Mastery Handbook",
@@ -83,8 +72,6 @@ const RESOURCE_HUBS = [
       "Interactive masterclasses and live strategy breakdowns hosted by Dr. Amy Morgenstern and our senior counseling team with live Q&A.",
     href: "/resources/webinars",
     badge: "Upcoming & On-Demand",
-    accent: "green" as const,
-    icon: Radio,
     highlights: [
       "Demystifying Top 20 Admissions Strategy",
       "Cracking the UC System (Berkeley & UCLA)",
@@ -100,8 +87,6 @@ const RESOURCE_HUBS = [
       "Curated admissions video tutorials, student journey interviews, and campus insight tours to watch at your own pace.",
     href: "/resources/videos",
     badge: "15+ Free Videos",
-    accent: "blue" as const,
-    icon: Video,
     highlights: [
       "Essay Brainstorming Blueprint Walkthrough",
       "Complete UC Application Portal Screen-Share",
@@ -117,8 +102,6 @@ const RESOURCE_HUBS = [
       "Clear, detailed answers to over 50+ of the most frequent admissions questions on testing, letters of recommendation, and timelines.",
     href: "/resources/faq",
     badge: "5 Essential Categories",
-    accent: "green" as const,
-    icon: HelpCircle,
     highlights: [
       "College list balance & early decision strategies",
       "Digital SAT / ACT test-optional policies",
@@ -134,8 +117,6 @@ const RESOURCE_HUBS = [
       "In-depth analytical articles, high school strategy reflections, and essay breakdowns written directly by experienced college counselors.",
     href: "/blogs",
     badge: "Updated Weekly",
-    accent: "blue" as const,
-    icon: Newspaper,
     highlights: [
       "How to Choose the Right Colleges for Your Goals",
       "College Application Timeline: Key Milestones",
@@ -151,8 +132,6 @@ const RESOURCE_HUBS = [
       "Explore 50+ real admissions transformations, student case studies, and parent testimonials from 16+ years of Blue Stars mentorship.",
     href: "/stories",
     badge: "50+ Verified Stories",
-    accent: "green" as const,
-    icon: Award,
     highlights: [
       "Acceptances to Stanford, Harvard, MIT, Columbia & Yale",
       "UC Berkeley, UCLA, and Top Engineering Programs",
@@ -229,40 +208,21 @@ export default function ResourcesPage() {
           {/* 6 Grid Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
             {RESOURCE_HUBS.map((hub) => {
-              const IconComp = hub.icon;
               return (
                 <div
                   key={hub.id}
                   className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between p-6 sm:p-7 group hover:-translate-y-1"
                 >
                   <div>
-                    {/* Top Row: Icon + Badge */}
-                    <div className="flex items-center justify-between gap-3 mb-5">
-                      <div
-                        className={`w-12 h-12 rounded-[5px] flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover:scale-105 shadow-xs ${
-                          hub.accent === "green"
-                            ? "bg-brand-green text-brand-greenDark"
-                            : "bg-brand-sky text-brand-blue"
-                        }`}
-                      >
-                        <IconComp className="w-6 h-6" />
-                      </div>
-
-                      <span
-                        className={`text-[10px] sm:text-[10.5px] font-bold px-2.5 py-1 rounded-[5px] uppercase tracking-wider font-heading ${
-                          hub.accent === "green"
-                            ? "bg-brand-green text-brand-greenDark border border-brand-greenDark/20"
-                            : "bg-brand-sky text-brand-blue border border-brand-blue/20"
-                        }`}
-                      >
+                    {/* Category + badge, set as quiet text (no icon chips) */}
+                    <div className="flex items-baseline justify-between gap-3 mb-2">
+                      <span className="text-[11px] sm:text-xs font-semibold text-brand-ink/80 tracking-[0.14em] uppercase font-heading">
+                        {hub.category}
+                      </span>
+                      <span className="text-[10.5px] sm:text-[11px] font-medium text-[#636973] tracking-[0.12em] uppercase font-heading text-right">
                         {hub.badge}
                       </span>
                     </div>
-
-                    {/* Category Kicker */}
-                    <span className="text-[11px] sm:text-xs font-bold text-brand-blue tracking-[0.12em] uppercase font-heading block mb-1">
-                      {hub.category}
-                    </span>
 
                     {/* Title */}
                     <h3 className="text-xl sm:text-[21px] font-extrabold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
@@ -279,8 +239,8 @@ export default function ResourcesPage() {
                     {/* Highlights List */}
                     <div className="space-y-2 mb-6 pt-3 border-t border-[#e9e3d8]">
                       {hub.highlights.map((h, i) => (
-                        <div key={i} className="flex items-start gap-2 text-xs sm:text-[13px] text-brand-navy/90 font-medium">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-brand-blue flex-shrink-0 mt-0.5" />
+                        <div key={i} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-brand-navy/90 font-medium">
+                          <span className="mt-[0.6em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
                           <span>{h}</span>
                         </div>
                       ))}
@@ -364,8 +324,8 @@ export default function ResourcesPage() {
 
                     <div className="space-y-1.5 pt-3 border-t border-[#e9e3d8]">
                       {guide.highlights.slice(0, 2).map((h, i) => (
-                        <div key={i} className="flex items-start gap-2 text-xs text-brand-navy/90">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-brand-blue flex-shrink-0 mt-0.5" />
+                        <div key={i} className="flex items-start gap-2.5 text-xs text-brand-navy/90">
+                          <span className="mt-[0.6em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
                           <span className="line-clamp-1">{h}</span>
                         </div>
                       ))}
@@ -421,14 +381,12 @@ export default function ResourcesPage() {
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] text-[11px] font-bold uppercase tracking-wider font-heading border border-[#2F9E5C]/20">
-                      <Radio className="w-3.5 h-3.5 animate-pulse" />
-                      <span>{webinar.category}</span>
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-ink/80 font-heading">
+                      {webinar.category}
                     </span>
 
-                    <span className="text-xs font-semibold text-brand-text flex items-center gap-1.5">
-                      <Clock className="w-3.5 h-3.5 text-brand-blue" />
-                      <span>{webinar.duration}</span>
+                    <span className="text-xs font-medium text-[#636973]">
+                      {webinar.duration}
                     </span>
                   </div>
 
@@ -436,9 +394,8 @@ export default function ResourcesPage() {
                     {webinar.title}
                   </h3>
 
-                  <div className="flex items-center gap-2 text-xs sm:text-[13px] font-semibold text-brand-blue mb-4">
-                    <Calendar className="w-4 h-4" />
-                    <span>{webinar.date} • {webinar.time}</span>
+                  <div className="text-xs sm:text-[13px] font-medium text-brand-ink/80 mb-4">
+                    <span>{webinar.date} · {webinar.time}</span>
                   </div>
 
                   <p className="text-[14.5px] leading-[23px] text-brand-text font-sans mb-6">
@@ -529,8 +486,8 @@ export default function ResourcesPage() {
                     
                     {/* Play button overlay */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-12 h-12 rounded-full bg-brand-blue/90 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                        <Video className="w-5 h-5 ml-0.5" />
+                      <div className="w-12 h-12 rounded-full bg-white/90 text-brand-ink flex items-center justify-center shadow-sm">
+                        <Play className="w-4 h-4 ml-0.5 fill-current" />
                       </div>
                     </div>
 

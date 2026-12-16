@@ -6,13 +6,7 @@ import Link from "next/link";
 import {
   Download,
   CheckCircle2,
-  BookOpen,
-  ArrowRight,
-  FileText,
-  Clock,
-  ChevronDown,
   X,
-  Sparkles,
 } from "lucide-react";
 import { RESOURCE_GUIDES, ResourceGuide } from "@/lib/resources-data";
 import { cn } from "@/lib/utils";
@@ -117,16 +111,12 @@ export function GuidesListing() {
 
                   {/* Category Pill */}
                   <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
-                    <BookOpen className="w-3 h-3 text-[#38bdf8]" />
                     <span>{guide.category}</span>
                   </div>
 
                   {/* Metadata Banner */}
                   <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-[11.5px] font-semibold">
-                    <span className="flex items-center gap-1">
-                      <FileText className="w-3.5 h-3.5" />
-                      {guide.pages} Pages PDF
-                    </span>
+                    <span>{guide.pages} Pages PDF</span>
                     <span>Free Admissions Guide</span>
                   </div>
                 </div>
@@ -141,7 +131,7 @@ export function GuidesListing() {
                     {guide.title}
                   </h3>
 
-                  <p className="text-[15px] sm:text-[16px]font-semibold text-brand-navy/80 font-sans mb-3">
+                  <p className="text-[15px] sm:text-[16px] font-semibold text-brand-navy/80 font-sans mb-3">
                     {guide.subtitle}
                   </p>
 
@@ -155,8 +145,8 @@ export function GuidesListing() {
                       What&apos;s Inside:
                     </div>
                     {guide.highlights.map((h, i) => (
-                      <div key={i} className="flex items-start gap-2 text-[13.5px] text-brand-navy/90">
-                        <CheckCircle2 className="w-4 h-4 text-brand-blue flex-shrink-0 mt-0.5" />
+                      <div key={i} className="flex items-start gap-2.5 text-[13.5px] text-brand-navy/90">
+                        <span className="mt-[0.65em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
                         <span className="line-clamp-1">{h}</span>
                       </div>
                     ))}

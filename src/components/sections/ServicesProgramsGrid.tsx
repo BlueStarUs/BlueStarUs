@@ -3,19 +3,10 @@
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  Compass,
-  GraduationCap,
-  Microscope,
-  Target,
-  PenTool,
-  Palette,
-  ArrowRight,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { cn } from "@/lib/utils";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -25,8 +16,6 @@ export interface ProgramItem {
   id: string;
   title: string;
   description: string;
-  icon: React.ComponentType<{ className?: string }>;
-  accent: "blue" | "green";
   image: string;
   href: string;
 }
@@ -37,8 +26,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "College Admissions Consulting",
     description:
       "Individually tailored advising, coaching, and mentoring to ignite curiosity and build standout, authentic applications for Ivy League, Stanford, and Top 20 colleges.",
-    icon: Compass,
-    accent: "blue",
     image: "/images/services/College_Admissions_Consulting/College_Admissions_Consulting.png",
     href: "/services/college-admissions-consulting",
   },
@@ -47,8 +34,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "College & University Planning",
     description:
       "Proactive multi-year high school roadmap (8th–12th grade) covering academic course rigor, AP/IB timelines, and extracurricular positioning following 'The Calm Way.'",
-    icon: GraduationCap,
-    accent: "green",
     image: "/images/services/college-planning/Academic_Coursework_Curriculum_Mapping.png",
     href: "/services/college-planning",
   },
@@ -57,8 +42,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "Research & Internships",
     description:
       "Independent scientific & humanities research capstones, university lab placements, faculty outreach, and prestigious summer program admissions (SIMR, RSI, COSMOS).",
-    icon: Microscope,
-    accent: "blue",
     image: "/images/services/research-internships/Original_Independent_Research_Capstone.png",
     href: "/services/research-internships",
   },
@@ -67,8 +50,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "Application Strategy & Positioning",
     description:
       "Balanced college list architecture (Reach, Target, Likely), Early Decision/Early Action strategy, activity list spike optimization, and stress-free deadline execution.",
-    icon: Target,
-    accent: "blue",
     image: "/images/services/Application_&_Admission_Process.png",
     href: "/services/application-strategy",
   },
@@ -77,8 +58,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "Essay & Personal Statement Guidance",
     description:
       "Authentic Socratic storytelling, core topic ideation, structural coaching, and line-by-line editorial feedback from published writers and veteran admissions advisors.",
-    icon: PenTool,
-    accent: "green",
     image: "/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png",
     href: "/services/essay-guidance",
   },
@@ -87,8 +66,6 @@ export const SERVICES_PROGRAMS: ProgramItem[] = [
     title: "Art Admissions Consulting",
     description:
       "Comprehensive visual arts & design portfolio curation, SlideRoom preparation, National Portfolio Day coaching, and artist statements for top BFA/MFA programs.",
-    icon: Palette,
-    accent: "green",
     image: "/images/services/others_images/Dream_art_Programs.png",
     href: "/services/art-admissions-consulting",
   },
@@ -191,8 +168,6 @@ export function ServicesProgramsGrid() {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 items-stretch"
         >
           {SERVICES_PROGRAMS.map((item) => {
-            const Icon = item.icon;
-            const isBlue = item.accent === "blue";
 
             return (
               <motion.div
@@ -204,31 +179,7 @@ export function ServicesProgramsGrid() {
                 }}
                 className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-shadow duration-300 p-5 sm:p-6 flex flex-col justify-between group overflow-hidden relative cursor-default"
               >
-                {/* Top-Right Decorative Curve Accent */}
-                <div
-                  className={cn(
-                    "absolute top-0 right-0 w-24 h-24 rounded-bl-[75px] pointer-events-none transition-transform duration-300 group-hover:scale-110",
-                    isBlue
-                      ? "bg-white"
-                      : "bg-white"
-                  )}
-                  aria-hidden="true"
-                />
-
                 <div className="relative z-10">
-                  {/* Icon Squircle Badge */}
-                  <motion.div
-                    whileHover={{ scale: 1.1, rotate: 2 }}
-                    className={cn(
-                      "w-11 h-11 rounded-[5px] flex items-center justify-center mb-3.5 transition-colors duration-300 shadow-2xs",
-                      isBlue
-                        ? "bg-[#f3eee5] text-brand-blue group-hover:bg-brand-ink group-hover:text-white"
-                        : "bg-[#f3eee5] text-[#2F9E5C] group-hover:bg-[#2F9E5C] group-hover:text-white"
-                    )}
-                  >
-                    <Icon className="w-5 h-5" />
-                  </motion.div>
-
                   {/* Title */}
                   <h3 className="text-[20px] sm:text-[22px] font-extrabold text-brand-navy font-heading tracking-tight leading-snug mb-2 group-hover:text-brand-blue transition-colors">
                     {item.title}

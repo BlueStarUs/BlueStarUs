@@ -15,6 +15,7 @@ import { getKnowledgeSearch } from "@/lib/chatbot/knowledge-store";
 import { buildSystemPrompt } from "@/lib/chatbot/prompt";
 import { CHAT_MODELS, isRetryable, streamChat, type ChatTurn } from "@/lib/chatbot/groq";
 import { clientIp, isAllowedOrigin, rateLimit } from "@/lib/chatbot/rate-limit";
+import { isSafeChatLink } from "@/lib/links";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -24,7 +25,10 @@ const MAX_TURNS = 6;
 const MAX_MESSAGE_CHARS = 1000;
 const EMAIL_RE = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
 
-const BOOKING_LINK = { label: "Book a consultation", href: HUBSPOT_CONSULTATION_URL };
+const BOOKING_LINK = { label: "Book an Initial Consultation", href: HUBSPOT_CONSULTATION_URL };
+
+/** Questions about the Strategy Consultation always point to the Initial Consultation. */
+const STRATEGY_QUESTION_RE = /\bstrategy\s+(consult|session|call|meeting)|\b75[\s-]*min/i;
 
 const BUSY_MESSAGE =
   "I'm getting a lot of questions right now. Please try again in a minute, or book a consultation and our team will help you directly.";
@@ -54,7 +58,11 @@ function parseMessages(raw: unknown): ChatTurn[] | null {
 }
 
 function linkFor(best: { title: string; resource: string } | null, lowConfidence: boolean): ActionLink {
-  if (!best || lowConfidence || best.resource === HUBSPOT_CONSULTATION_URL) return BOOKING_LINK;
+  // Only pages on this site or the Initial Consultation. Never the 75-minute Strategy
+  // Consultation (shared privately after the Initial Consultation) or any other outside link.
+  if (!best || lowConfidence || best.resource === HUBSPOT_CONSULTATION_URL || !isSafeChatLink(best.resource)) {
+    return BOOKING_LINK;
+  }
   const title = best.title.replace(/^FAQ:\s*/, "");
   return { label: `Learn more: ${title.length > 38 ? `${title.slice(0, 36).trim()}...` : title}`, href: best.resource };
 }
@@ -101,7 +109,7 @@ export async function POST(req: NextRequest) {
   const query = previousUser && wordCount < 7 ? `${question} ${previousUser}` : question;
   const retrieved = search.retrieve(query);
   const lowConfidence = retrieved.topScore < LOW_CONFIDENCE_SCORE;
-  const actionLink = linkFor(retrieved.best, lowConfidence);
+  const actionLink = STRATEGY_QUESTION_RE.test(question) ? BOOKING_LINK : linkFor(retrieved.best, lowConfidence);
 
   const encoder = new TextEncoder();
   const line = (obj: unknown) => encoder.encode(`${JSON.stringify(obj)}\n`);

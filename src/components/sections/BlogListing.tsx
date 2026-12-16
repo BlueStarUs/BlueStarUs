@@ -6,20 +6,14 @@ import Link from "next/link";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import {
   Search,
-  Calendar,
-  Clock,
   ArrowRight,
-  BookOpen,
-  Sparkles,
-  Tag,
   ChevronLeft,
   ChevronRight,
   X,
-  User,
   FilterX,
 } from "lucide-react";
 import { BlogPost } from "@/types";
-import { BLOG_CATEGORIES, getDefaultBlogImage } from "@/lib/blogs-data";
+import { BLOG_CATEGORIES, findBlogCategory, getDefaultBlogImage } from "@/lib/blogs-data";
 import { BlogImageWithFallback } from "@/components/ui/BlogImageWithFallback";
 import { Constellation } from "@/components/ui/Constellation";
 import { trackBlogSearch, trackSearchResultClick } from "@/lib/analytics";
@@ -43,10 +37,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
   // Normalize initial category against known list (case-insensitive)
   const initialCategory = useMemo(() => {
     if (!categoryParam) return "All";
-    const found = BLOG_CATEGORIES.find(
-      (c) => c.toLowerCase() === categoryParam.toLowerCase().trim()
-    );
-    return found || "All";
+    return findBlogCategory(categoryParam) || "All";
   }, [categoryParam]);
 
   const [selectedCategory, setSelectedCategory] = useState<string>(initialCategory);
@@ -58,9 +49,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
   // Sync state if URL query params change (e.g. back/forward navigation)
   useEffect(() => {
     if (categoryParam) {
-      const match = BLOG_CATEGORIES.find(
-        (c) => c.toLowerCase() === categoryParam.toLowerCase().trim()
-      );
+      const match = findBlogCategory(categoryParam);
       if (match && match !== selectedCategory) {
         setSelectedCategory(match);
       }
@@ -331,7 +320,6 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                   {/* Floating Badge */}
                   <div className="absolute top-4 left-4 z-10">
                     <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.16em] font-sans bg-white/95 text-brand-ink shadow-md backdrop-blur-sm">
-                      <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
                       <span>Featured</span>
                     </span>
                   </div>
@@ -345,16 +333,10 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                       <span className="text-[11px] font-semibold uppercase tracking-[0.18em] font-sans text-brand-blue">
                         {featuredPost.category}
                       </span>
-                      <span>•</span>
-                      <span className="flex items-center gap-1 font-sans">
-                        <Calendar className="w-3.5 h-3.5 text-brand-blue" />
-                        {featuredPost.publishedAt}
-                      </span>
-                      <span>•</span>
-                      <span className="flex items-center gap-1 font-sans">
-                        <Clock className="w-3.5 h-3.5 text-brand-blue" />
-                        {featuredPost.readTime}
-                      </span>
+                      <span aria-hidden="true">·</span>
+                      <span className="font-sans">{featuredPost.publishedAt}</span>
+                      <span aria-hidden="true">·</span>
+                      <span className="font-sans">{featuredPost.readTime}</span>
                     </div>
 
                     {/* Title */}
@@ -384,7 +366,6 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                             key={tag}
                             className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-brand-ivory border border-[#ece6db] text-xs font-medium text-[#5b6472]"
                           >
-                            <Tag className="w-3 h-3 text-brand-blue" />
                             {tag}
                           </span>
                         ))}
@@ -405,7 +386,9 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                             className="object-cover"
                           />
                         ) : (
-                          <User className="w-4 h-4 text-brand-blue" />
+                          <span className="font-display text-[15px] text-brand-ink" aria-hidden="true">
+                            {(featuredPost.author?.name || "Dr. Amy Morgenstern").replace(/^Dr\.\s*/, "").charAt(0)}
+                          </span>
                         )}
                       </div>
                       <div>
@@ -481,15 +464,9 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                       <div>
                         {/* Meta: Date & Read Time */}
                         <div className="flex items-center gap-2 text-[12px] text-[#6b7280] mb-3 font-sans">
-                          <span className="flex items-center gap-1">
-                            <Calendar className="w-3 h-3 text-brand-blue" />
-                            {post.publishedAt}
-                          </span>
-                          <span>•</span>
-                          <span className="flex items-center gap-1">
-                            <Clock className="w-3 h-3 text-brand-blue" />
-                            {post.readTime}
-                          </span>
+                          <span>{post.publishedAt}</span>
+                          <span aria-hidden="true">·</span>
+                          <span>{post.readTime}</span>
                         </div>
 
                         {/* Title */}
@@ -525,7 +502,9 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                                 className="object-cover"
                               />
                             ) : (
-                              <User className="w-3 h-3 text-brand-blue" />
+                              <span className="font-display text-[11px] text-brand-ink" aria-hidden="true">
+                                {(post.author?.name || "Dr. Amy Morgenstern").replace(/^Dr\.\s*/, "").charAt(0)}
+                              </span>
                             )}
                           </div>
                           <span className="text-[12.5px] font-medium text-brand-ink/80 truncate">

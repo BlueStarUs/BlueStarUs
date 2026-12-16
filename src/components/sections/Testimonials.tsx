@@ -73,7 +73,7 @@ export function Testimonials() {
             </blockquote>
             <figcaption className="lg:pt-2">
               <span className="block font-display text-[20px] text-brand-ink">{featured.name}</span>
-              <span className="block text-[13px] text-[#7a7f88] mt-1">{featured.role}</span>
+              <span className="block text-[13px] text-[#636973] mt-1">{featured.role}</span>
               <span className="block text-[13.5px] font-semibold text-brand-blue mt-4">{featured.admittedTo}</span>
               <Link
                 href={`/stories/${featured.id}`}
@@ -94,7 +94,7 @@ export function Testimonials() {
               <figcaption className="flex flex-wrap items-baseline justify-between gap-3">
                 <span>
                   <span className="block font-display text-[18px] text-brand-ink">{story.name}</span>
-                  <span className="block text-[13px] text-[#7a7f88] mt-0.5">{story.role}</span>
+                  <span className="block text-[13px] text-[#636973] mt-0.5">{story.role}</span>
                   <span className="block text-[13px] font-semibold text-brand-blue mt-2">{story.admittedTo}</span>
                 </span>
                 <Link

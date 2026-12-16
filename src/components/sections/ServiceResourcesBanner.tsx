@@ -3,7 +3,9 @@
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Video, Radio } from "lucide-react";
+import {
+  ArrowRight,
+} from "lucide-react";
 import { motion } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -16,7 +18,6 @@ if (typeof window !== "undefined") {
 export interface ResourceCardItem {
   id: string;
   badge: string;
-  badgeIcon: React.ComponentType<{ className?: string }>;
   kicker: string;
   title: string;
   description: string;
@@ -30,7 +31,6 @@ const DEFAULT_RESOURCES: ResourceCardItem[] = [
   {
     id: "blog",
     badge: "Blog",
-    badgeIcon: BookOpen,
     kicker: "ARTICLES & ADVICE",
     title: "Admissions Blog & Stories",
     description:
@@ -43,7 +43,6 @@ const DEFAULT_RESOURCES: ResourceCardItem[] = [
   {
     id: "videos",
     badge: "Videos",
-    badgeIcon: Video,
     kicker: "CAMPUS & TOURS",
     title: "Student Videos & Insights",
     description:
@@ -56,7 +55,6 @@ const DEFAULT_RESOURCES: ResourceCardItem[] = [
   {
     id: "webinars",
     badge: "Live Webinars",
-    badgeIcon: Radio,
     kicker: "INTERACTIVE SESSIONS",
     title: "Live Admissions Webinars",
     description:
@@ -179,7 +177,6 @@ export function ServiceResourcesBanner({
           className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"
         >
           {resources.map((item) => {
-            const BadgeIcon = item.badgeIcon;
             return (
               <motion.div
                 key={item.id}
@@ -210,8 +207,7 @@ export function ServiceResourcesBanner({
                   <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
 
                   {/* Floating Glassmorphic Pill Badge */}
-                  <div className="absolute bottom-3.5 left-3.5 inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md border border-white/20 text-white shadow-sm">
-                    <BadgeIcon className="w-3.5 h-3.5 text-[#38bdf8]" />
+                  <div className="absolute bottom-3.5 left-3.5 inline-flex items-center px-3 py-1 rounded-[5px] bg-brand-ink/85 backdrop-blur-md text-white shadow-sm">
                     <span className="text-xs sm:text-[12.5px] font-bold font-heading tracking-wide">
                       {item.badge}
                     </span>

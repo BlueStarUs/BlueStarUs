@@ -44,7 +44,7 @@ export function BreadcrumbHero({
 
       <div className="max-w-[1160px] mx-auto px-6 sm:px-10 pt-10 pb-12 sm:pt-12 sm:pb-16 relative">
         <nav aria-label="Breadcrumb" className="mb-8">
-          <ol className="flex flex-wrap items-center gap-2 text-[12.5px] text-[#7a7f88]">
+          <ol className="flex flex-wrap items-center gap-2 text-[12.5px] text-[#636973]">
             <li>
               <Link href="/" className="hover:text-brand-ink transition-colors">
                 Home
@@ -88,7 +88,7 @@ export function BreadcrumbHero({
           {!classic && (
             <ul
               aria-label={BRAND_TAGLINE}
-              className="mt-8 pt-6 border-t border-[#e6dfd3] flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#7a7f88]"
+              className="mt-8 pt-6 border-t border-[#e6dfd3] flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#636973]"
             >
               {BRAND_TAGLINE_PARTS.map((part, i) => (
                 <li key={part} className="inline-flex items-center gap-4">

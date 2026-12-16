@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { WHY_CHOOSE_BENEFITS } from "@/lib/constants";
 
 function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: string }) {
+  // Toned down for the boutique look: a thin navy tick, no filled colour disc.
   return (
     <svg
       className={className}
@@ -13,11 +14,11 @@ function BlueCircleCheck({ className = "w-5 h-5 flex-shrink-0" }: { className?: 
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="10" cy="10" r="10" fill="#1166B0" />
       <path
-        d="M6 10.2L8.7 12.8L14 7.5"
-        stroke="white"
-        strokeWidth="2"
+        d="M5.5 10.4L8.6 13.3L14.5 7"
+        stroke="#12305A"
+        strokeOpacity="0.55"
+        strokeWidth="1.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
