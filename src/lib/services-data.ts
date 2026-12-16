@@ -779,18 +779,19 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
       ctaText: "Book Your Initial Consultation",
       ctaHref: "/#contact",
     },
+    // Real families' words, taken from the published stories in stories-data.ts.
     testimonials: [
       {
         quote:
-          "With Blue Stars, my daughter felt supported and confident every step of the way. She got accepted to her dream school at UC Berkeley! The Calm Way kept our whole family centered.",
-        author: "Sarah M.",
-        role: "Parent of UC Berkeley Admit",
+          "Choosing Blue Stars was the best decision I ever made. Dr. M and Helen dug into every aspect of my son’s life, found all the bright points, and polished each essay until he got early admission to his dream school – Dartmouth.",
+        author: "Janet",
+        role: "Blue Stars Parent · Dartmouth College (Early Admission)",
       },
       {
         quote:
-          "Working with Dr. Amy and the Blue Stars team completely transformed my application. They helped me discover what made my story special and how to articulate it authentically to Stanford.",
-        author: "David L.",
-        role: "Stanford University Class of '28 Admit",
+          "Helen has been an absolute gift to our family over the past four years. From the beginning, she respected my daughter’s clarity of purpose and academic direction, supporting her goals rather than trying to reshape her into someone else for the sake of admissions optics.",
+        author: "Sharon",
+        role: "Parent of Student Accepted to Washington University ED",
       },
     ],
   },
@@ -988,18 +989,19 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
       ctaText: "Book Your Portfolio Diagnostic",
       ctaHref: "/#contact",
     },
+    // Real families' words, taken from the published stories in stories-data.ts.
     testimonials: [
       {
         quote:
-          "Dr. Amy's feedback transformed my portfolio. Her insights as an MFA artist pushed my conceptual boundaries. I received acceptances to RISD and Pratt with a $28,000/yr merit scholarship!",
-        author: "Elena R.",
-        role: "Admitted to RISD & Pratt Institute",
+          "Dr. M is a pseudonym for Miracle Worker. She encouraged me to explore the depths of my ideas and experiences, which resulted in original, fresh essays. Thanks to her, I am proud to say that I will be attending Rhode Island School of Design (RISD)!",
+        author: "Hye-Won",
+        role: "Blue Stars Student · Rhode Island School of Design (RISD)",
       },
       {
         quote:
-          "Blue Stars helped my son organize his artwork, write a stunning artist statement, and present his architectural drawings with absolute clarity. The guidance was indispensable.",
-        author: "Marcus T.",
-        role: "Parent of Brown University Visual Arts Admit",
+          "Our sessions between San Francisco and Tel Aviv were an intellectual challenge, but also great fun. Dr. Morgenstern’s great advice and editing skills helped me outshine hundreds of graduate applicants and get accepted to all three programs!",
+        author: "Dana",
+        role: "Blue Stars Student, Los Gatos High School",
       },
     ],
   },
