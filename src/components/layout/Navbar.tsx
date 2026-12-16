@@ -237,12 +237,7 @@ export function Navbar() {
       return pathname.startsWith("/resources");
     }
     if (href === "/successes") {
-      // Testimonials and family stories sit under Successes now that the menu has five links.
-      return (
-        pathname.startsWith("/successes") ||
-        pathname.startsWith("/testimonials") ||
-        pathname.startsWith("/stories")
-      );
+      return pathname.startsWith("/successes");
     }
     if (href === "/testimonials") {
       return pathname.startsWith("/testimonials") || pathname.startsWith("/stories");
