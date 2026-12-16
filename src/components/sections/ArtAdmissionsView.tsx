@@ -21,6 +21,7 @@ import { FreeWorkbookSection } from "@/components/sections/FreeWorkbookSection";
 import { BrandStar } from "@/components/ui/Icons";
 import { ServiceDetail } from "@/lib/services-data";
 import { cn } from "@/lib/utils";
+import { PhotoBackdropSection, BackdropHeading } from "@/components/ui/PhotoBackdropSection";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -412,25 +413,9 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       </section>
 
       {/* 5. Specialized Art Consulting Services (3 Cards: BFA, High School Mentorship, MFA) */}
-      <section className="py-14 sm:py-18 lg:py-22 bg-white">
+      <PhotoBackdropSection image="/images/services/others_images/Dream_art_Programs.png" className="py-14 sm:py-18 lg:py-22">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-            <div className="flex items-center gap-2.5 mb-2.5">
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                TAILORED PROGRAMS
-              </span>
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-            </div>
-
-            <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[42px] mb-3">
-              3 Ways We Can Pave a Successful Path to College Art Programs
-            </h2>
-
-            <p className="text-[15px] sm:text-[16px] leading-[24px] sm:leading-[26px] text-brand-text font-sans">
-              From early high school portfolio cultivation to senior BFA/BA applications and advanced MFA graduate advising.
-            </p>
-          </div>
+          <BackdropHeading kicker="Tailored programs" title="3 Ways We Can Pave a Successful Path to College Art Programs" intro="From early high school portfolio cultivation to senior BFA/BA applications and advanced MFA graduate advising." />
 
           <motion.div
             variants={staggerContainerVariants}
@@ -472,7 +457,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             ))}
           </motion.div>
         </div>
-      </section>
+      </PhotoBackdropSection>
 
       {/* 6. The STARS Method for Art Admissions */}
       <section className="py-14 sm:py-18 lg:py-22 bg-[#073d63] text-white relative overflow-hidden">

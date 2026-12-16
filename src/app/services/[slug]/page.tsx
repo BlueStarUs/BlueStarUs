@@ -21,6 +21,7 @@ import { BrandStar } from "@/components/ui/Icons";
 import { ServiceJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { SERVICES_CATALOG } from "@/lib/services-data";
 import { cn } from "@/lib/utils";
+import { PhotoBackdropSection, BackdropHeading } from "@/components/ui/PhotoBackdropSection";
 
 interface PageProps {
   params: Promise<{
@@ -284,23 +285,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       </section>
 
       {/* 3. Core Service Pillars Section */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-y border-[#e9e3d8] relative overflow-hidden">
+      <PhotoBackdropSection image="/images/sub_images/Clean_University_Campus_Background.png" className="py-12 sm:py-16 lg:py-20">
         {/* Background Organic Waves */}
 
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-            <div className="flex items-center gap-2.5 mb-2.5">
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                CORE PILLARS
-              </span>
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-            </div>
-
-            <h2 className="text-2xl sm:text-3xl md:text-[32px] lg:text-[35px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:!leading-[45px] mb-4">
-              What We Focus On During Your Program
-            </h2>
-          </div>
+          <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* Pillar Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7 lg:gap-8">
@@ -354,7 +343,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             ))}
           </div>
         </div>
-      </section>
+      </PhotoBackdropSection>
 
       {/* 4. Consultation Highlight Card (If Defined for the Service) */}
       {service.consultationBanner && (
