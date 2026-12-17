@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Blue Stars Welcomes Dr. Annie Malcolm to Our Counseling Team!"
 description: "Learn more about new Blue Stars counselor Annie Malcolm through this in-depth interview."
-resource: "/blogs/annie-malcolm"
+resource: "/blog/annie-malcolm"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import { BrandStar } from "@/components/ui/Icons";
 
 /**
  * Highly selective colleges where Blue Stars students have been admitted.
@@ -39,55 +38,27 @@ const ADMITTED_SCHOOLS = [
   "Boston College",
 ];
 
-function Row({ hidden = false }: { hidden?: boolean }) {
-  return (
-    <ul className="admits-ticker__row flex shrink-0 items-center" aria-hidden={hidden || undefined}>
-      {ADMITTED_SCHOOLS.map((school) => (
-        <li key={school} className="flex items-center">
-          <span className="font-display text-[19px] sm:text-[21px] text-brand-ink whitespace-nowrap px-6 sm:px-8">
-            {school}
-          </span>
-          <BrandStar className="w-2.5 h-2.5 text-brand-mint shrink-0" aria-hidden="true" />
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-/** A slow, pausable strip of admitted schools shown under the homepage hero. */
+/** The schools as one static, readable line under the homepage hero (no scrolling strip). */
 export function AdmitsTicker() {
   return (
-    <section aria-labelledby="admits-ticker-label" className="w-full bg-white border-y border-[#ece6db]">
-      <div className="mx-auto max-w-[1440px] flex flex-col md:flex-row md:items-center">
-        <div className="shrink-0 px-6 sm:px-10 lg:pl-16 xl:pl-24 pt-6 md:py-6 md:pr-8 md:border-r md:border-[#ece6db]">
-          <p
-            id="admits-ticker-label"
-            className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#636973] leading-relaxed"
-          >
-            Blue Stars students
-            <br className="hidden md:block" /> have been admitted to
-          </p>
-        </div>
-
-        <div className="admits-ticker relative flex-1 overflow-hidden py-5 md:py-6">
-          <div className="admits-ticker__track flex w-max">
-            <Row />
-            <Row hidden />
-          </div>
-          <div
-            className="pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-white to-transparent"
-            aria-hidden="true"
-          />
-          <div
-            className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-white to-transparent"
-            aria-hidden="true"
-          />
-        </div>
-
-        <Link
-          href="/successes"
-          className="shrink-0 self-start md:self-auto px-6 sm:px-10 pb-6 md:py-6 md:pl-8 md:pr-10 xl:pr-16 text-[13px] font-semibold text-brand-ink underline decoration-brand-mint decoration-2 underline-offset-[6px] hover:text-brand-blue whitespace-nowrap"
-        >
+    <section aria-labelledby="admits-label" className="w-full bg-white border-b border-brand-border">
+      <div className="bs-container py-8 lg:py-9 grid gap-4 lg:gap-8 lg:grid-cols-[220px_minmax(0,1fr)_auto] lg:items-center">
+        <p id="admits-label" className="text-[15px] font-semibold !text-brand-ink leading-snug">
+          Blue Stars students have been admitted to
+        </p>
+        <ul className="font-display text-[18px] sm:text-[19px] leading-[1.6] text-brand-ink">
+          {ADMITTED_SCHOOLS.map((school, i) => (
+            <li key={school} className="inline">
+              {school}
+              {i < ADMITTED_SCHOOLS.length - 1 && (
+                <span className="text-brand-steel" aria-hidden="true">
+                  {" \u00b7 "}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+        <Link href="/successes" className="bs-link text-[15px] whitespace-nowrap justify-self-start">
           All results
         </Link>
       </div>

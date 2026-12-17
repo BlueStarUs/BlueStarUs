@@ -1,7 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { getHeroConfig } from "@/lib/admin-store";
 import { DEFAULT_HERO_CONFIG } from "@/lib/constants";
 import { HeroConfig } from "@/types";
@@ -10,15 +9,23 @@ export interface HeroProps {
   customConfig?: Partial<HeroConfig>;
 }
 
-const TEAM_MONTAGE = "/images/teams/blue-stars-team-montage.webp";
-// The previous stock hero photo. If the admin panel still points at it, show the team instead.
-const LEGACY_STOCK_HERO = "Students_hero";
+// The team montage with its blue panel extended to the left, so the photo melts into the
+// hero band with no visible edge. Its outer left and top edges fade out, so it still blends
+// when the photo is scaled down on narrower laptops.
+const TEAM_HERO = "/images/teams/hero-team-blended.webp";
+const TEAM_HERO_W = 1555;
+const TEAM_HERO_H = 800;
+// Older images the admin panel may still point at; the team photo replaces them.
+const LEGACY_HERO_IMAGES = ["Students_hero", "blue-stars-team-montage"];
+const LEGACY_KICKERS = ["Boutique College Counseling \u00b7 Since 2010", "Boutique College Counseling · Since 2010"];
 
-const CREDENTIALS = ["Ph.D. & MFA", "Former University Faculty", "Since 2010", "HECA", "IECA", "WACAC"];
+const CREDENTIALS = "Ph.D. and MFA \u00b7 Former university faculty \u00b7 Member of HECA, IECA and WACAC";
 
 /**
- * Boutique hero: the founder and counselors are the first thing a family sees.
- * Copy (kicker, three heading lines, description, buttons) stays editable in Admin → Hero.
+ * Hero (design guidelines, Dec 2026): a full-width blue band, text in a ~420px column on the
+ * left that never overlaps the people in the photo, and the team photo filling the band's
+ * height, anchored bottom right. On phones the text comes first and the photo sits below it.
+ * Copy stays editable in Admin → Hero.
  */
 export async function Hero({ customConfig }: HeroProps = {}) {
   let heroConfig: HeroConfig = { ...DEFAULT_HERO_CONFIG };
@@ -30,77 +37,82 @@ export async function Hero({ customConfig }: HeroProps = {}) {
     heroConfig = { ...heroConfig, ...customConfig };
   }
 
-  const heroImage =
-    heroConfig.image && !heroConfig.image.includes(LEGACY_STOCK_HERO) ? heroConfig.image : TEAM_MONTAGE;
+  const customImage =
+    heroConfig.image && !LEGACY_HERO_IMAGES.some((s) => heroConfig.image.includes(s)) ? heroConfig.image : null;
+  const heroImage = customImage || TEAM_HERO;
+  const kicker = LEGACY_KICKERS.includes(heroConfig.kicker) ? DEFAULT_HERO_CONFIG.kicker : heroConfig.kicker;
   const primaryIsExternal = /^https?:\/\//.test(heroConfig.primaryBtnHref || "");
 
   return (
-    <section className="relative w-full bg-brand-ivory overflow-hidden lg:min-h-[calc(100svh-9rem)] flex" id="home">
-      <div className="mx-auto w-full max-w-[1440px] grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] items-stretch">
-        {/* Copy */}
-        <div className="relative z-10 flex items-center px-6 sm:px-10 lg:pl-16 xl:pl-24 lg:pr-6 pt-12 pb-8 sm:pt-16 lg:py-[clamp(1.5rem,4vh,4rem)]">
-          <div className="w-full max-w-[560px] mx-auto lg:mx-0">
-            <p className="text-[11.5px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-brand-blue mb-5 font-sans">
-              {heroConfig.kicker}
-            </p>
+    <section
+      id="home"
+      className="relative w-full overflow-hidden bg-[linear-gradient(180deg,#2A75CB_0%,#1D4685_100%)]"
+    >
+      {/* Photo, desktop: fills the band's height, anchored bottom right. Its width is capped so the
+          people (which start ~40% into the image) always stay to the right of the text column. */}
+      <div
+        className="hidden lg:block absolute right-0 bottom-0 h-full"
+        style={{
+          aspectRatio: `${TEAM_HERO_W} / ${TEAM_HERO_H}`,
+          maxWidth: "calc((100% - max(0px, (100% - 1200px) / 2) - 32px - 420px - 28px) / 0.595)",
+        }}
+      >
+        <Image
+          src={heroImage}
+          alt="Dr. Amy Morgenstern, founder of Blue Stars, with senior counselors Helen Ingerson, Samuel Ortiz and Wai Cheng"
+          fill
+          priority
+          sizes="(min-width: 1024px) 90vw, 1px"
+          className="object-contain object-right-bottom"
+        />
+      </div>
 
-            <h1 className="text-[40px] sm:text-[52px] lg:text-[clamp(40px,6.2vh,64px)] leading-[1.04] text-brand-ink mb-6 lg:mb-[clamp(1rem,2.6vh,1.5rem)]">
+      <div className="bs-container relative">
+        <div className="flex flex-col justify-center lg:min-h-[640px] py-14 sm:py-16 lg:py-[88px]">
+          <div className="max-w-[560px] lg:max-w-[420px]">
+            <p className="text-[15px] sm:text-[16px] font-semibold text-[#A9DDF0] mb-5">{kicker}</p>
+
+            <h1 className="text-[42px] sm:text-[52px] lg:text-[56px] leading-[1.08] !text-white mb-6">
               <span className="block">{heroConfig.headingLine1}</span>
-              <span className="block italic text-brand-blue">
+              <span className="block text-brand-mint">
                 {heroConfig.headingLine2} {heroConfig.headingLine3}
               </span>
             </h1>
 
-            <p className="text-[16px] sm:text-[17px] lg:text-[clamp(15px,1.85vh,17px)] leading-[1.7] text-[#4a5568] mb-8 lg:mb-[clamp(1rem,3vh,2rem)] max-w-[500px]">
+            <p className="text-[17px] sm:text-[18px] leading-[1.65] !text-[#E3EEF7] mb-8">
               {heroConfig.description}
             </p>
 
-            <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 mb-10 lg:mb-[clamp(1.25rem,3.5vh,2.5rem)]">
+            <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mb-8">
               <a
                 href={heroConfig.primaryBtnHref || "/#contact"}
                 {...(primaryIsExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-ink hover:bg-brand-ink text-white px-7 py-3.5 text-[14px] font-semibold tracking-wide transition-colors duration-200"
+                className="bs-btn bs-btn-white"
               >
                 {heroConfig.primaryBtnText}
-                <ArrowRight className="w-4 h-4" />
               </a>
               <Link
                 href={heroConfig.secondaryBtnHref || "/#team"}
-                className="inline-flex items-center justify-center gap-1.5 text-[14px] font-semibold text-brand-ink underline decoration-brand-mint decoration-2 underline-offset-[6px] hover:text-brand-blue transition-colors"
+                className="text-[16px] font-semibold text-white underline underline-offset-4 decoration-1 hover:text-brand-mint"
               >
                 {heroConfig.secondaryBtnText}
               </Link>
             </div>
 
-            <ul className="flex flex-wrap gap-x-4 gap-y-2 pt-6 border-t border-[#e6dfd3] text-[11px] font-semibold tracking-[0.16em] uppercase text-[#636973]">
-              {CREDENTIALS.map((c, i) => (
-                <li key={c} className="flex items-center gap-4">
-                  {i > 0 && <span className="text-brand-mint" aria-hidden="true">&#9733;</span>}
-                  {c}
-                </li>
-              ))}
-            </ul>
+            <p className="text-[14px] sm:text-[15px] leading-[1.6] !text-[#E3EEF7]/85">{CREDENTIALS}</p>
           </div>
         </div>
+      </div>
 
-        {/* Team montage */}
-        <figure className="relative flex flex-col justify-end min-h-[320px] sm:min-h-[460px] lg:min-h-0">
-          <div className="relative w-full aspect-[995/800] lg:absolute lg:inset-0 lg:aspect-auto">
-            <Image
-              src={heroImage}
-              alt="Dr. Amy Morgenstern, founder of Blue Stars, with senior counselors Helen Ingerson, Samuel Ortiz and Wai Cheng"
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 56vw"
-              className="object-contain object-right-bottom"
-            />
-          </div>
-          {/* Anchored to the right so the whole caption sits on the blue panel (the panel's left edge
-              curves away, so a left-anchored caption ran onto the ivory background). */}
-          <figcaption className="relative z-10 px-6 sm:px-10 pb-4 pt-2 lg:absolute lg:bottom-5 lg:right-8 xl:right-10 lg:left-auto lg:max-w-[70%] lg:px-0 lg:pb-0 text-[12px] sm:text-[13px] text-[#636973] lg:text-white/90 italic font-display text-right">
-            Dr. Amy Morgenstern with Helen Ingerson, Samuel Ortiz &amp; Wai Cheng
-          </figcaption>
-        </figure>
+      {/* Photo, phones and tablets: below the text at full width, nothing cropped from the faces. */}
+      <div className="lg:hidden relative w-full aspect-[995/800]">
+        <Image
+          src={heroImage}
+          alt=""
+          fill
+          sizes="(max-width: 1023px) 100vw, 1px"
+          className={customImage ? "object-contain object-bottom" : "object-cover object-right-bottom"}
+        />
       </div>
     </section>
   );

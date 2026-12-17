@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Independent Research Reshapes Elite College Admissions: Strategic Guide for High-Achieving Students"
 description: "Elite universities are facing an unprecedented challenge: distinguishing among thousands of academically perfect applicants. As acceptance rates plummet to historic lows and traditional metrics lose their differentiating power, independent research has emerged as a critical factor in admissions decisions-fundamentally changing what it takes to gain admission to top-tier institutions. Nearly one-third to half of admitted students at selective universities like Penn and Caltech now showcase research projects in their applications, while students demonstrating \"substantial scholarship or academic creativity\" are 8 times more likely to be accepted than those with perfect grades alone. This evolution presents both opportunities and considerations for high-achieving […]"
-resource: "/blogs/independent-research-reshapes-elite-college-admissions-strategic-guide-for-high-achieving-students"
+resource: "/blog/independent-research-reshapes-elite-college-admissions-strategic-guide-for-high-achieving-students"
 tags: ["STEM & Research", "Blue Stars Programs", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

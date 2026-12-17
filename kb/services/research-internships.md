@@ -7,7 +7,7 @@ tags: ["SIGNATURE RESEARCH ACADEMY"]
 x-bluestars-aliases: ["research", "internship", "research academy", "lab", "research paper", "publication", "summer research", "STEM research", "science fair", "professor mentor"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Overview
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Getting into a Top College: Real Life Success Stories - Jonathan"
 description: "Want to know what it takes to get into a top college? To help solve the mystery, I will be posting a series of blogs from my treasure trove"
-resource: "/blogs/getting-into-a-top-college-real-life-success-stories-jonathan"
+resource: "/blog/getting-into-a-top-college-real-life-success-stories-jonathan"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -65,5 +65,5 @@ When I first met Jonathan, he was a bit shy and awkward. It did not take us long
 
 The essay writing process is an intense activity. Through it, students must confront themselves--see themselves--from a new, more mature light. Jonathan faced this challenge brilliantly in more ways than one. Because his admissions portfolio demonstrated maturity, growth, and wisdom, Jonathan had a tough time deciding among a wealth of choices.
 
-Want help getting into the college of your dreams? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help getting into the college of your dreams? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

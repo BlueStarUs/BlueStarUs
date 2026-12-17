@@ -28,7 +28,7 @@ export default function DashboardPage() {
   return (
     <div className="space-y-6 max-w-6xl mx-auto">
       {/* Top Banner */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-6 rounded-brand shadow-card border border-brand-border">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-6 rounded-brand border border-brand-border">
         <div>
           <h1 className="text-xl sm:text-2xl font-extrabold text-brand-navy font-heading">
             Application Overview &amp; Strategy
@@ -71,7 +71,7 @@ export default function DashboardPage() {
       </div>
 
       {/* Target College Strategy Table */}
-      <div className="bg-white rounded-brand shadow-card border border-brand-border overflow-hidden">
+      <div className="bg-white rounded-brand border border-brand-border overflow-hidden">
         <div className="p-5 border-b border-brand-border flex items-center justify-between">
           <h2 className="font-heading font-bold text-base text-brand-navy">
             Selected Institutions &amp; Deadlines

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Harvard-Educated Counselor Who Keeps Getting Students Into Harvard and Stanford"
 description: "Helen Ingerson doesn't just know what it takes to get into Harvard - she's lived it. A Harvard graduate herself and a cornerstone of the Blue Stars team for over a decade, Helen has built a…"
-resource: "/blogs/the-harvard-counselor-who-keeps-getting-students-into-harvard-and-stanford"
+resource: "/blog/the-harvard-counselor-who-keeps-getting-students-into-harvard-and-stanford"
 tags: ["Expert Interviews", "Expert Interviews"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

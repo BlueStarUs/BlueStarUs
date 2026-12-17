@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Writing and Language Resources for College Planning"
 description: "Here are some writing resources to help you with the college planning process:"
-resource: "/blogs/writing-and-language-resources-for-college-planning"
+resource: "/blog/writing-and-language-resources-for-college-planning"
 tags: ["College Planning", "College Planning", "Tools"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

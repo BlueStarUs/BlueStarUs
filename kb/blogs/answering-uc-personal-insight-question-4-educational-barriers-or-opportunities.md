@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Answering UC Personal Insight Question 4: Educational Barriers or Opportunities"
 description: "UC Personal Insight Question 4 is a pivotal opportunity for applicants to share a meaningful story that showcases their personal growth and development"
-resource: "/blogs/answering-uc-personal-insight-question-4-educational-barriers-or-opportunities"
+resource: "/blog/answering-uc-personal-insight-question-4-educational-barriers-or-opportunities"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

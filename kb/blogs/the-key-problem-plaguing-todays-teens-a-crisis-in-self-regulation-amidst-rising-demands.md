@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Key Problem Plaguing Today's Teens: A Crisis in Self-Regulation Amidst Rising Demands"
 description: "\"Children today are fundamentally different from past generations,\" she writes. \"They truly have less self-control.\""
-resource: "/blogs/the-key-problem-plaguing-todays-teens-a-crisis-in-self-regulation-amidst-rising-demands"
+resource: "/blog/the-key-problem-plaguing-todays-teens-a-crisis-in-self-regulation-amidst-rising-demands"
 tags: ["Admissions Strategy", "How Democratizing College Coaching Tackles Key Problems Plaguing Today’s Teens"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -26,7 +26,7 @@ My concern, based on observation afforded by a decade as a private college plann
 
 How does today's college admissions process further compound this situation? Find out more here .
 
-Book A Free Meeting Today! Article References
+Book A Meeting Today! Article References
 
 - Dermendzhiyska, Elitsa. (2018). I Left My Cushy Job to Study Depression. Here's What I Learned. Medium. Retrieved from: https://medium.com/s/story/i-left-my-cushy-job-to-study-depression-heres-what-i-learned-b09333489d57
 

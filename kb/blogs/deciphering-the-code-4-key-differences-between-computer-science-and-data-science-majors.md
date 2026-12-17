@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "4 Key Differences Between Computer Science and Data Science Majors"
 description: "Not sure whether to guide your child toward a major in computer science or data science? You're not alone in this dilemma"
-resource: "/blogs/deciphering-the-code-4-key-differences-between-computer-science-and-data-science-majors"
+resource: "/blog/deciphering-the-code-4-key-differences-between-computer-science-and-data-science-majors"
 tags: ["Admissions Strategy", "Undergraduate Majors and Minors"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

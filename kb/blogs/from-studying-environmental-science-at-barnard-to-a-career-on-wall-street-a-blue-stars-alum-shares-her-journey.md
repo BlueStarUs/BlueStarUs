@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "From Studying Environmental Science at Barnard to a Career on Wall Street: A Blue Stars Alum Shares Her Journey"
 description: "When Naomi started working with Blue Stars in her sophomore year of high school, she was an avid runner and ardent environmentalist with an interest in science. Flash forward five years, and Naomi is now a graduate of Barnard University working as an analyst in sustainable finance on Wall Street and thoroughly enjoying her life in The Big Apple."
-resource: "/blogs/from-studying-environmental-science-at-barnard-to-a-career-on-wall-street-a-blue-stars-alum-shares-her-journey"
+resource: "/blog/from-studying-environmental-science-at-barnard-to-a-career-on-wall-street-a-blue-stars-alum-shares-her-journey"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

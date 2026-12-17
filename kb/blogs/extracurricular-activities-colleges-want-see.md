@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Which Extracurricular Activities Do Colleges Want to See?"
 description: "How many extracurricular activities should I have? This is the wrong question. Admissions committees want to see what we call \"The 7C's\""
-resource: "/blogs/extracurricular-activities-colleges-want-see"
+resource: "/blog/extracurricular-activities-colleges-want-see"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -49,5 +49,5 @@ You need to think about what your activities demonstrate - what "story" they tel
 
 - Fill in the gaps!
 
-If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you a free in-depth assessment.
-Book A Free Meeting Today!
+If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you an in-depth assessment.
+Book A Meeting Today!

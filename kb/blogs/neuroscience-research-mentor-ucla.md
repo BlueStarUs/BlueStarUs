@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Publication-Grade Neuroscience Research Mentorship: Meet Our UCLA Mentor"
 description: "Learn how high school students can conduct publication-grade neuroscience and computational research with a UCLA mentor."
-resource: "/blogs/neuroscience-research-mentor-ucla"
+resource: "/blog/neuroscience-research-mentor-ucla"
 tags: ["STEM & Research", "Expert Interviews", "Research Mentorship", "Student Success"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

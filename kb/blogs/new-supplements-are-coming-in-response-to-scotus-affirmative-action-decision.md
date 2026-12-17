@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "New Supplements are Coming in Response to SCOTUS Affirmative Action Decision!"
 description: "In light of the Supreme Court Decision to end affirmative action in college admissions, many students and families are wondering what they need to know."
-resource: "/blogs/new-supplements-are-coming-in-response-to-scotus-affirmative-action-decision"
+resource: "/blog/new-supplements-are-coming-in-response-to-scotus-affirmative-action-decision"
 tags: ["UC PIQs & Essays", "Application Essay Writing"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -27,4 +27,4 @@ Sarah Lawrence has also written an additional question with an interesting spin,
 
 What should applicants do in light of these changes? Hold tight until August 1 , when the Common Application "rolls over" and this year's admissions students can see if the schools on their list have added to or changed their prompts for the upcoming admissions cycle.
 
-Of course, Blue Stars' editors are here to help students navigate this latest shift in the admissions landscape with confidence. If you are curious about how to best tackle essay questions that relate to diversity and identity, sign up for your free Discovery Session today!
+Of course, Blue Stars' editors are here to help students navigate this latest shift in the admissions landscape with confidence. If you are curious about how to best tackle essay questions that relate to diversity and identity, sign up for your Discovery Session today!

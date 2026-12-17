@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "As Acceptance Rates Fall, Soft Skills Matter More Than Ever"
 description: "Admissions rates are falling quite dramatically, and not just at the nation's top 10 schools. Mt. Holyoke's overall acceptance rate dropped 15 points, from 51%"
-resource: "/blogs/acceptance-rates-fall-soft-skills-matter"
+resource: "/blog/acceptance-rates-fall-soft-skills-matter"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -61,6 +61,6 @@ Admissions readers delight in applicants who have taken on the world in one way 
 
 So if you're looking for a successful pathway in this tightening field, follow Tony Wagner's lead and help your teen develop the skills needed for the professional world. When teens show themselves to be ready for a globally competitive future, top colleges take notice.
 
-Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a free meeting with a Blue Stars counselor now!
+Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a meeting with a Blue Stars counselor now!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

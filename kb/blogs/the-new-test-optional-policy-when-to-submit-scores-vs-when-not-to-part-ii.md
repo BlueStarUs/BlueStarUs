@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The New Test-Optional Policy: When to Submit Scores vs. When Not to (Part II)"
 description: "In this blog, we continue our discussion of the test-optional policy many colleges instituted during the 2020 and 2021 pandemic years."
-resource: "/blogs/the-new-test-optional-policy-when-to-submit-scores-vs-when-not-to-part-ii"
+resource: "/blog/the-new-test-optional-policy-when-to-submit-scores-vs-when-not-to-part-ii"
 tags: ["Art Admissions", "COVID", "SAT"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

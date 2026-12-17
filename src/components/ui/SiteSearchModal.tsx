@@ -12,7 +12,6 @@ import {
   Award,
   Users,
   Calendar,
-  Layers,
   ArrowRight,
   Sparkles,
 } from "lucide-react";
@@ -82,7 +81,7 @@ export function SiteSearchModal({
         category: "Page",
         href: "/",
         description:
-          "Personalized admissions consulting to help high school students reach dream colleges.",
+          "Personalized admissions consulting to help high school students find the colleges that fit them.",
         icon: Sparkles,
       },
       {
@@ -116,7 +115,7 @@ export function SiteSearchModal({
         id: "testimonials",
         title: "Client Testimonials & Stories",
         category: "Page",
-        href: "/stories",
+        href: "/testimonials",
         description:
           "Explore 55 authentic reviews and personal transformations from parents and students.",
         icon: Award,
@@ -171,7 +170,7 @@ export function SiteSearchModal({
         id: b.slug,
         title: b.title,
         category: "Blog",
-        href: `/blogs/${b.slug}`,
+        href: `/blog/${b.slug}`,
         description: b.excerpt,
         icon: Newspaper,
       });
@@ -214,11 +213,11 @@ export function SiteSearchModal({
       aria-label="Site Search"
     >
       <div
-        className="w-full max-w-2xl bg-white rounded-[6px] shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] overflow-hidden flex flex-col mt-4 sm:mt-10 animate-in zoom-in-95 duration-200"
+        className="w-full max-w-2xl bg-white rounded-[6px] border border-brand-border overflow-hidden flex flex-col mt-4 sm:mt-10 animate-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Bar */}
-        <div className="flex items-center gap-3 px-5 py-4 border-b border-[#e9e3d8] bg-white">
+        <div className="flex items-center gap-3 px-5 py-4 border-b border-brand-border bg-white">
           <Search className="w-5 h-5 text-brand-blue flex-shrink-0" />
           <input
             ref={inputRef}
@@ -232,13 +231,13 @@ export function SiteSearchModal({
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="p-1 rounded-full text-brand-text/60 hover:text-brand-navy hover:bg-[#f3eee5] transition-colors"
+              className="p-1 rounded-full text-brand-text/60 hover:text-brand-navy hover:bg-brand-mist transition-colors"
               aria-label="Clear search"
             >
               <X className="w-4 h-4" />
             </button>
           ) : (
-            <span className="hidden sm:inline-block text-[11px] font-bold text-brand-text/60 bg-[#f3eee5] px-2 py-0.5 rounded-[4px] border border-[#e9e3d8] font-heading">
+            <span className="hidden sm:inline-block text-[11px] font-bold text-brand-text/60 bg-brand-mist px-2 py-0.5 rounded-[4px] border border-brand-border font-heading">
               ESC to close
             </span>
           )}
@@ -253,7 +252,7 @@ export function SiteSearchModal({
         </div>
 
         {/* Results List */}
-        <div className="max-h-[60vh] overflow-y-auto p-3 sm:p-4 space-y-1.5 divide-y divide-[#f3eee5]">
+        <div className="max-h-[60vh] overflow-y-auto p-3 sm:p-4 space-y-1.5 divide-y divide-brand-border">
           <div className="px-3 py-1.5 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-brand-blue font-heading">
             <span>
               {query.trim()
@@ -285,9 +284,9 @@ export function SiteSearchModal({
                   key={item.id}
                   type="button"
                   onClick={() => handleSelect(item.href)}
-                  className="w-full text-left p-3 rounded-[5px] hover:bg-[#f3eee5] transition-colors flex items-start gap-3.5 group cursor-pointer"
+                  className="w-full text-left p-3 rounded-[6px] hover:bg-brand-mist transition-colors flex items-start gap-3.5 group cursor-pointer"
                 >
-                  <div className="w-8 h-8 rounded-[4px] bg-[#f5f1ea] text-brand-blue grid place-items-center flex-shrink-0 mt-0.5 group-hover:bg-brand-ink group-hover:text-white transition-colors">
+                  <div className="w-8 h-8 rounded-[4px] bg-brand-mist text-brand-blue grid place-items-center flex-shrink-0 mt-0.5 group-hover:bg-brand-ink group-hover:text-white transition-colors">
                     <Icon className="w-4 h-4" />
                   </div>
                   <div className="flex-1 min-w-0">
@@ -295,7 +294,7 @@ export function SiteSearchModal({
                       <span className="font-heading font-extrabold text-brand-navy text-[14.5px] sm:text-[15.5px] group-hover:text-brand-blue transition-colors truncate">
                         {item.title}
                       </span>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-[3px] bg-[#f3eee5] text-brand-blue border border-[#e9e3d8] font-heading flex-shrink-0">
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-[3px] bg-brand-mist text-brand-blue border border-brand-border font-heading flex-shrink-0">
                         {item.category}
                       </span>
                     </div>
@@ -311,7 +310,7 @@ export function SiteSearchModal({
         </div>
 
         {/* Footer info bar */}
-        <div className="px-5 py-3 bg-[#f5f1ea] border-t border-[#e9e3d8] flex items-center justify-between text-xs text-brand-text font-sans">
+        <div className="px-5 py-3 bg-brand-mist border-t border-brand-border flex items-center justify-between text-xs text-brand-text font-sans">
           <span>
             Need direct assistance? Call{" "}
             <a

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Interview with former Blue Stars student Naomi Zimmerman"
 description: "Are you aspiring to delve into opportunities that the world of top-tier colleges offers? Dreaming of a future where you're actively crafting your professional journey?"
-resource: "/blogs/interview-with-former-blue-stars-student-naomi-zimmerman"
+resource: "/blog/interview-with-former-blue-stars-student-naomi-zimmerman"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

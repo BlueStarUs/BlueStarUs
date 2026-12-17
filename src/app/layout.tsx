@@ -4,29 +4,26 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/constants";
 import { GA_TRACKING_ID } from "@/lib/analytics";
-import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import { ChatBot } from "@/components/ui/ChatBot";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/seo/JsonLd";
 
-// Fonts are served from this site (preloaded, no render-blocking request to Google Fonts).
-// Same families and axes as before: Fraunces with optical size + weight, Montserrat weight.
-const fraunces = localFont({
-  src: [
-    { path: "./fonts/fraunces-latin-opsz-normal.woff2", style: "normal", weight: "100 900" },
-    { path: "./fonts/fraunces-latin-opsz-italic.woff2", style: "italic", weight: "100 900" },
-  ],
-  variable: "--font-fraunces-local",
+// Fonts are served from this site (preloaded, no request to Google Fonts).
+// Style sheet: Source Serif 4 (upright only) for headings and big numbers,
+// Source Sans 3 for body, navigation, buttons and forms.
+const sourceSerif = localFont({
+  src: [{ path: "./fonts/source-serif-4-latin-wght-normal.woff2", style: "normal", weight: "200 900" }],
+  variable: "--font-serif-local",
   display: "swap",
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
-const montserrat = localFont({
+const sourceSans = localFont({
   src: [
-    { path: "./fonts/montserrat-latin-wght-normal.woff2", style: "normal", weight: "100 900" },
-    { path: "./fonts/montserrat-latin-wght-italic.woff2", style: "italic", weight: "100 900" },
+    { path: "./fonts/source-sans-3-latin-wght-normal.woff2", style: "normal", weight: "200 900" },
+    { path: "./fonts/source-sans-3-latin-wght-italic.woff2", style: "italic", weight: "200 900" },
   ],
-  variable: "--font-montserrat-local",
+  variable: "--font-sans-local",
   display: "swap",
   fallback: ["system-ui", "Segoe UI", "Roboto", "sans-serif"],
 });
@@ -103,7 +100,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${montserrat.variable}`}>
+    <html lang="en" className={`${sourceSerif.variable} ${sourceSans.variable}`}>
       <head>
         <OrganizationJsonLd />
         <WebSiteJsonLd />
@@ -112,7 +109,7 @@ export default function RootLayout({
         {/* WCAG 2.4.1 Accessible Skip to Main Content Link */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2.5 focus:bg-[#0A3D6B] focus:text-white focus:font-bold focus:rounded-[5px] focus:shadow-xl focus:outline-none focus:ring-2 focus:ring-[#38bdf8] font-heading text-xs"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2.5 focus:bg-brand-deepTeal focus:text-white focus:font-bold focus:rounded-[5px] focus:outline-none focus:ring-2 focus:ring-[#38bdf8] font-heading text-xs"
         >
           Skip to main content
         </a>
@@ -144,7 +141,6 @@ export default function RootLayout({
           src="https://js.hs-scripts.com/20571161.js"
         />
 
-        <ScrollToTop />
         <MotionProvider>{children}</MotionProvider>
         <ChatBot />
       </body>

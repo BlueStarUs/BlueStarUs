@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Non-Fiction Reading for College Planning"
 description: "Inspiring teens to become critical, adventurous readers plays an important role at Blue Stars."
-resource: "/blogs/non-fiction-reading-for-college-planning"
+resource: "/blog/non-fiction-reading-for-college-planning"
 tags: ["College Planning", "College Planning", "Tools"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

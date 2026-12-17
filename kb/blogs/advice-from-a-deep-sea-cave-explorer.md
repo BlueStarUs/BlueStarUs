@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Advice from a Deep-Sea Cave Explorer on Facing Daunting Challenges"
 description: "So how does she prepare herself for the challenge of a dive?"
-resource: "/blogs/advice-from-a-deep-sea-cave-explorer"
+resource: "/blog/advice-from-a-deep-sea-cave-explorer"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -39,4 +39,4 @@ At Blue Stars, our work with students in many ways distills down to teaching the
 
 If you'd like assistance for your child in navigating the challenges of the college planning path, we'd love to meet you!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

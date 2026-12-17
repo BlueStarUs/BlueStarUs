@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Rave Reviews for All-Boys College Planning Workshop"
 description: "This past April, Dr. Amy Morgenstern, Founder and CEO of Blue Stars, and Laura Schadler, Student Outcomes Director, presented a college planning workshop at the invitation of the San Mateo chapter of the National League of Young Men (NLYM)."
-resource: "/blogs/rave-reviews-for-all-boys-college-planning-workshop"
+resource: "/blog/rave-reviews-for-all-boys-college-planning-workshop"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

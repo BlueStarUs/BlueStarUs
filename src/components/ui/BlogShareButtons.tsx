@@ -99,7 +99,7 @@ export function BlogShareButtons({
       <button
         type="button"
         onClick={handleCopyLink}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[5px] bg-white hover:bg-brand-sky text-brand-navy hover:text-brand-blue text-xs font-semibold font-heading transition-colors border border-brand-border shadow-xs flex-shrink-0"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] bg-white hover:bg-brand-sky text-brand-navy hover:text-brand-blue text-xs font-semibold font-heading transition-colors border border-brand-border flex-shrink-0"
         title="Copy link"
         aria-label="Copy link to article"
       >
@@ -122,7 +122,7 @@ export function BlogShareButtons({
         <button
           type="button"
           onClick={handleShareFacebook}
-          className="w-8 h-8 rounded-[5px] bg-white hover:bg-[#1877f2] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border shadow-xs"
+          className="w-8 h-8 rounded-[6px] bg-white hover:bg-[#1877f2] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border"
           title="Share on Facebook"
           aria-label="Share on Facebook"
         >
@@ -133,7 +133,7 @@ export function BlogShareButtons({
         <button
           type="button"
           onClick={handleShareTwitter}
-          className="w-8 h-8 rounded-[5px] bg-white hover:bg-black text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border shadow-xs"
+          className="w-8 h-8 rounded-[6px] bg-white hover:bg-black text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border"
           title="Share on X"
           aria-label="Share on X"
         >
@@ -144,7 +144,7 @@ export function BlogShareButtons({
         <button
           type="button"
           onClick={handleShareLinkedIn}
-          className="w-8 h-8 rounded-[5px] bg-white hover:bg-[#0077b5] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border shadow-xs"
+          className="w-8 h-8 rounded-[6px] bg-white hover:bg-[#0077b5] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border"
           title="Share on LinkedIn"
           aria-label="Share on LinkedIn"
         >
@@ -155,7 +155,7 @@ export function BlogShareButtons({
         <button
           type="button"
           onClick={handleShareWhatsApp}
-          className="w-8 h-8 rounded-[5px] bg-white hover:bg-[#25D366] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border shadow-xs"
+          className="w-8 h-8 rounded-[6px] bg-white hover:bg-[#25D366] text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border"
           title="Share on WhatsApp"
           aria-label="Share on WhatsApp"
         >
@@ -166,7 +166,7 @@ export function BlogShareButtons({
         <button
           type="button"
           onClick={handleShareEmail}
-          className="w-8 h-8 rounded-[5px] bg-white hover:bg-brand-ink text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border shadow-xs"
+          className="w-8 h-8 rounded-[6px] bg-white hover:bg-brand-ink text-brand-navy hover:text-white grid place-items-center transition-colors border border-brand-border"
           title="Share via Email"
           aria-label="Share via Email"
         >

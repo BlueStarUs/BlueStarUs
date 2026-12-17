@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "The Heavy Burden of College Applications Lifted Off My Shoulders (Jenny)"
 resource: "/stories/jenny-irvington-high"
-tags: ["UC San Diego", "Irvington High", "Environmental Sciences", "Stress-Free Writing", "STEM & Engineering"]
+tags: ["UC San Diego", "Environmental Sciences", "Stress-Free Writing", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Irvington High School
+Blue Stars Student
 Fremont, CA
 Admitted to: UC San Diego (Environmental Sciences Dream School)
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "How to Help Your Teen Avoid the Debilitating Trap of Perfectionism"
 description: "Here are a few suggestions that helped Jessica recognize and adjust the perfectionist tendencies getting in her way."
-resource: "/blogs/how-to-help-your-teen-avoid-the-debilitating-trap-of-perfectionism"
+resource: "/blog/how-to-help-your-teen-avoid-the-debilitating-trap-of-perfectionism"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

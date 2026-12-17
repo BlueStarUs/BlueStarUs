@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Acing UC Personal Insight Question 7 - Your Community Impact"
 description: "UC Personal Insight Question 7 provides the perfect opportunity to show your commitment to making a positive impact on your environment"
-resource: "/blogs/acing-uc-personal-insight-question-7-your-community-impact"
+resource: "/blog/acing-uc-personal-insight-question-7-your-community-impact"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

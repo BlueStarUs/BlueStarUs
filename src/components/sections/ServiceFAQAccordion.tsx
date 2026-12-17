@@ -27,73 +27,46 @@ export function ServiceFAQAccordion({
   };
 
   const accordionCard = (
-    <div
-      className={cn(
-        "bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] overflow-hidden transition-all duration-300",
-        !title && className
-      )}
-    >
-      <div className="divide-y divide-[#f3eee5]">
-        {faqs.map((faq, index) => {
-          const isOpen = openIndex === index;
-
-          return (
-            <div key={faq.question} className="group transition-colors">
-              <button
-                type="button"
-                onClick={() => toggleItem(index)}
-                className="w-full text-left cursor-pointer px-5 py-4 sm:px-7 sm:py-5 flex justify-between items-center gap-4 select-none focus:outline-none focus:bg-brand-sky/30 transition-colors"
-                aria-expanded={isOpen}
-              >
-                {/* Question Text */}
-                <span className="text-[14px] sm:text-[15.5px] font-bold text-brand-navy font-heading leading-snug group-hover:text-brand-blue transition-colors">
-                  {faq.question}
-                </span>
-
-                {/* Interactive Plus / Rotate Icon */}
-                <span className="flex-shrink-0 text-brand-navy w-6 h-6 rounded-full flex items-center justify-center transition-transform duration-300">
-                  <Plus
-                    className={cn(
-                      "w-4 h-4 sm:w-[18px] sm:h-[18px] stroke-[2.6] transition-transform duration-300",
-                      isOpen
-                        ? "rotate-45 text-brand-blue scale-110"
-                        : "text-brand-navy group-hover:text-brand-blue"
-                    )}
-                  />
-                </span>
-              </button>
-
-              {/* Collapsible Answer */}
-              {isOpen && (
-                <div className="px-5 sm:px-7 pb-5 pt-1 font-sans animate-in fade-in slide-in-from-top-1 duration-200">
-                  <p className="border-t border-brand-border/40 pt-3 text-[14.5px] sm:text-[16px] leading-[24px] sm:leading-[26px] text-brand-text">
-                    {faq.answer}
-                  </p>
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
+    <div className={cn("border-t border-brand-border", !title && className)}>
+      {faqs.map((faq, index) => {
+        const isOpen = openIndex === index;
+        const panelId = `svc-faq-${index}`;
+        return (
+          <div key={faq.question} className="border-b border-brand-border">
+            <button
+              type="button"
+              onClick={() => toggleItem(index)}
+              className="w-full text-left cursor-pointer py-5 flex justify-between items-center gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-royal rounded-[2px]"
+              aria-expanded={isOpen}
+              aria-controls={panelId}
+            >
+              <span className="text-[17px] font-semibold text-brand-ink leading-snug">{faq.question}</span>
+              <Plus
+                aria-hidden="true"
+                className={cn("w-5 h-5 flex-shrink-0 text-brand-royal transition-transform duration-200", isOpen && "rotate-45")}
+              />
+            </button>
+            {isOpen && (
+              <div id={panelId} className="pb-5 -mt-1">
+                <p className="text-[16px] sm:text-[17px] leading-[1.65]">{faq.answer}</p>
+              </div>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 
   if (title) {
     return (
-      <section className={cn("py-12 sm:py-16 lg:py-20 bg-white", className)}>
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <div className="w-12 h-[3px] bg-brand-ink rounded-full mb-3.5 mx-auto" aria-hidden="true" />
-            <h2 className="text-2xl sm:text-[30px] font-extrabold text-brand-navy font-heading tracking-tight leading-snug">
-              {title}
-            </h2>
-            {subtitle && (
-              <p className="text-[14.5px] sm:text-[15.5px] text-brand-text font-sans mt-2">
-                {subtitle}
-              </p>
-            )}
+      <section className={cn("bs-section bg-white", className)}>
+        <div className="bs-container grid grid-cols-1 lg:grid-cols-[300px_minmax(0,1fr)] gap-8 lg:gap-14 items-start">
+          <div>
+            <p className="bs-label mb-3">Frequently asked questions</p>
+            <h2 className="bs-h2">{title}</h2>
+            {subtitle && <p className="text-[16px] mt-4">{subtitle}</p>}
           </div>
-          <div className="max-w-4xl mx-auto">{accordionCard}</div>
+          {accordionCard}
         </div>
       </section>
     );

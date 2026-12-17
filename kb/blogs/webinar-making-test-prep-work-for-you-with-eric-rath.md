@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - Making Test Prep Work For You with Eric Rath"
 description: "Making test prep work for you with Eric Rath"
-resource: "/blogs/webinar-making-test-prep-work-for-you-with-eric-rath"
+resource: "/blog/webinar-making-test-prep-work-for-you-with-eric-rath"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

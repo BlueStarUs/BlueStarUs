@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "UC Personal Insight Questions: Six Essential Tips for Acing Them"
 description: "In this blog post, we will provide you with six essential tips to help you ace the UC Personal Insight Questions and make a lasting impression on UC admissions officers."
-resource: "/blogs/uc-personal-insight-questions-six-essential-tips-for-acing-them"
+resource: "/blog/uc-personal-insight-questions-six-essential-tips-for-acing-them"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

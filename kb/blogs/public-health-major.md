@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Greatness of the Public Health Major"
 description: "Want to go to medical school but don't want to major in the hard sciences as an undergraduate? Try a public health major."
-resource: "/blogs/public-health-major"
+resource: "/blog/public-health-major"
 tags: ["Admissions Strategy", "College Admissions Tips", "Medical School Admissions", "Undergraduate Majors and Minors"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -133,5 +133,5 @@ There are a number of additional public health programs available all over the c
 
 The Public Health major in all of its variations is an extremely promising, exciting, and growing area of study leading to great and multifarious professional opportunities. The door is wide open for those who plan to approach the health profession in a renewed, well-rounded, and expansive way. Seize the moment!
 
-Want help getting into college and choosing the right college major? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help getting into college and choosing the right college major? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

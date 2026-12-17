@@ -2,7 +2,9 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
-import { ArrowRight, CheckCircle2, Radio, Calendar, Users, Award } from "lucide-react";
+import {
+  ArrowRight,
+} from "lucide-react";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 import { WebinarsListing } from "@/components/sections/WebinarsListing";
 import { ServiceFAQAccordion } from "@/components/sections/ServiceFAQAccordion";
@@ -87,7 +89,7 @@ export default function WebinarsPage() {
       <WebinarsListing />
 
       {/* Why Attend Blue Stars Masterclasses with Clean University Campus Background */}
-      <section className="relative py-8 sm:py-14 lg:py-18 overflow-hidden border-y border-[#e9e3d8]">
+      <section className="relative py-8 sm:py-14 lg:py-18 overflow-hidden border-y border-brand-border">
         {/* Background Campus Image with Responsive Fill & Aspect Ratio */}
         <div className="absolute inset-0 z-0">
           <Image
@@ -119,16 +121,16 @@ export default function WebinarsPage() {
                 Real Answers, Actionable Blueprints, Zero Hype
               </h2>
 
-              <p className="text-xs sm:text-[15px] leading-relaxed sm:leading-[25px] text-brand-blue font-sans mb-4 sm:mb-6 p-3 sm:p-4 bg-white rounded-[5px]">
+              <p className="text-xs sm:text-[15px] leading-relaxed sm:leading-[25px] text-brand-blue font-sans mb-4 sm:mb-6 p-3 sm:p-4 bg-white rounded-[6px]">
                 Unlike corporate seminars that hide real advice behind paywalls, Blue Stars webinars break down specific holistic scoring matrices, real essay revisions, and tactical timelines you can implement immediately.
               </p>
 
               <div className="grid grid-cols-2 gap-3 sm:gap-4">
-                <div className="p-3 sm:p-5 rounded-[5px] bg-white/95 backdrop-blur-xs border border-white/20 shadow-[0_8px_24px_rgba(0,0,0,0.2)]">
+                <div className="p-3 sm:p-5 rounded-[6px] bg-white/95 backdrop-blur-xs border border-white/20">
                   <div className="text-xl sm:text-3xl font-extrabold text-brand-blue font-heading">100%</div>
                   <div className="text-[11px] sm:text-[13px] font-semibold text-brand-navy font-heading mt-0.5">Free Access</div>
                 </div>
-                <div className="p-3 sm:p-5 rounded-[5px] bg-white/95 backdrop-blur-xs border border-white/20 shadow-[0_8px_24px_rgba(0,0,0,0.2)]">
+                <div className="p-3 sm:p-5 rounded-[6px] bg-white/95 backdrop-blur-xs border border-white/20">
                   <div className="text-xl sm:text-3xl font-extrabold text-brand-blue font-heading">30 Min</div>
                   <div className="text-[11px] sm:text-[13px] font-semibold text-brand-navy font-heading mt-0.5">Live Audience Q&amp;A</div>
                 </div>
@@ -145,14 +147,14 @@ export default function WebinarsPage() {
       {/* Elevated CTA Banner */}
       <section className="relative w-full py-6 sm:py-10 lg:py-14 bg-white overflow-hidden">
         <div className="max-w-[1360px] mx-auto px-3.5 sm:px-6 lg:px-8">
-          <div className="relative rounded-[6px] sm:rounded-[8px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden">
+          <div className="relative rounded-[6px] sm:rounded-[8px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden">
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               <div className="p-5 sm:p-8 lg:p-12 xl:p-14 flex flex-col items-start text-left z-20">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[10px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-2.5 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[10px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-2.5">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>TAKE THE NEXT STEP</span>
                 </div>
 
@@ -169,7 +171,7 @@ export default function WebinarsPage() {
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-[#f3eee5] shadow-md hover:shadow-lg transition-all"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-brand-mist transition-all"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#07466f]" />

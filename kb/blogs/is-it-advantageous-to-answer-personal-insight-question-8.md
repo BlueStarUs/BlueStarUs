@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Is It Advantageous to Answer Personal Insight Question 8?"
 description: "Personal Insight Question 8 demands deep introspection, creativity, and a delicate balance between showcasing your unique qualities and character without coming across as boastful."
-resource: "/blogs/is-it-advantageous-to-answer-personal-insight-question-8"
+resource: "/blog/is-it-advantageous-to-answer-personal-insight-question-8"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

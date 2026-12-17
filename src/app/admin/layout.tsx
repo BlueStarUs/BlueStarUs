@@ -12,6 +12,10 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <AdminLayout>{children}</AdminLayout>;
+  return (
+    <div data-admin className="contents">
+      <AdminLayout>{children}</AdminLayout>
+    </div>
+  );
 }
 

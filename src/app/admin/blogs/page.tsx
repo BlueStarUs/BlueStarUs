@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import {
-  BookOpen,
   PlusCircle,
   Search,
   Edit3,
@@ -12,8 +11,6 @@ import {
   X,
   Upload,
   Loader2,
-  CheckCircle2,
-  Star,
   Clock,
 } from "lucide-react";
 import { BlogPost } from "@/types";
@@ -377,7 +374,7 @@ export default function AdminBlogsPage() {
                     <td className="py-3.5 px-4 text-right">
                       <div className="flex items-center justify-end sm:gap-3 gap-2">
                         <Link
-                          href={`/blogs/${blog.slug}`}
+                          href={`/blog/${blog.slug}`}
                           target="_blank"
                           title="View live article"
                           className="p-1.5 rounded-[4px] text-brand-text text-white hover:text-brand-blue bg-brand-blue hover:bg-brand-sky transition-colors"

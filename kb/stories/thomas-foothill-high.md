@@ -1,15 +1,15 @@
 ---
 type: "Success Story"
-title: "Translating College Applications into a Journey of Self-Discovery (Thomas Q.)"
+title: "Translating College Applications into a Journey of Self-Discovery (Thomas)"
 resource: "/stories/thomas-foothill-high"
-tags: ["Foothill High", "Self-Discovery", "Overcoming Paralysis", "Lifelong Skills", "Ivy League & Elite"]
+tags: ["Self-Discovery", "Overcoming Paralysis", "Lifelong Skills", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Foothill High School
+Blue Stars Student
 Dublin, CA
 Admitted to: Competitive University Admissions
 

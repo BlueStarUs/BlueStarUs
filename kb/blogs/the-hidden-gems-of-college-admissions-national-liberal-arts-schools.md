@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Hidden Gems of College Admissions: National Liberal Arts Schools"
 description: "In this blog, we'll discuss why Blue Stars believes parents and students should consider adding National Liberal Arts Colleges to their school lists."
-resource: "/blogs/the-hidden-gems-of-college-admissions-national-liberal-arts-schools"
+resource: "/blog/the-hidden-gems-of-college-admissions-national-liberal-arts-schools"
 tags: ["Art Admissions", "Art School", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

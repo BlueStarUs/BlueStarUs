@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "How do you get students to write amazing admissions essays?"
 description: "Without a doubt, writing college admissions essays is a challenge for students."
-resource: "/blogs/how-do-you-get-students-to-write-amazing-admissions-essays"
+resource: "/blog/how-do-you-get-students-to-write-amazing-admissions-essays"
 tags: ["UC PIQs & Essays", "Application Essay Writing", "College Admissions Tips", "Graduate Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -23,5 +23,5 @@ Without a doubt, writing college admissions essays is a challenge for students. 
 
 So how do editors help students bridge that gap? The answer is simple. Get them to participate in this wondrous exercise in discovering and presenting themselves anew. Have a look at this video to find out more!
 
-Want more help with your college admissions essay writing? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want more help with your college admissions essay writing? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

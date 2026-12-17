@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "My Kid Can't Do It All - 4 Tips for Choosing the Right Activities for Your Child"
 description: "Here are four essential tips to guide you in selecting activities that not only align with college admissions criteria but also cater to your child's interests and growth."
-resource: "/blogs/my-kid-cant-do-it-all-4-tips-for-choosing-the-right-activities-for-your-child"
+resource: "/blog/my-kid-cant-do-it-all-4-tips-for-choosing-the-right-activities-for-your-child"
 tags: ["Admissions Strategy", "College Admissions Tips", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

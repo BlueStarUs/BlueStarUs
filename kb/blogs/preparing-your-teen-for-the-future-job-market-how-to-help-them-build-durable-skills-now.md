@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Preparing Your Teen for the Future Job Market: How To Help Them Build Durable Skills Now"
 description: "By developing durable skills, your teen will be well-equipped to face the challenges of an ever-evolving job market."
-resource: "/blogs/preparing-your-teen-for-the-future-job-market-how-to-help-them-build-durable-skills-now"
+resource: "/blog/preparing-your-teen-for-the-future-job-market-how-to-help-them-build-durable-skills-now"
 tags: ["Admissions Strategy", "Career"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

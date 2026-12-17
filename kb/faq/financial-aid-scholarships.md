@@ -6,7 +6,7 @@ resource: "/resources/faq"
 tags: ["faq", "Financial Aid & Scholarships"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Does applying for financial aid hurt my chances of getting accepted?
 

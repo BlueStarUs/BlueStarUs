@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Demystifying the UC Personal Insight Questions"
 description: "Applying to the University of California (UC) is a unique journey that demands thoughtful reflection and authentic storytelling."
-resource: "/blogs/demystifying-the-uc-personal-insight-questions"
+resource: "/blog/demystifying-the-uc-personal-insight-questions"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

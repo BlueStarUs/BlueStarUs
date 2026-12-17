@@ -105,7 +105,7 @@ export function AnnouncementBar({
     <aside
       role="region"
       aria-label="Important Announcements"
-      className="relative z-50 bg-gradient-to-r from-[#013B4C] via-[#025269] to-[#1166B0] text-white border-b border-white/10 shadow-[0_1px_3px_rgba(18,48,90,0.05)] select-none overflow-hidden h-[38px] sm:h-[42px] flex items-center"
+      className="relative z-50 bg-gradient-to-r from-[#013B4C] via-[#025269] to-[#1166B0] text-white border-b border-white/10 select-none overflow-hidden h-[38px] sm:h-[42px] flex items-center"
     >
       {/* Left Edge Ambient Fade Mask */}
       <div
@@ -135,7 +135,7 @@ export function AnnouncementBar({
 
               {/* Badge */}
               {item.badge && (
-                <span className="px-2 py-0.5 rounded-[4px] bg-white/15 border border-white/25 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-sky-200 shadow-xs flex-shrink-0">
+                <span className="px-2 py-0.5 rounded-[4px] bg-white/15 border border-white/25 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-sky-200 flex-shrink-0">
                   {item.badge}
                 </span>
               )}

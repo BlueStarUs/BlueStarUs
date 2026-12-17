@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "16 Things Your 11th-Grader Should Be Doing NOW for Top College Admissions"
 description: "For parents of 11th graders aiming for top schools, the stakes couldn't be higher. Junior year is the time colleges scrutinize most closely, offering your teen a chance to shine academically, focus their passions, and build a compelling application profile. This year presents opportunities to make intentional choices that highlight their unique strengths and future direction. In this blog post, we'll guide you through 16 essential steps to help your teen make the most of this crucial year. From achieving high test scores and excelling in rigorous courses to preparing for meaningful summer opportunities and honing time management skills, these strategies […]"
-resource: "/blogs/16-things-your-11th-grader-should-be-doing-now-for-top-college-admissions"
+resource: "/blog/16-things-your-11th-grader-should-be-doing-now-for-top-college-admissions"
 tags: ["College Planning", "College Planning", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -93,7 +93,7 @@ Celebrate Success with Us!
 
 As we approach our 15th anniversary in 2025, Blue Stars Admissions Consulting remains dedicated to guiding students toward their dream colleges. With a decade and a half of proven expertise, we know what it takes to succeed. Don't miss the chance to benefit from our experience and personalized approach. Contact us today to speak with a specialist who can help chart the best course for your teen's future.
 
-Seize the opportunity with a FREE 30-minute consultation.
+Seize the opportunity with a consultation.
 
 Our proven expertise and tailored support have helped families just like yours navigate this critical year with confidence. Let's work together to make junior year the launchpad for your teen's bright future!
 

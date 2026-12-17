@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Why Research Matters for Competitive College Admissions"
 description: "Admission to competitive colleges and universities is more intense than ever. With acceptance rates dropping at many top universities and application numbers climbing each year, students fac…"
-resource: "/blogs/why-research-matters-for-competitive-college-admissions"
+resource: "/blog/why-research-matters-for-competitive-college-admissions"
 tags: ["STEM & Research", "Blue Stars Programs", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Part 2: What Not to Do While Writing and Editing Your College Essay"
 description: "If you missed Part 1, be sure to check it out for tips on choosing the right topic and strategy. You've selected your topic, thought through your strategy, and now you're ready to write. But…"
-resource: "/blogs/part-2-what-not-to-do-while-writing-and-editing-your-college-essay"
+resource: "/blog/part-2-what-not-to-do-while-writing-and-editing-your-college-essay"
 tags: ["Art Admissions", "Art Admissions", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

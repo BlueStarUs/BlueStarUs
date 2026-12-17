@@ -2,8 +2,9 @@
 
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
-import { Award, Sparkles } from "lucide-react";
+import {
+  Award,
+} from "lucide-react";
 
 interface UniversityLogoItem {
   name: string;
@@ -58,11 +59,11 @@ export function RecentAdmissionsLogos() {
     >
       {/* Ambient Radial Background Glow */}
 
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="bs-container relative z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-10">
           {/* Header Title with Star Badge */}
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left flex-shrink-0">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#0c5989]/80 border border-[#2794dc]/40 text-[#79c3f7] text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] font-heading mb-2 shadow-xs">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-brand-deepTeal/80 border border-[#2794dc]/40 text-[#79c3f7] text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] font-heading mb-2">
               <Award className="w-3.5 h-3.5 text-[#38bdf8]" />
               <span>PROVEN TRACK RECORD</span>
             </div>

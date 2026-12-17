@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Top Five Summer Pre-College Art Programs"
 description: "Applying to summer art programs is a great investment in your student's future. To help you get started, we've put together a list of favorite summer pre-college programs for high schoolers"
-resource: "/blogs/top-summer-art-programs"
+resource: "/blog/top-summer-art-programs"
 tags: ["Art Admissions", "Art School"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -43,6 +43,6 @@ There are so many fantastic pre-college programs out there, it can be difficult 
 
 And if you're California-based, CSSSA's program, located on CalArts' campus, is a great option for younger students (they take applicants as young as 9th grade), as mentioned in an earlier blog post here , and is an affordable option. Most all pre-college programs have some form of scholarship available, so we encourage you to apply early.
 
-Ready to start exploring summer pre-college programs? Interested in learning more about advising and mentoring services for art students? Contact us or schedule a free meeting with a Blue Stars counselor now!
+Ready to start exploring summer pre-college programs? Interested in learning more about advising and mentoring services for art students? Contact us or schedule a meeting with a Blue Stars counselor now!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

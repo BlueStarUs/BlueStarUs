@@ -1,11 +1,11 @@
 ---
 type: "Success Story"
-title: "A Student with a 3.5 GPA Can Also Go to a Top 20 School (Niki S.)"
+title: "A Student with a 3.5 GPA Can Also Go to a Top 20 School (Niki)"
 resource: "/stories/niki-top-20-gpa"
 tags: ["Top 20 Admit", "3.5 GPA Transformation", "Life Coaching", "Confidence Boost", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Williams College Tour"
 description: "Blue Stars founder Amy Morgenstern tours Williams College in Massachusetts."
-resource: "/blogs/williams-college-tour"
+resource: "/blog/williams-college-tour"
 tags: ["College Tours", "College Tours"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

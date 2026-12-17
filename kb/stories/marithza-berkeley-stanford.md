@@ -5,11 +5,11 @@ resource: "/stories/marithza-berkeley-stanford"
 tags: ["UC Berkeley", "Stanford University", "Design & Tech", "Two Full-Ride Offers", "Art Portfolio", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Lynbrook High School
+Blue Stars Student
 San Jose, CA
 Admitted to: UC Berkeley (Undergrad) & Stanford University (Master's)
 

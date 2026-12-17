@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Sharp, Incisive, Precise, and Discerning MFA Guidance (Lori)"
 resource: "/stories/lori-mfa-graduate"
-tags: ["MFA Program", "Aragon High", "Artistic Voice", "Fast-Track Writing", "Arts & Architecture"]
+tags: ["MFA Program", "Artistic Voice", "Fast-Track Writing", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Aragon High School
+Blue Stars Student
 San Mateo, CA
 Admitted to: Top Graduate MFA Program
 

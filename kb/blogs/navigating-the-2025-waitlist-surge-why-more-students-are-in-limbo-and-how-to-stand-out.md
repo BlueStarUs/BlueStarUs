@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Navigating the 2025 Waitlist Surge: Why More Students Are in Limbo and How to Stand Out"
 description: "If it feels like more students than ever are being waitlisted this year… you're not imagining things. The 2025 college admissions cycle has brought with it a wave of uncertainty, stress, and what we can only describe as waitlist madness. Students with impeccable records, test scores, and accomplishments are being told \"not yet\" - not denied, but not accepted either. It's a confusing and frustrating limbo. Why Are So Many Students on the Waitlist This Year? The explosion of waitlist offers in 2025 is no accident. Several key factors are shaping this year's admissions landscape: Application surges: Thanks to the Common […]"
-resource: "/blogs/navigating-the-2025-waitlist-surge-why-more-students-are-in-limbo-and-how-to-stand-out"
+resource: "/blog/navigating-the-2025-waitlist-surge-why-more-students-are-in-limbo-and-how-to-stand-out"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

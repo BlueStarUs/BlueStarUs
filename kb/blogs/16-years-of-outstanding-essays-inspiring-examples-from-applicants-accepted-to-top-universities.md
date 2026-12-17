@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "16 Years of Outstanding Essays: Inspiring Examples from Applicants Accepted to Top Universities"
 description: "As we approach our 16th anniversary at Blue Stars Admissions Consulting, we're filled with gratitude for the many remarkable stories we've helped students shape over the years. Guiding teens in capturing their true selves in writing - while discovering their passions, quirks, and quiet strengths along the way - has been a true privilege. Our work with students all begins with an open-ended free-writing activity, during which we help students dig deep to uncover topics that not only highlight their talents but also build confidence and pride in who they are. Our favorite part, though, is bringing essays to life through […]"
-resource: "/blogs/16-years-of-outstanding-essays-inspiring-examples-from-applicants-accepted-to-top-universities"
+resource: "/blog/16-years-of-outstanding-essays-inspiring-examples-from-applicants-accepted-to-top-universities"
 tags: ["UC PIQs & Essays", "Application Essay Writing", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

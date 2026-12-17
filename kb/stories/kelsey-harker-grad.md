@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Highly Recommend for Both Undergraduate and Graduate Admissions (Kelsey)"
 resource: "/stories/kelsey-harker-grad"
-tags: ["The Harker School", "Graduate Admissions", "Precision Editing", "Timely Feedback", "Ivy League & Elite"]
+tags: ["Graduate Admissions", "Precision Editing", "Timely Feedback", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, The Harker School
+Blue Stars Student
 San Jose, CA
 Admitted to: Graduate & Undergraduate Admissions Success
 

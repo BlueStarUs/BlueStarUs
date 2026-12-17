@@ -1,16 +1,16 @@
 ---
 type: "Team Member"
-title: "Dr. Amy Morgenstern, Founder & Principal Consultant"
+title: "Dr. Amy Morgenstern, Founder and Principal Consultant"
 resource: "/about#team"
-tags: ["team", "Founder & Principal Consultant"]
+tags: ["team", "Founder and Principal Consultant"]
 x-bluestars-aliases: ["Dr. M", "Dr M", "founder", "owner", "who started blue stars"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Role and credentials
 
-Dr. Amy Morgenstern is Founder & Principal Consultant.
+Dr. Amy Morgenstern is Founder and Principal Consultant.
 
 Ph.D. in Philosophy, MFA in Contemporary Art
 

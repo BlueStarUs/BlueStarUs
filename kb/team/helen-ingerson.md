@@ -1,15 +1,15 @@
 ---
 type: "Team Member"
-title: "Helen Ingerson, Senior Counselor & Editor"
+title: "Helen Ingerson, Senior Counselor and Editor"
 resource: "/about#team"
-tags: ["team", "Senior Counselor & Editor"]
+tags: ["team", "Senior Counselor and Editor"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Role and credentials
 
-Helen Ingerson is Senior Counselor & Editor.
+Helen Ingerson is Senior Counselor and Editor.
 
 B.A. Harvard University (Magna Cum Laude, Phi Beta Kappa), MBA Simmons College
 

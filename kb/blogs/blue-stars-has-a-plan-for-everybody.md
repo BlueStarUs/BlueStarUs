@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Blue Stars Has a Plan for Everybody"
 description: "Blue Stars has a wealth of resources that could change teens' lives. How do we get them to teens across the country?"
-resource: "/blogs/blue-stars-has-a-plan-for-everybody"
+resource: "/blog/blue-stars-has-a-plan-for-everybody"
 tags: ["Admissions Strategy", "How Democratizing College Coaching Tackles Key Problems Plaguing Today’s Teens"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -34,4 +34,4 @@ I invite you to join me in exploring what might happen if teens were taught soft
 
 It is possible to provide this kind of coaching at a low cost for many American teens. Join me in ideating and bringing new resources to teens in a more accessible way.
 
-Book A Free Meeting Today!
+Book A Meeting Today!

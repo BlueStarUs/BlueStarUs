@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Three Powerful Steps to Manage Time"
 description: "How can you manage your time for maximum college admissions success?"
-resource: "/blogs/three-powerful-steps-manage-time"
+resource: "/blog/three-powerful-steps-manage-time"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -58,5 +58,5 @@ The key is to create accountability - get someone to help you come up with a pla
 
 - Set up "Check-in Meetings" with an experienced adult to help you stay on track
 
-If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you a free in-depth assessment.
-Schedule a Free Consultation
+If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you an in-depth assessment.
+Schedule a Consultation

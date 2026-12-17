@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Fantastic Experience & Building Long-Lasting Habits (Sara)"
 resource: "/stories/sara-monta-vista"
-tags: ["Monta Vista High", "STEM Competitions", "Independent Research", "Science Literacy", "STEM & Engineering"]
+tags: ["STEM Competitions", "Independent Research", "Science Literacy", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Monta Vista High School
+Blue Stars Student
 Cupertino, CA
 Admitted to: STEM Competitions & Independent Research
 

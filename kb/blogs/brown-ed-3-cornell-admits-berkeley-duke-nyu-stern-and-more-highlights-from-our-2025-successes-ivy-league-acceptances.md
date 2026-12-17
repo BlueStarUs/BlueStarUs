@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Brown ED, 3 Cornell Admits, Berkeley, Duke, NYU Stern, and more! Highlights from Our 2025 Successes"
 description: "Strategic Planning. Bold Vision. Brilliant Outcomes. As has been the case every year during our 15 years of guiding high-achieving students, several Blue Stars students gained admission to the most elite colleges in the country-including Cornell, Brown, and Wellesley-through grit, strategy, and a deep commitment to growth. The 2025 results reflect not just the academic excellence of our students but their drive, preparation, and the powerful outcomes of a thoughtful, individualized admissions strategy. In an increasingly competitive college landscape, success doesn't happen by chance. It's the result of early planning, intentional decisions, and a comprehensive strategy that highlights each student's authentic […]"
-resource: "/blogs/brown-ed-3-cornell-admits-berkeley-duke-nyu-stern-and-more-highlights-from-our-2025-successes-ivy-league-acceptances"
+resource: "/blog/brown-ed-3-cornell-admits-berkeley-duke-nyu-stern-and-more-highlights-from-our-2025-successes-ivy-league-acceptances"
 tags: ["Admissions Strategy", "College Admissions Tips", "Early Acceptance"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

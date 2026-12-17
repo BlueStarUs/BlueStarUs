@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "She Will NEVER Give Up on You. EVER. (HJ)"
 resource: "/stories/hj-mountain-view-tenacious"
-tags: ["Mountain View High", "Video Art Supplement", "Tenacious Mentorship", "Word-Count Queen", "Arts & Architecture"]
+tags: ["Video Art Supplement", "Tenacious Mentorship", "Word-Count Queen", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Mountain View High School
+Blue Stars Student
 Mountain View, CA
 Admitted to: Dream College Applications & Art Supplement Success
 

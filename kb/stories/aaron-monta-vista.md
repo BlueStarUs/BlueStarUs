@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Learning to Think Critically and Creatively About Myself (Aaron)"
 resource: "/stories/aaron-monta-vista"
-tags: ["Monta Vista High", "Critical Thinking", "Self-Discovery", "Streamlined Essays", "STEM & Engineering"]
+tags: ["Critical Thinking", "Self-Discovery", "Streamlined Essays", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Monta Vista High School
+Blue Stars Student
 Cupertino, CA
 Admitted to: Top Universities (Reflective Writing)
 

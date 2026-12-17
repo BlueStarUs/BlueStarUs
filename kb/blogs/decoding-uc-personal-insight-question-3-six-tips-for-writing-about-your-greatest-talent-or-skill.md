@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Decoding UC Personal Insight Question 3: Six Tips for Writing About Your Greatest Talent or Skill"
 description: "So you've come across UC Personal Insight Question 3, which asks about your \"greatest\" talent or skill"
-resource: "/blogs/decoding-uc-personal-insight-question-3-six-tips-for-writing-about-your-greatest-talent-or-skill"
+resource: "/blog/decoding-uc-personal-insight-question-3-six-tips-for-writing-about-your-greatest-talent-or-skill"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

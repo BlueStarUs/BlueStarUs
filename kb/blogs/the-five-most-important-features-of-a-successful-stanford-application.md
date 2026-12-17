@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Five Most Important Features of a Successful Stanford Application"
 description: "Getting accepted to an elite university like Stanford takes so much more than simply having good grades and keeping busy with extracurricular activities."
-resource: "/blogs/the-five-most-important-features-of-a-successful-stanford-application"
+resource: "/blog/the-five-most-important-features-of-a-successful-stanford-application"
 tags: ["Admissions Strategy", "College Admissions Tips", "Ivy League"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

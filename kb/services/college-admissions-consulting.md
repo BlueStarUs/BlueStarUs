@@ -7,7 +7,7 @@ tags: ["COMPREHENSIVE ADMISSIONS SERVICE", "Discover Your Path", "Strategic Posi
 x-bluestars-aliases: ["admissions consulting", "college counselor", "college counseling", "full service", "comprehensive package", "one on one counselor", "admission help", "ivy league help"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Overview
 
@@ -17,7 +17,7 @@ Ignite Curiosity. Foster Authenticity. Build Confidence for Top-Tier Admissions.
 
 The Blue Stars Way: Fostering Curiosity, Authenticity & Confidence
 
-At Blue Stars Admissions Consulting, we believe higher education advising should be transformative rather than transactional. Founded in 2010 by Dr. Amy Morgenstern ('Dr. M'), our practice mentors students to navigate competitive admissions 'The Calm Way'-cultivating genuine intellectual curiosity, personal resilience, and authentic student voice.
+At Blue Stars Admissions Consulting, we believe higher education advising should be transformative. Founded in 2010 by Dr. Amy Morgenstern ('Dr. M'), our practice mentors students to navigate competitive admissions 'The Calm Way'-cultivating genuine intellectual curiosity, personal resilience, and authentic student voice.
 
 In today's hyper-competitive admissions landscape, strong grades and test scores alone are rarely enough. Admissions committees look for distinct intellectual spikes, authentic leadership, and self-directed initiatives. We guide teens to discover what genuinely excites them, helping them construct a compelling, cohesive high school profile and application narrative that captivates regional admissions readers.
 
@@ -68,7 +68,7 @@ Structuring a data-backed college list across Reach, Target, and Likely tiers al
 
 # How it works
 
-01. Free 30-Minute Initial Consultation: Initial consultation conversation to understand your student's unique personality, academic trajectory, and your family's college goals.
+01. Initial Consultation: Initial consultation conversation to understand your student's unique personality, academic trajectory, and your family's college goals.
 02. 75-Minute Strategy Consultation & Roadmap: Comprehensive 75-minute diagnostic evaluation of transcripts, testing benchmarks, and extracurriculars to build a customized multi-year roadmap.
 03. Multi-Year Mentorship & Execution: Regular 1-on-1 strategy check-ins guiding course rigor, summer research internships, leadership initiatives, and standardized testing.
 04. Application Sprint & Flawless Submission: Line-by-line portal execution, reflective essay mentorship, brag sheets, and mock admissions interviews ensuring confident submissions.
@@ -126,14 +126,14 @@ Admissions committees at top universities look for sustained commitment and inte
 
 # Make College Admissions Stress-Free & Exciting
 
-Schedule your free Initial Consultation to understand where your student stands and chart an actionable roadmap toward dream college acceptances.
+Schedule your Initial Consultation to understand where your student stands and chart a clear, practical plan for the years ahead.
 
-- Free 30-minute one-on-one Initial Consultation with senior advisors
+- One-on-one Initial Consultation with a senior counselor
 - Assessment of student strengths, extracurricular profile, and goals
 - Actionable roadmap tailored specifically to your family's timeline
 - No pressure, transparent advising built on 'The Calm Way'
 
 # What families say
 
-- "With Blue Stars, my daughter felt supported and confident every step of the way. She got accepted to her dream school at UC Berkeley! The Calm Way kept our whole family centered." - Sarah M., Parent of UC Berkeley Admit
-- "Working with Dr. Amy and the Blue Stars team completely transformed my application. They helped me discover what made my story special and how to articulate it authentically to Stanford." - David L., Stanford University Class of '28 Admit
+- "Choosing Blue Stars was the best decision I ever made. Dr. M and Helen dug into every aspect of my son's life, found all the bright points, and polished each essay until he got early admission to his dream school - Dartmouth." - Janet, Blue Stars Parent · Dartmouth College (Early Admission)
+- "Helen has been an absolute gift to our family over the past four years. From the beginning, she respected my daughter's clarity of purpose and academic direction, supporting her goals rather than trying to reshape her into someone else for the sake of admissions optics." - Sharon, Blue Stars Parent

@@ -17,21 +17,21 @@ const RESOURCES_DATA: ResourceArticleItem[] = [
     title: "Harvard, Stanford, CMU, NYU & More: Blue Stars 2026 Admissions Results",
     description: "Explore the standout early and regular decision results, top scholarship awards, and strategic insights.",
     image: "/images/resources/guides/Ivy_League_Top_20_Admissions_Playbook.png",
-    href: "/blogs/college-admissions-results-2026-blue-stars",
+    href: "/blog/college-admissions-results-2026-blue-stars",
   },
   {
     id: "cs-job-crisis-future-of-stem-careers-2026",
     title: "The CS Job Crisis: What Parents & Students Must Know About STEM Careers",
     description: "Strategic insights into AI-resistant majors, tech job market shifts, and high-impact undergraduate positioning.",
     image: "/images/services/research-internships/Original_Independent_Research_Capstone.png",
-    href: "/blogs/cs-job-crisis-future-of-stem-careers-2026",
+    href: "/blog/cs-job-crisis-future-of-stem-careers-2026",
   },
   {
     id: "demystifying-the-uc-personal-insight-questions",
     title: "Demystifying the University of California Personal Insight Questions",
     description: "A comprehensive guide to answering all 8 UC PIQ prompts, avoiding cliché traps, and highlighting authentic impact.",
     image: "/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png",
-    href: "/blogs/demystifying-the-uc-personal-insight-questions",
+    href: "/blog/demystifying-the-uc-personal-insight-questions",
   },
 ];
 
@@ -44,7 +44,7 @@ export function Resources() {
       {/* Decorative Organic Wave Shapes in Background (Matching reference) */}
 
       {/* 1360px Max Width Container */}
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="bs-container relative z-10">
         {/* Section Header Row */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-5 mb-10 sm:mb-14">
           <div>
@@ -67,8 +67,8 @@ export function Resources() {
 
           {/* View All Articles Pill Button */}
           <Link
-            href="/blogs"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[5px] bg-[#f5f1ea] hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[16px] font-heading transition-all duration-200 shadow-sm flex-shrink-0 group"
+            href="/blog"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-brand-mist hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[16px] font-heading transition-all duration-200 flex-shrink-0 group"
           >
             <span>View All Articles</span>
             <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -82,7 +82,7 @@ export function Resources() {
             return (
               <article
                 key={article.id}
-                className="relative bg-white rounded-[20px] overflow-hidden shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] flex flex-col group"
+                className="relative bg-white rounded-[10px] overflow-hidden border border-brand-border transition-all duration-300 hover:-translate-y-1.5 flex flex-col group"
               >
                 {/* Decorative Bottom-Right Corner Petal Accent */}
                 <div className="absolute bottom-0 right-0 w-24 h-24 pointer-events-none overflow-hidden rounded-br-[20px] z-0">
@@ -128,7 +128,7 @@ export function Resources() {
                     <Link
                       href={article.href}
                       aria-label={`Read more: ${article.title}`}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] bg-brand-ink hover:bg-brand-blue text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98]"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[8px] bg-brand-ink hover:bg-brand-blue text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
                     >
                       <span>Read article</span>
                       <ArrowRight className="w-3.5 h-3.5" />

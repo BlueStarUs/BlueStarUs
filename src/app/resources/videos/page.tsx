@@ -2,7 +2,12 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
-import { ArrowRight, CheckCircle2, Video, Sparkles, BookOpen, Tv, ExternalLink } from "lucide-react";
+import {
+  ArrowRight,
+  Video,
+  Sparkles,
+  BookOpen,
+} from "lucide-react";
 import { BrandStar } from "@/components/ui/Icons";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 import { VideosListing } from "@/components/sections/VideosListing";
@@ -93,8 +98,8 @@ export default function VideosPage() {
       <VideosListing />
 
       {/* Why Watch Blue Stars Videos - Services Style 3-Column Highlights */}
-      <section className="py-12 sm:py-16 bg-[#f3eee5] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <div className="w-12 h-[3px] bg-brand-ink rounded-full mb-3.5 mx-auto" aria-hidden="true" />
             <h2 className="text-2xl sm:text-[30px] font-extrabold text-brand-navy font-heading tracking-tight leading-snug">
@@ -106,8 +111,8 @@ export default function VideosPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f5f1ea] text-brand-blue grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-brand-blue grid place-items-center mb-4">
                 <Video className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
@@ -118,8 +123,8 @@ export default function VideosPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-[#2F9E5C] grid place-items-center mb-4">
                 <Sparkles className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
@@ -130,8 +135,8 @@ export default function VideosPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f5f1ea] text-brand-blue grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-brand-blue grid place-items-center mb-4">
                 <BookOpen className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
@@ -154,8 +159,8 @@ export default function VideosPage() {
 
       {/* Elevated CTA Banner (Services Styling) */}
       <section className="relative w-full py-12 sm:py-16 lg:py-20 bg-white overflow-hidden">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden">
+        <div className="bs-container">
+          <div className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden">
             {/* Ambient Flowing Light */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
             </div>
@@ -163,8 +168,8 @@ export default function VideosPage() {
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               {/* Left Column: Text & Buttons */}
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left z-20">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>TAILORED STRATEGY</span>
                 </div>
 
@@ -181,14 +186,14 @@ export default function VideosPage() {
                     href={HUBSPOT_CONSULTATION_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-[#f3eee5] shadow-md hover:shadow-lg transition-all"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-brand-mist transition-all"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4 text-[#07466f]" />
                   </Link>
                   <Link
                     href="/free-workbook"
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all"
                   >
                     <span>Download Free Workbook</span>
                   </Link>

@@ -17,34 +17,28 @@ const PILLARS = [
   },
 ];
 
-/** A short, signed note from the founder, placed directly under the hero. */
+/** A short, signed note from the founder, placed directly under the school list. */
 export function FounderNote() {
   return (
-    <section id="founder" className="relative w-full bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-[1160px] px-6 sm:px-10 grid grid-cols-1 lg:grid-cols-[380px_minmax(0,1fr)] gap-12 lg:gap-20 items-center">
-        <div className="relative mx-auto lg:mx-0 w-full max-w-[380px]">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-t-[190px] rounded-b-[8px] bg-brand-ivory">
+    <section id="founder" className="relative w-full bg-white bs-section">
+      <div className="bs-container grid grid-cols-1 lg:grid-cols-[300px_minmax(0,1fr)] gap-10 lg:gap-14 items-start">
+        <div className="w-full max-w-[300px]">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[10px] bg-brand-mist">
             <Image
               src="/images/teams/Dr_Amy_Morgenstern.png"
-              alt="Dr. Amy Morgenstern, Founder of Blue Stars Admissions Consulting"
+              alt="Dr. Amy Morgenstern, founder of Blue Stars Admissions Consulting"
               fill
-              sizes="(max-width: 1024px) 80vw, 380px"
+              sizes="(max-width: 1024px) 300px, 300px"
               className="object-cover object-top"
             />
           </div>
-          <p className="mt-4 text-center lg:text-left text-[12px] tracking-[0.16em] uppercase text-[#636973] font-semibold">
-            Ph.D. Philosophy &middot; MFA Contemporary Art
-          </p>
+          <p className="mt-3 text-[14px] !text-brand-caption">Ph.D. Philosophy &middot; MFA Contemporary Art</p>
         </div>
 
         <div>
-          <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-5">
-            A note from our founder
-          </p>
-          <h2 className="text-[32px] sm:text-[40px] leading-[1.12] text-brand-ink mb-7">
-            We never treat students like numbers on an assembly line.
-          </h2>
-          <blockquote className="font-display italic text-[19px] sm:text-[21px] leading-[1.6] text-[#3f4a5a] border-l-2 border-brand-mint pl-6 mb-6">
+          <p className="bs-label mb-3">A note from our founder</p>
+          <h2 className="bs-h2 mb-6">We never treat students like numbers on an assembly line.</h2>
+          <blockquote className="text-[17px] sm:text-[18px] leading-[1.7] text-brand-body mb-5">
             &ldquo;We intentionally founded Blue Stars as a boutique admissions firm. Unlike commercial agencies that
             churn out hundreds of formulaic applications, our senior team limits our student cohort to mentor each
             teenager with deep Socratic inquiry, institutional data, and unwavering personal care.&rdquo;
@@ -56,26 +50,23 @@ export function FounderNote() {
             alt="Signature of Dr. Amy Morgenstern"
             width={2210}
             height={360}
-            className="w-[200px] sm:w-[230px] h-auto -ml-1 mb-2"
+            className="w-[180px] sm:w-[200px] h-auto -ml-1 mb-1"
             loading="lazy"
           />
-          <p className="text-[13px] text-[#636973] mb-12">
-            Dr. Amy Morgenstern &middot; Founder &amp; Principal Consultant
+          <p className="text-[15px] font-semibold !text-brand-ink mb-10">
+            Dr. Amy Morgenstern &middot; Founder and Principal Consultant
           </p>
 
-          <dl className="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-[#ece6db] pt-8">
+          <dl className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 border-t border-brand-border pt-8">
             {PILLARS.map((p) => (
               <div key={p.title}>
-                <dt className="font-display text-[20px] text-brand-ink mb-2">{p.title}</dt>
-                <dd className="text-[14px] leading-[1.65] text-[#5b6472]">{p.text}</dd>
+                <dt className="font-display font-semibold text-[20px] text-brand-ink mb-2">{p.title}</dt>
+                <dd className="text-[16px] leading-[1.6] text-brand-body">{p.text}</dd>
               </div>
             ))}
           </dl>
 
-          <Link
-            href="/about"
-            className="inline-block mt-10 text-[14px] font-semibold text-brand-ink underline decoration-brand-mint decoration-2 underline-offset-[6px] hover:text-brand-blue"
-          >
+          <Link href="/about" className="bs-link inline-block mt-8 text-[16px]">
             Read Dr. Morgenstern&rsquo;s story
           </Link>
         </div>

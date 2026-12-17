@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Effect of the Pandemic on College Admissions"
 description: "Admission to elite institutions is even tougher than it was before the pandemic."
-resource: "/blogs/the-effect-of-the-pandemic-on-college-admissions"
+resource: "/blog/the-effect-of-the-pandemic-on-college-admissions"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

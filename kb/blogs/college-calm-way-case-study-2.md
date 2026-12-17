@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Admissions Calm Case Study 2: Break it Down"
 description: "Once teens become more organized, they become more confident. And once they become more confident, they calm down. So do their parents."
-resource: "/blogs/college-calm-way-case-study-2"
+resource: "/blog/college-calm-way-case-study-2"
 tags: ["The Calm Way", "The Calm Way Series"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -44,6 +44,6 @@ So break it down, starting in ninth grade. This way, there's room for lots of ex
 
 Curious about College Admissions the Calm Way for you and your child? Schedule a free introductory meeting with us and start the journey today!
 
-Book A Free Meeting Today! Article References
+Book A Meeting Today! Article References
 
 - Cummins, Eleanor. "We Shouldn't Disregard the Ideas That Come From Teens' Developing Brains." Popular Science, 28 Feb. 2018, https://www.popsci.com/teen-brain-development-decision-making . Accessed 4 May 2018.

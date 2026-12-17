@@ -1,14 +1,14 @@
 import React from "react";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 
-/** Shared inner-page hero (brand-ink, constellation, tagline). Replaces the former AI campus photo background. */
+/** Testimonials page hero (stories and testimonials are one page now). */
 export function StoriesHero() {
   return (
     <BreadcrumbHero
-      breadcrumbs={[{ label: "Success Stories" }]}
-      badge="REAL STUDENT JOURNEYS"
-      title="Student Success Stories & Acceptance Outcomes"
-      description="Explore real stories from Blue Stars students: their journeys, strategies, and acceptance results at top universities, with insights you can learn from."
+      breadcrumbs={[{ label: "Testimonials" }]}
+      badge="Testimonials"
+      title="Real students. Real journeys."
+      description="What Blue Stars families and students say about working with us, from the first conversation to the final decision."
     />
   );
 }

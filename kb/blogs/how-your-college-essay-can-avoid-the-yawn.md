@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "How your college essay can avoid the yawn"
 description: "An admissions officer can spot a good college essay in 5 secs. How does yours avoid the yawn? A well-written admissions essay gets inside the head of its reader"
-resource: "/blogs/how-your-college-essay-can-avoid-the-yawn"
+resource: "/blog/how-your-college-essay-can-avoid-the-yawn"
 tags: ["UC PIQs & Essays", "Application Essay Writing"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -39,5 +39,5 @@ If you can write well and in a unique voice, tell good stories, cohesively outli
 
 PS: For great insight into writing personal narrative, take a look at Vivian Gornick's The Situation and the Story and the introduction to The Art of the Personal Essay: An Anthology from the Classical Era to the Present , edited by Phillip Lopate. It will be worth it!
 
-Want one-on-one help with college admission applications and/or college essay writing? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want one-on-one help with college admission applications and/or college essay writing? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "9 Things Your 10th Grader Should Be Doing NOW for Top College Admissions"
 description: "As the sophomore year of high school begins, the clock starts ticking louder for college admissions. It's a pivotal time when the foundation for future success is laid, and every moment counts."
-resource: "/blogs/9-things-your-10th-grader-should-be-doing-now-for-top-college-admissions"
+resource: "/blog/9-things-your-10th-grader-should-be-doing-now-for-top-college-admissions"
 tags: ["College Planning", "College Admissions Tips", "College Planning", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

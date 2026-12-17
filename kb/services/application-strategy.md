@@ -7,7 +7,7 @@ tags: ["STRATEGIC ADMISSIONS SERVICE"]
 x-bluestars-aliases: ["application strategy", "college list", "early decision", "early action", "ED", "EA", "which colleges to apply", "application timeline", "common app", "application review"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Overview
 

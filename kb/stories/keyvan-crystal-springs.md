@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Developing My Individual Story as an Immigrant Family Firstborn (Keyvan)"
 resource: "/stories/keyvan-crystal-springs"
-tags: ["Crystal Springs Uplands", "First-Generation Immigrant", "Sophomore Start", "Authentic Passions", "Ivy League & Elite"]
+tags: ["First-Generation Immigrant", "Sophomore Start", "Authentic Passions", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Crystal Springs Uplands School
+Blue Stars Student
 Hillsborough, CA
 Admitted to: Top University Admissions & Leadership Growth
 

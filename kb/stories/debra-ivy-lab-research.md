@@ -1,11 +1,11 @@
 ---
 type: "Success Story"
-title: "Landed a Coveted Research Position at an Ivy League Laboratory (Debra L.)"
+title: "Landed a Coveted Research Position at an Ivy League Laboratory (Debra)"
 resource: "/stories/debra-ivy-lab-research"
 tags: ["Ivy League Lab Research", "Arduous Vetting", "Strategic Mentoring", "Competitive Edge", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

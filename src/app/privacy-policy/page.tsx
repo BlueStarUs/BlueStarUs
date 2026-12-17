@@ -1,20 +1,17 @@
 import React from "react";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import {
   ShieldCheck,
   Lock,
   Cookie,
-  ExternalLink,
   Mail,
   Phone,
   MapPin,
   CheckCircle2,
   FileText,
   UserCheck,
-  AlertCircle,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 
@@ -52,7 +49,7 @@ export default function PrivacyPolicyPage() {
   const lastUpdated = "November 2026";
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#f3eee5]">
+    <div className="min-h-screen flex flex-col bg-brand-mist">
       <Navbar />
 
       <main className="flex-1">
@@ -66,7 +63,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[#79bbf0] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-[6px] bg-white/10 backdrop-blur-md border border-white/20 text-[#79bbf0] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading mb-4">
               <ShieldCheck className="w-4 h-4 text-[#38bdf8]" />
               <span>Transparency &amp; Trust</span>
             </div>
@@ -99,7 +96,7 @@ export default function PrivacyPolicyPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Sidebar / Quick Summary Card (Desktop sticky) */}
             <aside className="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
-              <div className="bg-white rounded-[12px] p-6 border border-brand-border shadow-sm">
+              <div className="bg-white rounded-[10px] p-6 border border-brand-border">
                 <div className="flex items-center gap-2.5 mb-3">
                   <div className="w-9 h-9 rounded-[8px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0">
                     <FileText className="w-4.5 h-4.5" />
@@ -159,7 +156,7 @@ export default function PrivacyPolicyPage() {
               </div>
 
               {/* Direct Help / Questions Card */}
-              <div className="bg-brand-sky/50 rounded-[12px] p-6 border border-[#e9e3d8]">
+              <div className="bg-brand-sky/50 rounded-[10px] p-6 border border-brand-border">
                 <div className="flex items-center gap-2 mb-2 text-brand-navy font-heading font-bold text-sm sm:text-base">
                   <Lock className="w-4 h-4 text-brand-blue" />
                   <span>Privacy Inquiries</span>
@@ -195,7 +192,7 @@ export default function PrivacyPolicyPage() {
               {/* 1. Introduction */}
               <div
                 id="introduction"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-8 h-8 rounded-[6px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
@@ -225,7 +222,7 @@ export default function PrivacyPolicyPage() {
               {/* 2. What User Data We Collect */}
               <div
                 id="data-we-collect"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-8 h-8 rounded-[6px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
@@ -261,10 +258,10 @@ export default function PrivacyPolicyPage() {
               {/* 3. Why We Collect Your Data */}
               <div
                 id="why-we-collect"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-8 h-8 rounded-[6px] bg-[#f3eee5] text-[#2F9E5C] grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
+                  <div className="w-8 h-8 rounded-[6px] bg-brand-mist text-[#2F9E5C] grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
                     3
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-navy font-heading tracking-tight">
@@ -275,7 +272,7 @@ export default function PrivacyPolicyPage() {
                   We are collecting your data for several reasons:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <div className="p-3.5 rounded-[8px] bg-[#f5f1ea] border border-brand-border/80">
+                  <div className="p-3.5 rounded-[8px] bg-brand-mist border border-brand-border/80">
                     <div className="font-heading font-bold text-sm text-brand-navy mb-1">
                       Understand Your Needs
                     </div>
@@ -283,7 +280,7 @@ export default function PrivacyPolicyPage() {
                       To better understand your student&apos;s educational goals and counseling requirements.
                     </p>
                   </div>
-                  <div className="p-3.5 rounded-[8px] bg-[#f5f1ea] border border-brand-border/80">
+                  <div className="p-3.5 rounded-[8px] bg-brand-mist border border-brand-border/80">
                     <div className="font-heading font-bold text-sm text-brand-navy mb-1">
                       Improve Programs &amp; Services
                     </div>
@@ -291,7 +288,7 @@ export default function PrivacyPolicyPage() {
                       To continually enhance our mentorship frameworks, guides, and admissions tools.
                     </p>
                   </div>
-                  <div className="p-3.5 rounded-[8px] bg-[#f5f1ea] border border-brand-border/80">
+                  <div className="p-3.5 rounded-[8px] bg-brand-mist border border-brand-border/80">
                     <div className="font-heading font-bold text-sm text-brand-navy mb-1">
                       Relevant Communications
                     </div>
@@ -299,7 +296,7 @@ export default function PrivacyPolicyPage() {
                       To send you informative emails containing webinars, admissions deadlines, and guide releases.
                     </p>
                   </div>
-                  <div className="p-3.5 rounded-[8px] bg-[#f5f1ea] border border-brand-border/80">
+                  <div className="p-3.5 rounded-[8px] bg-brand-mist border border-brand-border/80">
                     <div className="font-heading font-bold text-sm text-brand-navy mb-1">
                       Surveys &amp; Feedback
                     </div>
@@ -307,7 +304,7 @@ export default function PrivacyPolicyPage() {
                       To contact you to fill out surveys and participate in educational market research.
                     </p>
                   </div>
-                  <div className="p-3.5 rounded-[8px] bg-[#f5f1ea] border border-brand-border/80 sm:col-span-2">
+                  <div className="p-3.5 rounded-[8px] bg-brand-mist border border-brand-border/80 sm:col-span-2">
                     <div className="font-heading font-bold text-sm text-brand-navy mb-1">
                       Website Customization
                     </div>
@@ -321,7 +318,7 @@ export default function PrivacyPolicyPage() {
               {/* 4. Safeguarding and Securing the Data */}
               <div
                 id="safeguarding"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-8 h-8 rounded-[6px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
@@ -335,7 +332,7 @@ export default function PrivacyPolicyPage() {
                   <p>
                     Blue Stars Admissions Consulting is committed to securing your data and keeping it confidential. Blue Stars has done all in its power to prevent data theft, unauthorized access, and disclosure by implementing the latest technologies and software, which help us safeguard all the information we collect online.
                   </p>
-                  <div className="p-4 rounded-[8px] bg-[#f3eee5] border border-[#e9e3d8] flex items-start gap-3">
+                  <div className="p-4 rounded-[8px] bg-brand-mist border border-brand-border flex items-start gap-3">
                     <Lock className="w-5 h-5 text-brand-blue flex-shrink-0 mt-0.5" />
                     <p className="text-xs sm:text-[13.5px] leading-relaxed text-brand-navy font-sans">
                       All web traffic between your browser and our servers is encrypted using modern Transport Layer Security (TLS/HTTPS). Stored inquiries and client records are protected by access-controlled cloud infrastructure.
@@ -347,7 +344,7 @@ export default function PrivacyPolicyPage() {
               {/* 5. Our Cookie Policy */}
               <div
                 id="cookies"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-8 h-8 rounded-[6px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
@@ -367,7 +364,7 @@ export default function PrivacyPolicyPage() {
                   <p>
                     Please note that cookies don’t allow us to gain control of your computer in any way. They are strictly used to monitor which pages you find useful and which you do not so that we can provide a better experience for you.
                   </p>
-                  <div className="p-4 rounded-[8px] bg-[#f5f1ea] border border-brand-border">
+                  <div className="p-4 rounded-[8px] bg-brand-mist border border-brand-border">
                     <div className="flex items-center gap-2 text-sm font-bold text-brand-navy font-heading mb-1.5">
                       <Cookie className="w-4 h-4 text-brand-blue" />
                       <span>Disabling Cookies in Your Browser</span>
@@ -382,7 +379,7 @@ export default function PrivacyPolicyPage() {
               {/* 6. Links to Other Websites */}
               <div
                 id="external-links"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-8 h-8 rounded-[6px] bg-brand-sky text-brand-blue grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
@@ -405,10 +402,10 @@ export default function PrivacyPolicyPage() {
               {/* 7. Restricting the Collection of your Personal Data */}
               <div
                 id="restricting-data"
-                className="bg-white rounded-[12px] p-6 sm:p-8 border border-brand-border shadow-xs scroll-mt-24"
+                className="bg-white rounded-[10px] p-6 sm:p-8 border border-brand-border scroll-mt-24"
               >
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-8 h-8 rounded-[6px] bg-[#f3eee5] text-[#2F9E5C] grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
+                  <div className="w-8 h-8 rounded-[6px] bg-brand-mist text-[#2F9E5C] grid place-items-center flex-shrink-0 font-heading font-bold text-sm">
                     7
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-navy font-heading tracking-tight">
@@ -449,7 +446,7 @@ export default function PrivacyPolicyPage() {
               </div>
 
               {/* Consultation CTA Banner */}
-              <div className="p-6 sm:p-8 rounded-[12px] bg-gradient-to-r from-brand-navy to-brand-darkNavy text-white flex flex-col sm:flex-row items-center justify-between gap-5 shadow-sm">
+              <div className="p-6 sm:p-8 rounded-[10px] bg-gradient-to-r from-brand-navy to-brand-darkNavy text-white flex flex-col sm:flex-row items-center justify-between gap-5">
                 <div>
                   <h3 className="text-lg sm:text-xl font-bold font-heading mb-1 text-white">
                     Ready to Begin Your College Journey?
@@ -462,7 +459,7 @@ export default function PrivacyPolicyPage() {
                   href={SITE_CONFIG.consultationUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3 rounded-[6px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-[13.5px] font-heading shadow-md transition-all flex-shrink-0"
+                  className="px-6 py-3 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-[13.5px] font-heading transition-all flex-shrink-0"
                 >
                   Book a Consultation
                 </a>

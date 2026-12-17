@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The STEM Admissions Counselor Helping Students Stand Out at Stanford, Yale, Berkeley & More"
 description: "Samuel Ortiz has advised students who have gone on to attend highly selective universities, including Stanford , the University of California, Berkeley , Yale , Columbia , Duke , Johns Hopki…"
-resource: "/blogs/samuel-ortiz-blue-stars-counselor"
+resource: "/blog/samuel-ortiz-blue-stars-counselor"
 tags: ["STEM & Research", "Expert Interviews"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

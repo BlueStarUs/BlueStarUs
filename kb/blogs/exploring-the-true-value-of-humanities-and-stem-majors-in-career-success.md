@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Exploring the True Value of Humanities and STEM Majors in Career Success"
 description: "Join Dr. Amy Morgenstern, founder and CEO of Blue Stars Admissions Consulting, and Jin Chow, Co-founder and COO of Polygence, as they delve into a transformative conversation that challenges long-held beliefs about the earning power of STEM versus humanities majors."
-resource: "/blogs/exploring-the-true-value-of-humanities-and-stem-majors-in-career-success"
+resource: "/blog/exploring-the-true-value-of-humanities-and-stem-majors-in-career-success"
 tags: ["STEM & Research", "Undergraduate Majors and Minors"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

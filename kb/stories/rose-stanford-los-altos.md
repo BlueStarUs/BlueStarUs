@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Continuous Multitude of Opportunities & Attending Stanford University (Rose)"
 resource: "/stories/rose-stanford-los-altos"
-tags: ["Stanford University", "Los Altos High", "Intellectual Exploration", "Conceptual Art & Writing", "Ivy League & Elite"]
+tags: ["Stanford University", "Intellectual Exploration", "Conceptual Art & Writing", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Los Altos High School
+Blue Stars Student
 Los Altos, CA
 Admitted to: Stanford University
 

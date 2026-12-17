@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: 8 Keys To Making Your Summer Stand Out"
 description: "School is out, and it's summer vacation! Now what? Colleges will look closely at your academic years, but they're also very interested in how you spend your summers."
-resource: "/blogs/8-keys-making-summer-stand"
+resource: "/blog/8-keys-making-summer-stand"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   ArrowRight,
@@ -242,8 +241,8 @@ export function Navbar() {
     if (href === "/testimonials") {
       return pathname.startsWith("/testimonials") || pathname.startsWith("/stories");
     }
-    if (href === "/blogs") {
-      return pathname.startsWith("/blogs");
+    if (href === "/blog") {
+      return pathname.startsWith("/blog");
     }
     if (href === "/stories") {
       return pathname.startsWith("/stories");
@@ -278,14 +277,12 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 bg-white/100 border-b border-[#e9e3d8] transition-all duration-300",
-        isScrolled
-          ? "shadow-[0_1px_3px_rgba(18,48,90,0.05)] py-0"
-          : "shadow-[0_1px_3px_rgba(18,48,90,0.05)]"
+        "sticky top-0 z-50 bg-white border-b border-brand-border transition-all duration-300",
+        isScrolled ? "py-0" : ""
       )}
     >
       {/* 1360px Max Width Container */}
-      <div className="max-w-[1390px] mx-auto px-4 sm:px-6 lg:px-8 h-[68px] sm:h-[80px] flex items-center justify-between gap-4">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-[76px] sm:h-[84px] flex items-center justify-between gap-4">
         {/* Brand Logo */}
         <Link
           href="/"
@@ -296,21 +293,21 @@ export function Navbar() {
             window.scrollTo({ top: 0, left: 0, behavior: "instant" });
           }}
         >
-          <Image
-            src="/images/BlueStars_logo_color.webp"
+          {/* Vector logo without the tagline (the tagline is unreadable at header size).
+              56px tall = 116px wide, just above the 1.2-inch minimum in the style sheet. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/brand/bluestars-logo.svg"
             alt="Blue Stars Admissions Consulting"
-            width={900}
-            height={434}
-            // Shown at most ~120px wide: without this the browser downloads the 1920px version.
-            sizes="(min-width: 1024px) 121px, (min-width: 640px) 108px, 92px"
-            priority
-            className="h-[44px] sm:h-[52px] lg:h-[58px] w-auto object-contain transition-opacity duration-300 group-hover:opacity-85"
+            width={116}
+            height={56}
+            className="h-[56px] w-auto"
           />
         </Link>
 
         {/* Desktop Navigation Links */}
         <nav
-          className="hidden md:flex items-center gap-4 lg:gap-8  text-[13.5px] lg:text-[14.5px] xl:text-[15px] font-semibold font-heading"
+          className="hidden lg:flex items-center gap-5 xl:gap-7 text-[15px] lg:text-[16px] font-sans"
           aria-label="Main Navigation"
         >
           {NAV_LINKS.map((item) => {
@@ -337,7 +334,7 @@ export function Navbar() {
                       "relative py-1.5 flex items-center gap-1.5 transition-colors font-[450] duration-200 select-none cursor-pointer focus:outline-none focus-visible:text-brand-blue group",
                       active || isServicesOpen
                         ? "text-brand-blue font-[450]"
-                        : "text-brand-navy hover:text-brand-blue font-medium"
+                        : "text-brand-ink hover:text-brand-royal"
                     )}
                   >
                     <span>{item.label}</span>
@@ -352,7 +349,7 @@ export function Navbar() {
                     />
                     {active && (
                       <span
-                        className="absolute -bottom-1 left-0 right-0 h-[2.5px] bg-brand-ink rounded-full animate-in fade-in duration-200"
+                        className="absolute -bottom-1 left-0 right-0 h-[2px] bg-brand-royal animate-in fade-in duration-200"
                         aria-hidden="true"
                       />
                     )}
@@ -366,7 +363,7 @@ export function Navbar() {
                       aria-label="Our Services"
                       className="absolute top-full -left-20 sm:-left-28 md:-left-36 lg:-left-44 pt-2.5 w-[740px] lg:w-[820px] max-w-[calc(100vw-32px)] z-50 animate-in fade-in slide-in-from-top-2 duration-200 pointer-events-auto"
                     >
-                      <div className="bg-white rounded-[5px] shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-brand-border overflow-hidden">
+                      <div className="bg-white rounded-[6px] border border-brand-border overflow-hidden">
                         {/* Dropdown Top Bar */}
                         <div className="px-6 py-3.5 bg-gradient-to-r from-brand-bg via-white to-brand-sky/40 border-b border-brand-border flex items-center justify-between">
                           <div className="flex items-center gap-2">
@@ -400,15 +397,15 @@ export function Navbar() {
                                 scroll={true}
                                 onClick={handleNavClick}
                                 className={cn(
-                                  "group/item flex items-center gap-3 p-2.5 sm:p-3 rounded-[5px] transition-all duration-200 border",
+                                  "group/item flex items-center gap-3 p-2.5 sm:p-3 rounded-[6px] transition-all duration-200 border",
                                   isCurrent
-                                    ? "bg-brand-sky/70 border-brand-blue/30 shadow-xs"
+                                    ? "bg-brand-sky/70 border-brand-blue/30"
                                     : "hover:bg-brand-bg/90 hover:border-brand-border border-transparent"
                                 )}
                               >
                                 <div
                                   className={cn(
-                                    "w-9 h-9 rounded-[5px] flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover/item:scale-105 shadow-xs",
+                                    "w-9 h-9 rounded-[6px] flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover/item:scale-105",
                                     service.accent === "green"
                                       ? "bg-brand-green text-brand-greenDark"
                                       : "bg-brand-sky text-brand-blue"
@@ -425,7 +422,7 @@ export function Navbar() {
                                     {service.badge && (
                                       <span
                                         className={cn(
-                                          "text-[10px] font-bold px-1.5 py-0.5 rounded-[5px] uppercase tracking-wider flex-shrink-0",
+                                          "text-[10px] font-bold px-1.5 py-0.5 rounded-[6px] uppercase tracking-wider flex-shrink-0",
                                           service.accent === "green"
                                             ? "bg-brand-green text-brand-greenDark"
                                             : "bg-brand-sky text-brand-blue"
@@ -454,7 +451,7 @@ export function Navbar() {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => setIsServicesOpen(false)}
-                            className="inline-flex items-center gap-1.5 text-[14px] sm:text-[14.5px] font-bold text-white bg-brand-ink hover:bg-brand-blue px-3.5 py-1.5 rounded-[5px] transition-all shadow-xs font-heading"
+                            className="inline-flex items-center gap-1.5 text-[14px] sm:text-[14.5px] font-bold text-white bg-brand-ink hover:bg-brand-blue px-3.5 py-1.5 rounded-[6px] transition-all font-heading"
                           >
                             <span>Book Consultation</span>
                             <ArrowRight className="w-3 h-3" />
@@ -487,8 +484,8 @@ export function Navbar() {
                     className={cn(
                       "relative py-1.5 flex items-center gap-1.5 transition-colors duration-200 select-none cursor-pointer focus:outline-none focus-visible:text-brand-blue group",
                       active || isResourcesOpen
-                        ? "text-brand-blue font-bold"
-                        : "text-brand-navy hover:text-brand-blue font-medium"
+                        ? "text-brand-royal"
+                        : "text-brand-ink hover:text-brand-royal"
                     )}
                   >
                     <span>{item.label}</span>
@@ -503,7 +500,7 @@ export function Navbar() {
                     />
                     {active && (
                       <span
-                        className="absolute -bottom-1 left-0 right-0 h-[2.5px] bg-brand-ink rounded-full animate-in fade-in duration-200"
+                        className="absolute -bottom-1 left-0 right-0 h-[2px] bg-brand-royal animate-in fade-in duration-200"
                         aria-hidden="true"
                       />
                     )}
@@ -517,7 +514,7 @@ export function Navbar() {
                       aria-label="Resources & Insights"
                       className="absolute top-full -left-28 sm:-left-36 md:-left-44 lg:-left-56 pt-2.5 w-[740px] lg:w-[820px] max-w-[calc(100vw-32px)] z-50 animate-in fade-in slide-in-from-top-2 duration-200 pointer-events-auto"
                     >
-                      <div className="bg-white rounded-[5px] shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-brand-border overflow-hidden">
+                      <div className="bg-white rounded-[6px] border border-brand-border overflow-hidden">
                         {/* Dropdown Top Bar */}
                         <div className="px-6 py-3.5 bg-gradient-to-r from-brand-bg via-white to-brand-sky/40 border-b border-brand-border flex items-center justify-between">
                           <div className="flex items-center gap-2">
@@ -551,15 +548,15 @@ export function Navbar() {
                                 scroll={true}
                                 onClick={handleNavClick}
                                 className={cn(
-                                  "group/item flex items-center gap-3 p-2.5 sm:p-3 rounded-[5px] transition-all duration-200 border",
+                                  "group/item flex items-center gap-3 p-2.5 sm:p-3 rounded-[6px] transition-all duration-200 border",
                                   isCurrent
-                                    ? "bg-brand-sky/70 border-brand-blue/30 shadow-xs"
+                                    ? "bg-brand-sky/70 border-brand-blue/30"
                                     : "hover:bg-brand-bg/90 hover:border-brand-border border-transparent"
                                 )}
                               >
                                 <div
                                   className={cn(
-                                    "w-9 h-9 rounded-[5px] flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover/item:scale-105 shadow-xs",
+                                    "w-9 h-9 rounded-[6px] flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover/item:scale-105",
                                     resource.accent === "green"
                                       ? "bg-brand-green text-brand-greenDark"
                                       : "bg-brand-sky text-brand-blue"
@@ -576,7 +573,7 @@ export function Navbar() {
                                     {resource.badge && (
                                       <span
                                         className={cn(
-                                          "text-[10px] font-bold px-1.5 py-0.5 rounded-[5px] uppercase tracking-wider flex-shrink-0",
+                                          "text-[10px] font-bold px-1.5 py-0.5 rounded-[6px] uppercase tracking-wider flex-shrink-0",
                                           resource.accent === "green"
                                             ? "bg-brand-green text-brand-greenDark"
                                             : "bg-brand-sky text-brand-blue"
@@ -605,7 +602,7 @@ export function Navbar() {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => setIsResourcesOpen(false)}
-                            className="inline-flex items-center gap-1.5 text-[14px] sm:text-[14.5px] font-bold text-white bg-brand-ink hover:bg-brand-blue px-3.5 py-1.5 rounded-[5px] transition-all shadow-xs font-heading"
+                            className="inline-flex items-center gap-1.5 text-[14px] sm:text-[14.5px] font-bold text-white bg-brand-ink hover:bg-brand-blue px-3.5 py-1.5 rounded-[6px] transition-all font-heading"
                           >
                             <span>Book Consultation</span>
                             <ArrowRight className="w-3 h-3" />
@@ -627,14 +624,14 @@ export function Navbar() {
                 className={cn(
                   "relative py-1.5 transition-colors duration-200 select-none",
                   active
-                    ? "text-brand-blue font-bold"
-                    : "text-brand-navy hover:text-brand-blue font-medium"
+                    ? "text-brand-royal"
+                    : "text-brand-ink hover:text-brand-royal"
                 )}
               >
                 <span>{item.label}</span>
                 {active && (
                   <span
-                    className="absolute -bottom-1 left-0 right-0 h-[2.5px] bg-brand-ink rounded-full animate-in fade-in duration-200"
+                    className="absolute -bottom-1 left-0 right-0 h-[2px] bg-brand-royal animate-in fade-in duration-200"
                     aria-hidden="true"
                   />
                 )}
@@ -650,16 +647,15 @@ export function Navbar() {
             href={HUBSPOT_CONSULTATION_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-white bg-brand-ink hover:bg-brand-blue shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 border border-brand-ink"
+            className="hidden sm:inline-flex items-center px-5 py-3 rounded-[6px] text-[15px] font-semibold font-sans text-white bg-brand-royal hover:bg-[#0d5596] transition-colors duration-200"
           >
             <span>Book Consultation</span>
-            <ArrowRight className="w-3.5 h-3.5" />
           </a>
 
           {/* Mobile Menu Hamburger Button */}
           <button
             type="button"
-            className="md:hidden w-8 h-8 min-w-[42px] min-h-[42px] rounded-[5px] bg-[#f5f1ea] text-brand-navy hover:text-brand-blue grid place-items-center transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue cursor-pointer"
+            className="lg:hidden w-8 h-8 min-w-[42px] min-h-[42px] rounded-[6px] bg-brand-mist text-brand-navy hover:text-brand-blue grid place-items-center transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue cursor-pointer"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle navigation menu"
             aria-expanded={isOpen}
@@ -671,7 +667,7 @@ export function Navbar() {
 
       {/* Mobile Dropdown Menu Drawer */}
       {isOpen && (
-       <div className="md:hidden absolute top-full left-0 w-full h-[calc(100dvh-100%)] bg-white px-5 py-5 shadow-[0_1px_3px_rgba(18,48,90,0.05)] overflow-y-auto animate-in slide-in-from-left duration-300 ease-out">
+       <div className="lg:hidden absolute top-full left-0 w-full h-[calc(100dvh-100%)] bg-white px-5 py-5 overflow-y-auto animate-in slide-in-from-left duration-300 ease-out">
           <nav className="flex flex-col space-y-1.5" aria-label="Mobile Navigation">
             {NAV_LINKS.map((item) => {
               const active = isLinkActive(item.href);
@@ -682,10 +678,10 @@ export function Navbar() {
                   <div key={item.label} className="flex flex-col">
                     <div
                       className={cn(
-                        "rounded-[5px] transition-colors flex items-center justify-between",
+                        "rounded-[6px] transition-colors flex items-center justify-between",
                         active || isMobileServicesOpen
-                          ? "bg-[#f5f1ea]"
-                          : "hover:bg-[#f5f1ea]/50"
+                          ? "bg-[#F2F8FA]"
+                          : "hover:bg-[#F2F8FA]/50"
                       )}
                     >
                       <Link
@@ -720,13 +716,13 @@ export function Navbar() {
 
                     {/* Mobile Accordion Submenu for Services */}
                     {isMobileServicesOpen && (
-                      <div className="pl-2 pr-1 pt-1.5 pb-2 flex flex-col space-y-1 bg-brand-bg/60 rounded-[5px] my-1 border border-brand-border/70 animate-in fade-in slide-in-from-top-1 duration-150">
+                      <div className="pl-2 pr-1 pt-1.5 pb-2 flex flex-col space-y-1 bg-brand-bg/60 rounded-[6px] my-1 border border-brand-border/70 animate-in fade-in slide-in-from-top-1 duration-150">
                         {/* View all services page link */}
                         <Link
                           href="/services"
                           scroll={true}
                           onClick={handleNavClick}
-                          className="flex items-center justify-between py-2 px-3 rounded-[5px] text-xs font-bold text-brand-blue bg-white hover:bg-brand-sky/60 font-heading border border-brand-border/60 shadow-xs"
+                          className="flex items-center justify-between py-2 px-3 rounded-[6px] text-xs font-bold text-brand-blue bg-white hover:bg-brand-sky/60 font-heading border border-brand-border/60"
                         >
                           <span>Explore All Services Overview</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -746,7 +742,7 @@ export function Navbar() {
                               scroll={true}
                               onClick={handleNavClick}
                               className={cn(
-                                "flex items-center gap-2.5 py-2 px-3 rounded-[5px] text-[13px] font-semibold transition-colors",
+                                "flex items-center gap-2.5 py-2 px-3 rounded-[6px] text-[13px] font-semibold transition-colors",
                                 isCurrent
                                   ? "text-brand-blue bg-brand-sky font-bold"
                                   : "text-brand-navy hover:text-brand-blue hover:bg-brand-sky/40"
@@ -754,7 +750,7 @@ export function Navbar() {
                             >
                               <div
                                 className={cn(
-                                  "w-7 h-7 rounded-[5px] flex items-center justify-center flex-shrink-0",
+                                  "w-7 h-7 rounded-[6px] flex items-center justify-center flex-shrink-0",
                                   service.accent === "green"
                                     ? "bg-brand-green text-brand-greenDark"
                                     : "bg-brand-sky text-brand-blue"
@@ -766,7 +762,7 @@ export function Navbar() {
                               {service.badge && (
                                 <span
                                   className={cn(
-                                    "text-[8.5px] font-bold px-1.5 py-0.5 rounded-[5px] uppercase tracking-wider flex-shrink-0",
+                                    "text-[8.5px] font-bold px-1.5 py-0.5 rounded-[6px] uppercase tracking-wider flex-shrink-0",
                                     service.accent === "green"
                                       ? "bg-brand-green text-brand-greenDark"
                                       : "bg-brand-sky text-brand-blue"
@@ -790,10 +786,10 @@ export function Navbar() {
                   <div key={item.label} className="flex flex-col">
                     <div
                       className={cn(
-                        "rounded-[5px] transition-colors flex items-center justify-between",
+                        "rounded-[6px] transition-colors flex items-center justify-between",
                         active || isMobileResourcesOpen
-                          ? "bg-[#f5f1ea]"
-                          : "hover:bg-[#f5f1ea]/50"
+                          ? "bg-[#F2F8FA]"
+                          : "hover:bg-[#F2F8FA]/50"
                       )}
                     >
                       <Link
@@ -828,13 +824,13 @@ export function Navbar() {
 
                     {/* Mobile Accordion Submenu for Resources */}
                     {isMobileResourcesOpen && (
-                      <div className="pl-2 pr-1 pt-1.5 pb-2 flex flex-col space-y-1 bg-brand-bg/60 rounded-[5px] my-1 border border-brand-border/70 animate-in fade-in slide-in-from-top-1 duration-150">
+                      <div className="pl-2 pr-1 pt-1.5 pb-2 flex flex-col space-y-1 bg-brand-bg/60 rounded-[6px] my-1 border border-brand-border/70 animate-in fade-in slide-in-from-top-1 duration-150">
                         {/* View all resources page link */}
                         <Link
                           href="/resources"
                           scroll={true}
                           onClick={handleNavClick}
-                          className="flex items-center justify-between py-2 px-3 rounded-[5px] text-xs font-bold text-brand-blue bg-white hover:bg-brand-sky/60 font-heading border border-brand-border/60 shadow-xs"
+                          className="flex items-center justify-between py-2 px-3 rounded-[6px] text-xs font-bold text-brand-blue bg-white hover:bg-brand-sky/60 font-heading border border-brand-border/60"
                         >
                           <span>Explore All Resources & Insights</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -854,7 +850,7 @@ export function Navbar() {
                               scroll={true}
                               onClick={handleNavClick}
                               className={cn(
-                                "flex items-center gap-2.5 py-2 px-3 rounded-[5px] text-[13px] font-semibold transition-colors",
+                                "flex items-center gap-2.5 py-2 px-3 rounded-[6px] text-[13px] font-semibold transition-colors",
                                 isCurrent
                                   ? "text-brand-blue bg-brand-sky font-bold"
                                   : "text-brand-navy hover:text-brand-blue hover:bg-brand-sky/40"
@@ -862,7 +858,7 @@ export function Navbar() {
                             >
                               <div
                                 className={cn(
-                                  "w-7 h-7 rounded-[5px] flex items-center justify-center flex-shrink-0",
+                                  "w-7 h-7 rounded-[6px] flex items-center justify-center flex-shrink-0",
                                   resource.accent === "green"
                                     ? "bg-brand-green text-brand-greenDark"
                                     : "bg-brand-sky text-brand-blue"
@@ -874,7 +870,7 @@ export function Navbar() {
                               {resource.badge && (
                                 <span
                                   className={cn(
-                                    "text-[8.5px] font-bold px-1.5 py-0.5 rounded-[5px] uppercase tracking-wider flex-shrink-0",
+                                    "text-[8.5px] font-bold px-1.5 py-0.5 rounded-[6px] uppercase tracking-wider flex-shrink-0",
                                     resource.accent === "green"
                                       ? "bg-brand-green text-brand-greenDark"
                                       : "bg-brand-sky text-brand-blue"
@@ -899,10 +895,10 @@ export function Navbar() {
                   href={item.href}
                   onClick={handleNavClick}
                   className={cn(
-                    "py-3 px-4 rounded-[5px] text-[15px] font-bold font-heading transition-colors flex items-center justify-between",
+                    "py-3 px-4 rounded-[6px] text-[15px] font-bold font-heading transition-colors flex items-center justify-between",
                     active
-                      ? "bg-[#f5f1ea] text-brand-blue font-extrabold"
-                      : "text-brand-navy hover:bg-[#f5f1ea]/50 hover:text-brand-blue"
+                      ? "bg-[#F2F8FA] text-brand-blue font-extrabold"
+                      : "text-brand-navy hover:bg-[#F2F8FA]/50 hover:text-brand-blue"
                   )}
                 >
                   <span>{item.label}</span>
@@ -913,13 +909,13 @@ export function Navbar() {
               );
             })}
 
-            <div className="pt-4 mt-2 border-t border-[#e9e3d8] flex flex-col gap-2.5">
+            <div className="pt-4 mt-2 border-t border-brand-border flex flex-col gap-2.5">
               <a
                 href={HUBSPOT_CONSULTATION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleNavClick}
-                className="w-full py-3 px-4 rounded-[5px] text-center text-xs sm:text-[13.5px] font-bold font-heading text-white bg-brand-ink hover:bg-brand-blue transition-all shadow-sm flex items-center justify-center gap-2"
+                className="w-full py-3 px-4 rounded-[6px] text-center text-xs sm:text-[13.5px] font-bold font-heading text-white bg-brand-ink hover:bg-brand-blue transition-all flex items-center justify-center gap-2"
               >
                 <span>Book Your Initial Consultation</span>
                 <ArrowRight className="w-4 h-4" />
@@ -929,10 +925,10 @@ export function Navbar() {
                 href="/contact"
                 onClick={handleNavClick}
                 className={cn(
-                  "w-full py-2.5 px-4 rounded-[5px] text-center text-xs sm:text-[13px] font-medium font-heading transition-all",
+                  "w-full py-2.5 px-4 rounded-[6px] text-center text-xs sm:text-[13px] font-medium font-heading transition-all",
                   isContactActive
                     ? "bg-brand-bg text-brand-blue font-bold"
-                    : "text-brand-navy hover:bg-[#f5f1ea]/50 hover:text-brand-blue"
+                    : "text-brand-navy hover:bg-[#F2F8FA]/50 hover:text-brand-blue"
                 )}
               >
                 Contact Form &amp; Questions

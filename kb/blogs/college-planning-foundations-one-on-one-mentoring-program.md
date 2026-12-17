@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Planning Foundations One-on-One Mentoring Program for 8th-10th Graders"
 description: "An individualized timeline detailing college planning milestones on a monthly basis for all 4 years of high school"
-resource: "/blogs/college-planning-foundations-one-on-one-mentoring-program"
+resource: "/blog/college-planning-foundations-one-on-one-mentoring-program"
 tags: ["College Planning", "Blue Stars Programs", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -67,5 +67,5 @@ Believing in teens means giving them the space and time to puzzle through the tr
 
 The team at Blue Stars would love to help equip your teen!
 
-Need more details? Sign up for a FREE 30-minute Discovery Session and chat with one of our counselors.
-Book A Free Meeting Today!
+Need more details? Sign up for a Discovery Session and chat with one of our counselors.
+Book A Meeting Today!

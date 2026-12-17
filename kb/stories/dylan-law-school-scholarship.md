@@ -5,7 +5,7 @@ resource: "/stories/dylan-law-school-scholarship"
 tags: ["Law School Applicant", "Full-Tuition Scholarship", "Rigorous Writing", "Merit Scholars"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

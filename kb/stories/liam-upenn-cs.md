@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Heading to UPenn to Study Computer Science (Liam)"
 resource: "/stories/liam-upenn-cs"
-tags: ["UPenn", "Ivy League", "Computer Science", "Carlmont High", "4-Year Mentorship", "STEM & Engineering"]
+tags: ["UPenn", "Ivy League", "Computer Science", "4-Year Mentorship", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Carlmont High School
+Blue Stars Student
 Belmont, CA
 Admitted to: University of Pennsylvania (UPenn) Computer Science
 

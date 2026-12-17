@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "How COVID is Changing 2020-21 Admissions"
 description: "We've entered a new frontier in college admissions, one where there are fewer formulas and quantitative data points to rely on for success."
-resource: "/blogs/how-covid-is-changing-2020-21-admissions"
+resource: "/blog/how-covid-is-changing-2020-21-admissions"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -42,4 +42,4 @@ The key to standing out in this new admissions landscape is preparation over yea
 That's why we created the College Planning Foundation service , a 1-on-1 program that guides 8th-10th graders through the exercises of our proven College Planning Foundations Workbook.
 
 The earlier you start the process, the better your chances of getting into your dream school!
-Book A Free Meeting Today!
+Book A Meeting Today!

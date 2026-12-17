@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Essential Legal Documents for College-Bound Students: A Guide for Parents"
 description: "Prepare your college-bound student for a secure and seamless transition to college with our guide to essential legal documents."
-resource: "/blogs/essential-legal-documents-for-college-bound-students"
+resource: "/blog/essential-legal-documents-for-college-bound-students"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

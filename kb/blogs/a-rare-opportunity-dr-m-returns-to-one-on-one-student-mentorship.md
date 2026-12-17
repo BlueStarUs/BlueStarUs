@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "A Rare Opportunity: Dr. M Returns to One-on-One Student Mentorship"
 description: "For the last 15 years, Dr. Amy Morgenstern (\"Dr. M\") has shaped Blue Stars Admissions Consulting into a nationally respected college counseling practice known for its life-coaching style of counseling, deep regard for the student experience, rigorous guidance, and excellent outcomes. After several years dedicated to training counselors, developing curriculum, and stewarding the strategic direction of Blue Stars, Dr. M is returning to what she loves most: working closely with students on their academic journeys and personal growth. For the 2026-27 cycle, she will take on a small, intentionally structured cohort of: 2 9th-Grade College Planning students (Class of 2029) 1 […]"
-resource: "/blogs/a-rare-opportunity-dr-m-returns-to-one-on-one-student-mentorship"
+resource: "/blog/a-rare-opportunity-dr-m-returns-to-one-on-one-student-mentorship"
 tags: ["College Planning", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -9,7 +9,6 @@ import {
   Scale,
   Calendar,
   AlertCircle,
-  HelpCircle,
   Mail,
   Phone,
   MapPin,
@@ -57,7 +56,7 @@ export default function TermsOfServicePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#f3eee5]">
+    <div className="min-h-screen flex flex-col bg-brand-mist">
       <BreadcrumbJsonLd items={breadcrumbs} />
       <Navbar />
 
@@ -71,7 +70,7 @@ export default function TermsOfServicePage() {
           </div>
 
           <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[#79bbf0] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-[6px] bg-white/10 backdrop-blur-md border border-white/20 text-[#79bbf0] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading mb-4">
               <Scale className="w-4 h-4 text-[#38bdf8]" />
               <span>Legal Agreement &amp; Advisory Scope</span>
             </div>
@@ -97,9 +96,9 @@ export default function TermsOfServicePage() {
             {/* Main Terms Content (8 cols) */}
             <div className="lg:col-span-8 space-y-8 font-sans text-brand-text">
               {/* 1. Acceptance of Terms */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <FileText className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -125,9 +124,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 2. Educational Consulting Scope & NACAC Ethics */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f3eee5] text-[#2F9E5C] flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-[#2F9E5C] flex items-center justify-center shrink-0">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -138,7 +137,7 @@ export default function TermsOfServicePage() {
                   <p>
                     Blue Stars Admissions Consulting provides educational advising, academic mentorship, high school curriculum planning, extracurricular coaching, and essay feedback.
                   </p>
-                  <div className="p-4 rounded-[5px] bg-[#f5f1ea] border-l-4 border-brand-ink space-y-2">
+                  <div className="p-4 rounded-[6px] bg-brand-mist border-l-4 border-brand-ink space-y-2">
                     <p className="font-bold text-brand-blue">
                       Important Admissions Disclaimer:
                     </p>
@@ -153,9 +152,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 3. Consultation Journey: Initial Consultation & Strategy Consultation */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <Calendar className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -189,9 +188,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 4. Intellectual Property */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <Scale className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -209,7 +208,7 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 5. User Conduct & Submissions */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-9 h-9 rounded-full bg-[#fef3c7] text-[#b45309] flex items-center justify-center shrink-0">
                     <AlertCircle className="w-5 h-5" />
@@ -229,9 +228,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 6. Limitation of Liability */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -249,9 +248,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 7. Governing Law */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <Scale className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -266,9 +265,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 8. Contact Information */}
-              <div className="bg-white rounded-[5px] border border-brand-border p-6 sm:p-8 shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-[#f5f1ea] text-brand-blue flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-brand-mist text-brand-blue flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
@@ -279,7 +278,7 @@ export default function TermsOfServicePage() {
                   <p>
                     If you have questions regarding these Terms of Service, please contact our team:
                   </p>
-                  <div className="p-4 rounded-[5px] bg-[#f5f1ea] border border-brand-border space-y-2 text-sm sm:text-base">
+                  <div className="p-4 rounded-[6px] bg-brand-mist border border-brand-border space-y-2 text-sm sm:text-base">
                     <div className="flex items-center gap-2 text-brand-navy">
                       <Mail className="w-4 h-4 text-brand-blue" />
                       <span>Email: <a href="mailto:info@bluestars.us" className="text-brand-blue underline font-semibold">info@bluestars.us</a></span>
@@ -300,7 +299,7 @@ export default function TermsOfServicePage() {
             {/* Sidebar Cards (4 cols) */}
             <div className="lg:col-span-4 space-y-6">
               {/* Quick Summary Card */}
-              <div className="p-6 rounded-[5px] bg-white border border-brand-border shadow-xs">
+              <div className="p-6 rounded-[6px] bg-white border border-brand-border">
                 <h3 className="font-heading font-extrabold text-base sm:text-lg text-brand-blue mb-3">
                   Summary at a Glance
                 </h3>
@@ -325,7 +324,7 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* Consultation Action Card */}
-              <div className="p-6 rounded-[5px] bg-brand-ink text-white shadow-md">
+              <div className="p-6 rounded-[6px] bg-brand-ink text-white">
                 <h3 className="font-heading font-extrabold text-lg text-white mb-2">
                   Ready to Start?
                 </h3>
@@ -336,14 +335,14 @@ export default function TermsOfServicePage() {
                   href={HUBSPOT_CONSULTATION_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-[5px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-sm font-heading shadow-sm transition-all hover:scale-[1.02]"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-sm font-heading transition-all hover:scale-[1.02]"
                 >
                   <span>Book Your Initial Consultation</span>
                 </a>
               </div>
 
               {/* Privacy Policy Link Card */}
-              <div className="p-6 rounded-[5px] bg-white border border-brand-border shadow-xs">
+              <div className="p-6 rounded-[6px] bg-white border border-brand-border">
                 <h4 className="font-heading font-bold text-sm sm:text-base text-brand-blue mb-2">
                   Privacy Policy
                 </h4>

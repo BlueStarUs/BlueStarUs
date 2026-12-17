@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Harvard Admissions Demystified: What Can We Learn?"
 description: "Harvard admissions doesn't appreciate applicants who are too techie or give off an arrogant vibe."
-resource: "/blogs/harvard-admissions"
+resource: "/blog/harvard-admissions"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -110,7 +110,7 @@ For personal stories about teens who crafted unique admissions profiles with hum
 - College Admissions Calm Case Study 3: Embrace The Winding Road
 
 If you'd like to find out more about how to help your teen find their authentic path - something we at Blue Stars specialize in - schedule a free introductory conversation now. We'd love to hear more about your teen's unique situation!
-Book A Free Meeting Today! Article References
+Book A Meeting Today! Article References
 
 - Delano R. Franklin and Samuel W. Zwickel, "Legacy Admit Rate Five Times That of Non-Legacies, Court Docs Show," https://www.thecrimson.com/article/2018/6/20/admissions-docs-legacy/ , (June 20, 2018).
 

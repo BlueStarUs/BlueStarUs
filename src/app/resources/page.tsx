@@ -115,7 +115,7 @@ const RESOURCE_HUBS = [
     category: "EXPERT ADVICE",
     description:
       "In-depth analytical articles, high school strategy reflections, and essay breakdowns written directly by experienced college counselors.",
-    href: "/blogs",
+    href: "/blog",
     badge: "Updated Weekly",
     highlights: [
       "How to Choose the Right Colleges for Your Goals",
@@ -130,7 +130,7 @@ const RESOURCE_HUBS = [
     category: "CASE STUDIES",
     description:
       "Explore 50+ real admissions transformations, student case studies, and parent testimonials from 16+ years of Blue Stars mentorship.",
-    href: "/stories",
+    href: "/testimonials",
     badge: "50+ Verified Stories",
     highlights: [
       "Acceptances to Stanford, Harvard, MIT, Columbia & Yale",
@@ -184,8 +184,8 @@ export default function ResourcesPage() {
       />
 
       {/* 6 Core Resource Hubs Grid Section */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#faf7f2] border-b border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-brand-mist border-b border-brand-border">
+        <div className="bs-container">
           {/* Section Heading */}
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <div className="flex items-center gap-2.5 mb-2.5">
@@ -211,7 +211,7 @@ export default function ResourcesPage() {
               return (
                 <div
                   key={hub.id}
-                  className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between p-6 sm:p-7 group hover:-translate-y-1"
+                  className="bg-white rounded-[6px] border border-brand-border hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between p-6 sm:p-7 group hover:-translate-y-1"
                 >
                   <div>
                     {/* Category + badge, set as quiet text (no icon chips) */}
@@ -237,7 +237,7 @@ export default function ResourcesPage() {
                     </p>
 
                     {/* Highlights List */}
-                    <div className="space-y-2 mb-6 pt-3 border-t border-[#e9e3d8]">
+                    <div className="space-y-2 mb-6 pt-3 border-t border-brand-border">
                       {hub.highlights.map((h, i) => (
                         <div key={i} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-brand-navy/90 font-medium">
                           <span className="mt-[0.6em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
@@ -248,10 +248,10 @@ export default function ResourcesPage() {
                   </div>
 
                   {/* Action Link Button */}
-                  <div className="pt-3 border-t border-[#e9e3d8]">
+                  <div className="pt-3 border-t border-brand-border">
                     <Link
                       href={hub.href}
-                      className="w-full inline-flex items-center justify-between px-4 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-brand-blue bg-[#f3eee5] hover:bg-brand-ink hover:text-white transition-all duration-200 font-heading shadow-xs group-hover:shadow-sm"
+                      className="w-full inline-flex items-center justify-between px-4 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-brand-blue bg-brand-mist hover:bg-brand-ink hover:text-white transition-all duration-200 font-heading group-hover:shadow-sm"
                     >
                       <span>{hub.actionText}</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -266,7 +266,7 @@ export default function ResourcesPage() {
 
       {/* Featured Downloadable Guides Section */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -293,10 +293,10 @@ export default function ResourcesPage() {
             {featuredGuides.map((guide) => (
               <div
                 key={guide.id}
-                className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/30 transition-all duration-300 overflow-hidden flex flex-col justify-between group"
+                className="bg-white rounded-[6px] border border-brand-border hover:border-brand-blue/30 transition-all duration-300 overflow-hidden flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-brand-mist">
                     <Image
                       src={guide.coverImage}
                       alt={guide.title}
@@ -305,7 +305,7 @@ export default function ResourcesPage() {
                       className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
-                    <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
+                    <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-brand-deepTeal/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
                       <span>{guide.category}</span>
                     </div>
                     <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-xs font-semibold">
@@ -322,7 +322,7 @@ export default function ResourcesPage() {
                       {guide.description}
                     </p>
 
-                    <div className="space-y-1.5 pt-3 border-t border-[#e9e3d8]">
+                    <div className="space-y-1.5 pt-3 border-t border-brand-border">
                       {guide.highlights.slice(0, 2).map((h, i) => (
                         <div key={i} className="flex items-start gap-2.5 text-xs text-brand-navy/90">
                           <span className="mt-[0.6em] w-3 h-px bg-brand-ink/40 flex-shrink-0" aria-hidden="true" />
@@ -336,7 +336,7 @@ export default function ResourcesPage() {
                 <div className="p-6 pt-0">
                   <Link
                     href={`/resources/guides#${guide.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-colors font-heading shadow-xs"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-colors font-heading"
                   >
                     <Download className="w-3.5 h-3.5" />
                     <span>Download Free Guide</span>
@@ -349,8 +349,8 @@ export default function ResourcesPage() {
       </section>
 
       {/* Upcoming & On-Demand Webinars Highlight */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#faf7f2] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -377,7 +377,7 @@ export default function ResourcesPage() {
             {upcomingWebinars.map((webinar) => (
               <div
                 key={webinar.id}
-                className="bg-white rounded-[5px] border border-[#e9e3d8] p-6 sm:p-8 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-8 transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
@@ -403,8 +403,8 @@ export default function ResourcesPage() {
                   </p>
 
                   {/* Speaker Info */}
-                  <div className="flex items-center gap-3 p-3.5 rounded-[5px] bg-brand-bg/80 border border-brand-border/60 mb-6">
-                    <div className="w-11 h-11 rounded-[5px] overflow-hidden relative flex-shrink-0">
+                  <div className="flex items-center gap-3 p-3.5 rounded-[6px] bg-brand-bg/80 border border-brand-border/60 mb-6">
+                    <div className="w-11 h-11 rounded-[6px] overflow-hidden relative flex-shrink-0">
                       <Image
                         src={webinar.speaker.avatar}
                         alt={webinar.speaker.name}
@@ -423,13 +423,13 @@ export default function ResourcesPage() {
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-[#e9e3d8] flex items-center justify-between gap-3">
+                <div className="pt-3 border-t border-brand-border flex items-center justify-between gap-3">
                   <span className="text-xs text-brand-text font-sans">
                     Free live registration • Interactive Q&A
                   </span>
                   <Link
                     href="/events"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-colors font-heading shadow-xs"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-colors font-heading"
                   >
                     <span>Reserve Seat</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -443,7 +443,7 @@ export default function ResourcesPage() {
 
       {/* Video Masterclasses Quick Access Preview */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -470,10 +470,10 @@ export default function ResourcesPage() {
             {VIDEO_RESOURCES.slice(0, 3).map((video) => (
               <div
                 key={video.id}
-                className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col justify-between group"
+                className="bg-white rounded-[6px] border border-brand-border transition-all duration-300 overflow-hidden flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-brand-mist">
                     <Image
                       src={video.thumbnail}
                       alt={video.title}
@@ -486,16 +486,16 @@ export default function ResourcesPage() {
                     
                     {/* Play button overlay */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-12 h-12 rounded-full bg-white/90 text-brand-ink flex items-center justify-center shadow-sm">
+                      <div className="w-12 h-12 rounded-full bg-white/90 text-brand-ink flex items-center justify-center">
                         <Play className="w-4 h-4 ml-0.5 fill-current" />
                       </div>
                     </div>
 
-                    <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading">
+                    <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-brand-deepTeal/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading">
                       <span>{video.category}</span>
                     </div>
 
-                    <div className="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2 py-0.5 rounded-[5px] bg-black/75">
+                    <div className="absolute bottom-3 right-3 text-white text-[11px] font-bold px-2 py-0.5 rounded-[6px] bg-black/75">
                       {video.duration}
                     </div>
                   </div>
@@ -516,7 +516,7 @@ export default function ResourcesPage() {
                 <div className="p-6 pt-0">
                   <Link
                     href={`/resources/videos#${video.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-brand-blue bg-[#f3eee5] hover:bg-brand-ink hover:text-white transition-colors font-heading"
+                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-brand-blue bg-brand-mist hover:bg-brand-ink hover:text-white transition-colors font-heading"
                   >
                     <span>Watch Masterclass</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -529,8 +529,8 @@ export default function ResourcesPage() {
       </section>
 
       {/* Frequently Asked Questions */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#faf7f2] border-t border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-brand-mist border-t border-brand-border">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -548,7 +548,7 @@ export default function ResourcesPage() {
                 Have questions about how to utilize our free tools, when to begin working with a counselor, or how Blue Stars compares to other consulting programs?
               </p>
 
-              <div className="p-6 rounded-[5px] bg-white border border-[#e9e3d8] shadow-xs">
+              <div className="p-6 rounded-[6px] bg-white border border-brand-border">
                 <h4 className="text-[15px] font-bold text-brand-navy font-heading mb-1.5">
                   Looking for the Complete 50+ Question FAQ Hub?
                 </h4>
@@ -575,7 +575,7 @@ export default function ResourcesPage() {
       {/* Modern Elevated Blue Stars CTA Banner Card (Exact match with Services page) */}
       <section className="relative w-full py-10 sm:py-14 lg:py-16 bg-white overflow-hidden">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-4 lg:px-4">
-          <div className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden">
+          <div className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden">
             {/* Ambient Background Waves */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
 
@@ -591,8 +591,8 @@ export default function ResourcesPage() {
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               {/* Left Column */}
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>CUSTOMIZED ADMISSIONS STRATEGY</span>
                 </div>
 
@@ -609,7 +609,7 @@ export default function ResourcesPage() {
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-[#f3eee5] shadow-md hover:shadow-lg transition-all duration-200"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-brand-mist transition-all duration-200"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4 text-[#07466f]" />
@@ -617,7 +617,7 @@ export default function ResourcesPage() {
 
                   <Link
                     href="/services"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all duration-200"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all duration-200"
                   >
                     <span>Explore Our Programs</span>
                   </Link>

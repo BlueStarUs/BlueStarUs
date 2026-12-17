@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Your College Major DOES NOT Define Your Future Income"
 description: "Join Dr. Amy Morgenstern, founder and CEO of Blue Stars Admissions Consulting, and Jin Chow, Co-founder and COO of Polygence, as they delve into a transformative conversation that challenges long-held beliefs about the earning power of STEM versus humanities majors."
-resource: "/blogs/your-college-major-does-not-define-your-future-income"
+resource: "/blog/your-college-major-does-not-define-your-future-income"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -1,9 +1,9 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 
 interface ServiceRow {
   number: string;
+  dot: string;
   title: string;
   when: string;
   description: string;
@@ -13,6 +13,7 @@ interface ServiceRow {
 const PRIMARY_SERVICES: ServiceRow[] = [
   {
     number: "01",
+    dot: "bg-brand-brightBlue",
     title: "College Planning",
     when: "From 8th grade",
     description:
@@ -21,16 +22,18 @@ const PRIMARY_SERVICES: ServiceRow[] = [
   },
   {
     number: "02",
+    dot: "bg-brand-royal",
     title: "College Admissions",
-    when: "Junior & senior year",
+    when: "Junior and senior year",
     description:
       "Individually tailored advising, coaching and mentoring: a balanced college list, application strategy and positioning, essays, interviews and deadlines.",
     href: "/services/college-admissions-consulting",
   },
   {
     number: "03",
+    dot: "bg-brand-turquoise",
     title: "Art Admissions",
-    when: "BFA, MFA & design programs",
+    when: "BFA, MFA and design programs",
     description:
       "Portfolio mentorship and a compelling artist statement for top art and design schools, guided by a founder who holds an MFA in contemporary art.",
     href: "/services/art-admissions-consulting",
@@ -38,72 +41,56 @@ const PRIMARY_SERVICES: ServiceRow[] = [
 ];
 
 const ALSO_INCLUDED = [
-  { label: "Research & internships", href: "/services/research-internships" },
-  { label: "Application strategy & positioning", href: "/services/application-strategy" },
-  { label: "Essay & personal statement guidance", href: "/services/essay-guidance" },
+  { label: "Research and internships", href: "/services/research-internships" },
+  { label: "Application strategy and positioning", href: "/services/application-strategy" },
+  { label: "Essay and personal statement guidance", href: "/services/essay-guidance" },
 ];
 
-/** Three ways we work with families, set as editorial rows rather than a card grid. */
+/** Three ways we work with families: three white cards on the light band, add-ons as links. */
 export function Services() {
   return (
-    <section id="services" className="relative w-full bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-[1160px] px-6 sm:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-10 lg:gap-20">
-          <div className="lg:sticky lg:top-28 self-start">
-            <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
-              How we help
-            </p>
-            <h2 className="text-[32px] sm:text-[42px] leading-[1.1] text-brand-ink mb-5">
-              Three ways we work with families
-            </h2>
-            <p className="text-[16px] leading-[1.7] text-[#5b6472] mb-8">
+    <section id="services" className="relative w-full bg-brand-mist bs-section">
+      <div className="bs-container">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 mb-10">
+          <div className="max-w-[640px]">
+            <p className="bs-label mb-3">How we help</p>
+            <h2 className="bs-h2 mb-4">Three ways we work with families</h2>
+            <p className="bs-lead">
               Every plan is built one student at a time. Most families begin early and stay with the same counselor
               through every application.
             </p>
-            <Link
-              href="/services"
-              className="inline-flex items-center gap-2 text-[14px] font-semibold text-brand-ink underline decoration-brand-mint decoration-2 underline-offset-[6px] hover:text-brand-blue"
-            >
-              View all services
-            </Link>
           </div>
+          <Link href="/services" className="bs-link text-[16px] whitespace-nowrap">
+            View all services &rarr;
+          </Link>
+        </div>
 
-          <div>
-            <ol className="border-t border-[#e6dfd3]">
-              {PRIMARY_SERVICES.map((s) => (
-                <li key={s.number} className="border-b border-[#e6dfd3]">
-                  <Link href={s.href} className="group grid grid-cols-[48px_minmax(0,1fr)_24px] gap-4 sm:gap-6 py-8 sm:py-10">
-                    <span className="font-display text-[18px] text-brand-blue pt-1.5">{s.number}</span>
-                    <span>
-                      <span className="block font-display text-[26px] sm:text-[30px] text-brand-ink leading-tight group-hover:text-brand-blue transition-colors">
-                        {s.title}
-                      </span>
-                      <span className="block text-[11.5px] font-semibold tracking-[0.18em] uppercase text-[#636973] mt-2 mb-3">
-                        {s.when}
-                      </span>
-                      <span className="block text-[15px] leading-[1.7] text-[#5b6472]">{s.description}</span>
-                    </span>
-                    <ArrowRight className="w-5 h-5 text-brand-ink mt-2 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </li>
-              ))}
-            </ol>
+        <ul className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {PRIMARY_SERVICES.map((s) => (
+            <li key={s.number}>
+              <Link href={s.href} className="group bs-card flex h-full flex-col p-7 sm:p-8">
+                <span className={`block w-10 h-10 rounded-full ${s.dot} mb-6`} aria-hidden="true" />
+                <span className="block font-display font-semibold text-[24px] text-brand-ink leading-tight group-hover:text-brand-royal transition-colors">
+                  {s.title}
+                </span>
+                <span className="block text-[15px] font-semibold text-brand-royal mt-2 mb-3">{s.when}</span>
+                <span className="block text-[16px] leading-[1.65] text-brand-body">{s.description}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
 
-            <div className="mt-8">
-              <p className="text-[12px] font-semibold tracking-[0.18em] uppercase text-[#636973] mb-3">
-                Included where your student needs it
-              </p>
-              <ul className="flex flex-wrap gap-x-6 gap-y-2">
-                {ALSO_INCLUDED.map((a) => (
-                  <li key={a.href}>
-                    <Link href={a.href} className="text-[14.5px] text-brand-ink hover:text-brand-blue underline-offset-4 hover:underline">
-                      {a.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
+        <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-baseline gap-x-6 gap-y-2">
+          <p className="text-[16px] !text-brand-body">Included where your student needs it:</p>
+          <ul className="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-2">
+            {ALSO_INCLUDED.map((a) => (
+              <li key={a.href}>
+                <Link href={a.href} className="text-[16px] text-brand-royal underline underline-offset-4 decoration-1 hover:text-brand-ink">
+                  {a.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

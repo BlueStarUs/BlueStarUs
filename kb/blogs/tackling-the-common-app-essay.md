@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Tackling the Common App Essay"
 description: "Find out more about to tackle the Common Application essay (including this year's COVID essay) in this conversation between Founder/CEO Dr. M and Blue Stars Counselors Helen Ingerson, Laura Schadler, and Stacy Johnson."
-resource: "/blogs/tackling-the-common-app-essay"
+resource: "/blog/tackling-the-common-app-essay"
 tags: ["UC PIQs & Essays", "COVID"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -31,4 +31,4 @@ Wisdom :)
 
 Find out more about to tackle the Common Application essay (including this year's COVID essay) in this conversation between Founder/CEO Dr. M and Blue Stars Counselors Helen Ingerson, Laura Schadler, and Stacy Johnson.
 
-Book A Free Meeting Today!
+Book A Meeting Today!

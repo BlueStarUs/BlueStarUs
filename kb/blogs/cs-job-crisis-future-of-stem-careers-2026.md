@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The CS Job Crisis: What Parents & Students Must Know About the Future of STEM Careers"
 description: "What the CS Job Crisis Means for Your Child's Future Not long ago, a CS degree from Stanford was about as close to a guaranteed outcome as higher education offered. Tech companies recruited aggressively on campus. Signing bonuses were generous. Entry-level offers from Google, Meta, and Apple came easily. That era appears to be over, at least for now. The CS job crisis and the rapid evolution of future STEM careers are forcing families to rethink how students prepare for the modern economy. Stanford associate professor Jan Liphardt recently told the Los Angeles Times that graduates \"are struggling to find entry-level […]"
-resource: "/blogs/cs-job-crisis-future-of-stem-careers-2026"
+resource: "/blog/cs-job-crisis-future-of-stem-careers-2026"
 tags: ["STEM & Research", "Blue Stars Programs", "Career", "Student Success"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

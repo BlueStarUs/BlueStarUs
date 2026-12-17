@@ -1,15 +1,15 @@
 ---
 type: "Team Member"
-title: "Wai Cheng, Senior Counselor & Editor"
+title: "Wai Cheng, Senior Counselor and Editor"
 resource: "/about#team"
-tags: ["team", "Senior Counselor & Editor"]
+tags: ["team", "Senior Counselor and Editor"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Role and credentials
 
-Wai Cheng is Senior Counselor & Editor.
+Wai Cheng is Senior Counselor and Editor.
 
 Wharton MBA & M.A. University of Pennsylvania, B.A. Tufts University
 

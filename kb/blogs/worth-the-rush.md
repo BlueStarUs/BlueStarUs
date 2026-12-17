@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Worth the Rush? The Race to Early Admission at Elite Schools"
 description: "Have you been considering applying Early Action or Early Decision to your choice university? Consider the following scenario."
-resource: "/blogs/worth-the-rush"
+resource: "/blog/worth-the-rush"
 tags: ["Admissions Strategy", "Early Acceptance"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -57,5 +57,5 @@ Decisions, decisions! They are all yours. When it comes to life-changing, path-d
 
 Whatever you do - whether you apply ED, EA, or RD - think thoroughly about all of the possible approaches to your stunning future and pursue as many as possible. Instead of fixating on a singular outcome, dream more expansively, keeping a broad vision and casting a wider net while focusing on your core identity. If you can maintain a balance between focus and measure during the admissions process, you'll have received great training for studying at a premier institution.
 
-Want help getting into an elite top college? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help getting into an elite top college? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

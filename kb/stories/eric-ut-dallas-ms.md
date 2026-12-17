@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Tapping into Breadth of Knowledge for MS in IT and Management (Eric)"
 resource: "/stories/eric-ut-dallas-ms"
-tags: ["Palo Alto High", "Graduate Admissions", "Information Technology", "Industry Career", "STEM & Engineering"]
+tags: ["Graduate Admissions", "Information Technology", "Industry Career", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Palo Alto High School
+Blue Stars Student
 Palo Alto, CA
 Admitted to: UT Dallas MS in Information Technology & Management
 

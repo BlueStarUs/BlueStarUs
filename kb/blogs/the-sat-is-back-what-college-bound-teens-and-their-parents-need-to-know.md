@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The SAT is Back: What College-Bound Teens and Their Parents Need to Know"
 description: "For the past few years, the SAT has seemed to fade into the background, with many colleges embracing test-optional policies. But the tide is turning. From MIT to Yale, Dartmouth to Brown, a growing number of top-tier schools have reinstated the SAT requirements, citing data that standardized tests can provide valuable insights into academic readiness and help level the playing field. If you're the parent of a high-performing student, understanding the evolving testing landscape is crucial. The SAT isn't just making a comeback-with the exception of the UC system, it's regaining ground as a key component in the admissions process and […]"
-resource: "/blogs/the-sat-is-back-what-college-bound-teens-and-their-parents-need-to-know"
+resource: "/blog/the-sat-is-back-what-college-bound-teens-and-their-parents-need-to-know"
 tags: ["Admissions Strategy", "College Admissions Tips", "SAT"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

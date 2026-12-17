@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Leap Ahead with these Insider Profiles"
 description: "Blue Stars has gathered some powerful information for you in our Profiles of Highly Successful Students doc below."
-resource: "/blogs/leap-ahead-with-these-insider-profiles"
+resource: "/blog/leap-ahead-with-these-insider-profiles"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

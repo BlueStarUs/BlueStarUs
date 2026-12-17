@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Dream Schools are for Everyone!"
 description: "We believe that dream schools and dream careers and dream adulthoods should be for everyone. Help us open the playing field for our fantastic students."
-resource: "/blogs/dream-schools-are-for-everyone"
+resource: "/blog/dream-schools-are-for-everyone"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -25,4 +25,4 @@ Gaining admission to a good four-year college or graduate program is harder than
 
 We believe that dream schools and dream careers and dream adulthoods should be for everyone. Help us open the playing field for our fantastic students.
 
-Book A Free Meeting Today!
+Book A Meeting Today!

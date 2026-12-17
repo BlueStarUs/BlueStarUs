@@ -10,12 +10,7 @@ import {
   Sparkles,
   Quote,
   User,
-  MapPin,
-  CheckCircle2,
-  Calendar,
-  Share2,
   Award,
-  BookOpen,
 } from "lucide-react";
 import { BreadcrumbHero } from "@/components/ui/BreadcrumbHero";
 import { CTA } from "@/components/sections/CTA";
@@ -87,7 +82,6 @@ export default async function StoryDetailPage({ params }: PageProps) {
   const isBlue = story.accent !== "green";
   const authorRole =
     story.authorRole ||
-    story.highSchool ||
     story.schoolOrRole ||
     "Blue Stars Family";
 
@@ -107,7 +101,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
 
   const breadcrumbsList = [
     { name: "Home", url: "/" },
-    { name: "Success Stories", url: "/stories" },
+    { name: "Testimonials", url: "/testimonials" },
     { name: `${story.name}'s Story`, url: `/stories/${story.id}` },
   ];
 
@@ -117,7 +111,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
       {/* 1. Breadcrumb Hero - matching Our Services style */}
       <BreadcrumbHero
         breadcrumbs={[
-          { label: "Success Stories", href: "/stories" },
+          { label: "Testimonials", href: "/testimonials" },
           { label: `${story.name}'s Story` },
         ]}
         badge={story.category?.toUpperCase() || "STUDENT SUCCESS STORY"}
@@ -130,11 +124,11 @@ export default async function StoryDetailPage({ params }: PageProps) {
       <section className="relative w-full py-10 sm:py-14 lg:py-18 bg-white overflow-hidden">
         {/* Decorative Organic Wave Shapes in Background (Matching Our Services) */}
 
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="bs-container relative z-10">
           {/* Back Navigation Bar */}
           <div className="mb-6 sm:mb-8 flex items-center justify-between gap-4">
             <Link
-              href="/stories"
+              href="/testimonials"
               className="inline-flex items-center gap-2 text-xs sm:text-[13px] font-bold text-brand-blue hover:text-brand-navy font-heading transition-colors group"
             >
               <ArrowLeft className="w-4 h-4 transition-transform duration-200 group-hover:-translate-x-1" />
@@ -149,7 +143,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
           {/* Two-Column Layout: Main Story (Left ~65%) & Sticky Snapshot Sidebar (Right ~35%) */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Left Column: Full Story Article */}
-            <article className="lg:col-span-8 bg-white rounded-[5px] border border-[#e9e3d8] p-6 sm:p-8 lg:p-10 shadow-[0_1px_3px_rgba(18,48,90,0.05)] relative overflow-hidden">
+            <article className="lg:col-span-8 bg-white rounded-[6px] border border-brand-border p-6 sm:p-8 lg:p-10 relative overflow-hidden">
               {/* Top Accent Stripe */}
               <div
                 className={cn(
@@ -171,7 +165,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
                 </div>
 
                 {/* 5-Star Rating Pill */}
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[5px] bg-[#fff9eb] border border-[#fdecd0]">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[6px] bg-[#fff9eb] border border-[#fdecd0]">
                   <div className="flex items-center gap-0.5" aria-label="5 stars">
                     {[...Array(5)].map((_, i) => (
                       <Star
@@ -194,8 +188,8 @@ export default async function StoryDetailPage({ params }: PageProps) {
 
               {/* Key Admissions Outcome Banner (Prominent, matching popup & services cards) */}
               {story.admittedTo && (
-                <div className="rounded-[5px] p-4 sm:p-5 bg-gradient-to-r from-[#faf7f2] via-[#faf7f2] to-white border border-[#e9e3d8] flex items-start gap-4 mb-7 shadow-xs">
-                  <div className="w-11 h-11 rounded-[5px] bg-brand-ink text-white flex items-center justify-center flex-shrink-0 shadow-xs mt-0.5">
+                <div className="rounded-[6px] p-4 sm:p-5 bg-gradient-to-r from-[#faf7f2] via-[#faf7f2] to-white border border-brand-border flex items-start gap-4 mb-7">
+                  <div className="w-11 h-11 rounded-[6px] bg-brand-ink text-white flex items-center justify-center flex-shrink-0 mt-0.5">
                     <GraduationCap className="w-6 h-6 text-white" />
                   </div>
                   <div className="min-w-0">
@@ -215,7 +209,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
               )}
 
               {/* Pull Quote Block (Highlighting the core testimonial quote) */}
-              <div className="relative p-5 sm:p-6 rounded-[5px] bg-[#f5f1ea] border-l-4 border-brand-ink border-y border-r border-[#e9e3d8] my-7">
+              <div className="relative p-5 sm:p-6 rounded-[6px] bg-brand-mist border-l-4 border-brand-ink border-y border-r border-brand-border my-7">
                 <Quote className="w-8 h-8 text-brand-blue/30 mb-2" />
                 <p className="text-[15px] sm:text-[16px] md:text-[17px] font-medium italic text-brand-navy leading-[24px] sm:leading-[27px] font-sans">
                   &ldquo;{story.quote}&rdquo;
@@ -252,7 +246,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
 
               {/* Story Highlights & Tags */}
               {story.tags && story.tags.length > 0 && (
-                <div className="mt-8 pt-6 border-t border-[#e9e3d8]">
+                <div className="mt-8 pt-6 border-t border-brand-border">
                   <div className="text-xs sm:text-[13px] font-bold text-brand-navy font-heading uppercase tracking-wider mb-3">
                     Key Application Highlights:
                   </div>
@@ -260,7 +254,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
                     {story.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-3 py-1.5 rounded-[5px] bg-[#f5f1ea] text-brand-navy text-xs font-semibold font-sans border border-[#e9e3d8]"
+                        className="px-3 py-1.5 rounded-[6px] bg-brand-mist text-brand-navy text-xs font-semibold font-sans border border-brand-border"
                       >
                         #{tag}
                       </span>
@@ -270,13 +264,13 @@ export default async function StoryDetailPage({ params }: PageProps) {
               )}
 
               {/* Author & Student Footer Card */}
-              <div className="mt-8 pt-6 border-t border-[#e9e3d8] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="mt-8 pt-6 border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
                   <div
                     className={cn(
-                      "w-12 h-12 rounded-[5px] flex items-center justify-center flex-shrink-0 shadow-xs border transition-colors",
+                      "w-12 h-12 rounded-[6px] flex items-center justify-center flex-shrink-0 border transition-colors",
                       isBlue
-                        ? "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-[#e9e3d8] text-brand-blue"
+                        ? "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-brand-border text-brand-blue"
                         : "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-[#c0ebd2] text-[#1e9e5a]"
                     )}
                   >
@@ -294,8 +288,8 @@ export default async function StoryDetailPage({ params }: PageProps) {
                 </div>
 
                 <Link
-                  href="/stories"
-                  className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[5px] bg-[#f5f1ea] hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[13px] font-heading transition-colors shadow-xs"
+                  href="/testimonials"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[6px] bg-brand-mist hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[13px] font-heading transition-colors"
                 >
                   <ArrowLeft className="w-3.5 h-3.5" />
                   <span>Browse More Stories</span>
@@ -306,8 +300,8 @@ export default async function StoryDetailPage({ params }: PageProps) {
             {/* Right Column: Sticky Snapshot Sidebar */}
             <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
               {/* Snapshot Info Card */}
-              <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-5 sm:p-6 shadow-[0_1px_3px_rgba(18,48,90,0.05)]">
-                <div className="flex items-center gap-2 mb-4 pb-3 border-b border-[#e9e3d8]">
+              <div className="bg-white rounded-[6px] border border-brand-border p-5 sm:p-6">
+                <div className="flex items-center gap-2 mb-4 pb-3 border-b border-brand-border">
                   <Award className="w-5 h-5 text-brand-blue flex-shrink-0" />
                   <h3 className="text-base font-extrabold text-brand-navy font-heading">
                     Story Snapshot
@@ -325,7 +319,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
 
                   {/* Admitted School */}
                   {story.admittedTo && (
-                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-[#e9e3d8]">
+                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-brand-border">
                       <span className="text-brand-text font-medium">Admitted School</span>
                       <span className="font-bold text-brand-blue font-heading text-right max-w-[190px]">
                         {story.admittedTo}
@@ -335,7 +329,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
 
                   {/* Category Track */}
                   {story.category && (
-                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-[#e9e3d8]">
+                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-brand-border">
                       <span className="text-brand-text font-medium">Category</span>
                       <span className="font-semibold text-brand-navy text-right">
                         {story.category}
@@ -343,19 +337,9 @@ export default async function StoryDetailPage({ params }: PageProps) {
                     </div>
                   )}
 
-                  {/* High School or Role */}
-                  {story.highSchool && (
-                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-[#e9e3d8]">
-                      <span className="text-brand-text font-medium">High School</span>
-                      <span className="font-semibold text-brand-navy text-right">
-                        {story.highSchool}
-                      </span>
-                    </div>
-                  )}
-
                   {/* Location */}
                   {story.location && (
-                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-[#e9e3d8]">
+                    <div className="flex items-start justify-between gap-3 pt-3 border-t border-brand-border">
                       <span className="text-brand-text font-medium">Location</span>
                       <span className="font-semibold text-brand-navy text-right">
                         {story.location}
@@ -363,22 +347,15 @@ export default async function StoryDetailPage({ params }: PageProps) {
                     </div>
                   )}
 
-                  {/* Verification */}
-                  <div className="flex items-start justify-between gap-3 pt-3 border-t border-[#e9e3d8]">
-                    <span className="text-brand-text font-medium">Status</span>
-                    <span className="inline-flex items-center gap-1 font-bold text-[#1e9e5a] text-xs">
-                      <CheckCircle2 className="w-3.5 h-3.5" />
-                      Verified Outcome
-                    </span>
-                  </div>
+
                 </div>
               </div>
 
               {/* Consultation CTA Card */}
-              <div className="bg-gradient-to-br from-brand-navy to-brand-darkNavy text-white rounded-[5px] p-6 shadow-[0_1px_3px_rgba(18,48,90,0.05)] relative overflow-hidden">
+              <div className="bg-gradient-to-br from-brand-navy to-brand-darkNavy text-white rounded-[6px] p-6 relative overflow-hidden">
                 {/* Decorative Background Arc */}
 
-                <span className="inline-block px-2.5 py-1 rounded-[5px] bg-brand-ink text-[11px] font-bold font-heading uppercase tracking-wider mb-3">
+                <span className="inline-block px-2.5 py-1 rounded-[6px] bg-brand-ink text-[11px] font-bold font-heading uppercase tracking-wider mb-3">
                   YOUR COLLEGE JOURNEY
                 </span>
 
@@ -387,14 +364,14 @@ export default async function StoryDetailPage({ params }: PageProps) {
                 </h4>
 
                 <p className="text-xs sm:text-[13px] text-white/80 leading-[20px] font-sans mb-5">
-                  Discover how Blue Stars can help your student craft an authentic spike, write standout essays, and secure admission into dream universities.
+                  Discover how Blue Stars can help your student find an authentic focus, write essays in their own voice, and build a balanced college list.
                 </p>
 
                 <Link
                   href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-[5px] bg-white hover:bg-brand-sky text-brand-navy font-bold text-xs sm:text-[13.5px] font-heading transition-all duration-200 shadow-sm group"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-[6px] bg-white hover:bg-brand-sky text-brand-navy font-bold text-xs sm:text-[13.5px] font-heading transition-all duration-200 group"
                 >
                   <span>Book Your Initial Consultation</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -402,7 +379,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
               </div>
 
               {/* Quick Services Link Card */}
-              <div className="bg-[#f5f1ea] rounded-[5px] border border-[#e9e3d8] p-5">
+              <div className="bg-brand-mist rounded-[6px] border border-brand-border p-5">
                 <h4 className="text-sm font-bold text-brand-navy font-heading mb-2">
                   Explore Blue Stars Services
                 </h4>
@@ -421,7 +398,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
           </div>
 
           {/* 3. More Inspiring Success Stories Grid */}
-          <div className="mt-16 sm:mt-20 pt-12 border-t border-[#e9e3d8]">
+          <div className="mt-16 sm:mt-20 pt-12 border-t border-brand-border">
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 mb-8 sm:mb-10">
               <div>
                 <div className="flex items-center gap-2.5 mb-2">
@@ -436,8 +413,8 @@ export default async function StoryDetailPage({ params }: PageProps) {
               </div>
 
               <Link
-                href="/stories"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] bg-[#f5f1ea] hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 shadow-xs"
+                href="/testimonials"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-[6px] bg-brand-mist hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs sm:text-[13px] font-heading transition-all duration-200"
               >
                 <span>View All 50+ Stories</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -449,24 +426,23 @@ export default async function StoryDetailPage({ params }: PageProps) {
                 const relIsBlue = relStory.accent !== "green";
                 const relRole =
                   relStory.authorRole ||
-                  relStory.highSchool ||
                   relStory.schoolOrRole ||
                   "Blue Stars Family";
 
                 return (
                   <article
                     key={relStory.id}
-                    className="relative bg-white rounded-[5px] p-5 sm:p-6 shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] flex flex-col justify-between group"
+                    className="relative bg-white rounded-[6px] p-5 sm:p-6 border border-brand-border transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group"
                   >
                     <div>
                       {/* Top Bar: Category + 5 Stars */}
                       <div className="flex items-center justify-between gap-2 mb-3">
                         <span
                           className={cn(
-                            "px-2.5 py-0.5 rounded-[5px] text-[11px] font-bold font-heading tracking-wide uppercase",
+                            "px-2.5 py-0.5 rounded-[6px] text-[11px] font-bold font-heading tracking-wide uppercase",
                             relIsBlue
                               ? "bg-brand-sky text-brand-blue border border-brand-border/60"
-                              : "bg-[#f3eee5] text-[#1e9e5a] border border-[#e9e3d8]"
+                              : "bg-brand-mist text-[#1e9e5a] border border-brand-border"
                           )}
                         >
                           {relStory.category || "Success Story"}
@@ -485,7 +461,7 @@ export default async function StoryDetailPage({ params }: PageProps) {
                       {/* Admitted School Badge */}
                       {relStory.admittedTo && (
                         <div className="mb-3">
-                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-xs font-bold text-brand-navy font-heading">
+                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-brand-mist border border-brand-border text-xs font-bold text-brand-navy font-heading">
                             <GraduationCap className="w-3.5 h-3.5 text-brand-blue flex-shrink-0" />
                             <span className="truncate">{relStory.admittedTo}</span>
                           </span>
@@ -506,13 +482,13 @@ export default async function StoryDetailPage({ params }: PageProps) {
                     </div>
 
                     {/* Bottom: Author Info + Read More Link */}
-                    <div className="pt-4 border-t border-[#e9e3d8] flex flex-col gap-3">
+                    <div className="pt-4 border-t border-brand-border flex flex-col gap-3">
                       <div className="flex items-center gap-2.5">
                         <div
                           className={cn(
-                            "w-9 h-9 rounded-[5px] flex items-center justify-center flex-shrink-0 shadow-xs border",
+                            "w-9 h-9 rounded-[6px] flex items-center justify-center flex-shrink-0 border",
                             relIsBlue
-                              ? "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-[#e9e3d8] text-brand-blue"
+                              ? "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-brand-border text-brand-blue"
                               : "bg-gradient-to-br from-[#faf7f2] to-[#faf7f2] border-[#c0ebd2] text-[#1e9e5a]"
                           )}
                         >
@@ -531,9 +507,9 @@ export default async function StoryDetailPage({ params }: PageProps) {
                       <Link
                         href={`/stories/${relStory.id}`}
                         className={cn(
-                          "w-full py-2.5 px-4 rounded-[5px] font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 flex items-center justify-center gap-2 group/btn cursor-pointer shadow-2xs border text-center",
+                          "w-full py-2.5 px-4 rounded-[6px] font-bold text-xs sm:text-[13px] font-heading transition-all duration-200 flex items-center justify-center gap-2 group/btn cursor-pointer border text-center",
                           relIsBlue
-                            ? "bg-brand-ink hover:bg-[#f5f1ea] text-white hover:text-brand-blue border-brand-ink hover:border-brand-ink"
+                            ? "bg-brand-ink hover:bg-brand-mist text-white hover:text-brand-blue border-brand-ink hover:border-brand-ink"
                             : "bg-[#1e9e5a] hover:bg-[#f6fcf8] text-white hover:text-[#1e9e5a] border-[#1e9e5a] hover:border-[#1e9e5a]"
                         )}
                       >

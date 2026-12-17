@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Creating a DIY Summer"
 description: "So your teen didn't get into a desired summer program this year? Don't worry!"
-resource: "/blogs/creating-a-diy-summer"
+resource: "/blog/creating-a-diy-summer"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "UC Permanently Bans SAT/ACT: 6 Takeaways for Navigating the New College Landscape"
 description: "The University of California went from requiring the SAT/ACT to omitting them altogether from its admissions, at least until 2025"
-resource: "/blogs/uc-permanently-bans-sat-act-6-takeaways-for-navigating-the-new-landscape"
+resource: "/blog/uc-permanently-bans-sat-act-6-takeaways-for-navigating-the-new-landscape"
 tags: ["Admissions Strategy", "SAT"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -70,4 +70,4 @@ Cal Poly Pomona's admissions director, Brandon Tuck, considers admissions "forev
 For now, there seems to be excitement, even a spirit of adventure, in the admissions community about a new evaluation system for a new time in our culture. The more our teens understand these new terms and adapt to them, the more successful they'll be in UC admissions.
 
 Want help navigating the new college admissions landscape?
-Schedule a free consultation with Blue Stars today to get the help you need.
+Schedule a consultation with Blue Stars today to get the help you need.

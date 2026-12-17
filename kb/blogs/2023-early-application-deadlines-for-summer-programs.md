@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "2023 Early Application Deadlines for Summer Programs - Don't Miss Out on these Opportunities!"
 description: "You might be wondering: is a summer program a good use of my child's time and my financial resources?"
-resource: "/blogs/2023-early-application-deadlines-for-summer-programs"
+resource: "/blog/2023-early-application-deadlines-for-summer-programs"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -129,4 +129,4 @@ Learn more
 
 We will keep you posted as more summer programs announce dates and deadlines. For now, wishing you and your teen a productive early fall.
 
-Want help finding or applying to a summer program? Schedule a free consultation to learn more about our college planning services .
+Want help finding or applying to a summer program? Schedule a consultation to learn more about our college planning services .

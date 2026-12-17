@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "15 Lessons from 15 Years of College Admissions Guidance: Reflections from the Blue Stars Admissions Consulting Team"
 description: "Fifteen years ago, Dr. Amy Morgenstern launched Blue Stars with one mission: to support students in discovering their strengths and crafting powerful, authentic college applications. Since then, we've grown as a team, working with hundreds of students from diverse backgrounds and helping them gain admission to the nation's most competitive institutions-including Stanford, Harvard, UC Berkeley, Yale, Penn, and Cornell. We are deeply grateful for the trust that families have placed in us over these years. Working alongside students and parents through this transformative process has been one of our greatest privileges. We've celebrated countless acceptance letters, witnessed remarkable personal growth, and […]"
-resource: "/blogs/15-lessons-from-15-years-of-college-admissions-guidance-reflections-from-the-blue-stars-admissions-consulting-team"
+resource: "/blog/15-lessons-from-15-years-of-college-admissions-guidance-reflections-from-the-blue-stars-admissions-consulting-team"
 tags: ["College Planning", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

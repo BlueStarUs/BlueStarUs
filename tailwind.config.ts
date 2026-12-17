@@ -32,29 +32,41 @@ const config: Config = {
           // Semantic Theme Utilities
           lightBlue: "#0199BB",
           green: "#F0F8EC",      // Soft light green tint
-          sky: "#F3EFE7",        // Luminous soft tint derived from #8FD2C8
-          bg: "#FAF7F2",         // Neutral soft background
-          border: "#E9E3D8",     // Harmonized border line
-          ivory: "#FAF7F2",      // Boutique warm off-white background
-          ink: "#12305A",        // Deep editorial navy for display headings
+          // Design guidelines (Dec 2026): white base, #F2F8FA light bands, deep teal headings.
+          sky: "#F2F8FA",        // Light gray-blue band / card ground
+          bg: "#F2F8FA",
+          border: "#DCE7EC",     // Hairline rule
+          ivory: "#F2F8FA",      // (was cream; cream is retired)
+          ink: "#025269",        // Deep Teal: headings and dark bands
+          royal: "#1166B0",      // Royal Blue: buttons, labels, results band
+          deepTeal: "#025269",
+          brightBlue: "#0199BB",
+          steel: "#65A1AC",
+          mist: "#F2F8FA",
+          body: "#3D3D3D",       // Body copy
+          caption: "#646464",
+          heroTop: "#2A75CB",
+          heroBottom: "#1D4685",
         },
       },
       fontFamily: {
-        sans: ["var(--font-montserrat)"],
-        heading: ["var(--font-montserrat)"],
+        sans: ["var(--font-sans)"],
+        heading: ["var(--font-sans)"],
         display: ["var(--font-display)"],
-        montserrat: ["var(--font-montserrat)"],
-        jakarta: ["var(--font-montserrat)"],
-        inter: ["var(--font-montserrat)"],
+        serif: ["var(--font-display)"],
+        montserrat: ["var(--font-sans)"],
+        jakarta: ["var(--font-sans)"],
+        inter: ["var(--font-sans)"],
       },
       boxShadow: {
-        card: "0 8px 28px rgba(2, 82, 105, 0.08)",
-        "card-hover": "0 14px 34px rgba(2, 82, 105, 0.13)",
+        card: "none",
+        "card-hover": "none",
         faq: "0 3px 10px rgba(2, 82, 105, 0.04)",
         menu: "0 12px 20px rgba(2, 82, 105, 0.08)",
       },
       borderRadius: {
-        brand: "14px",
+        brand: "10px",
+        btn: "6px",
       },
       maxWidth: {
         container: "1200px",

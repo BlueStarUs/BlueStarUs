@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Teen Volunteering Ideas while Sheltering in Place"
 description: "Top colleges admire students who see the larger picture beyond personal goals, get out of their comfort zones, and give, give, give."
-resource: "/blogs/teen-volunteering-ideas-while-sheltering-in-place"
+resource: "/blog/teen-volunteering-ideas-while-sheltering-in-place"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

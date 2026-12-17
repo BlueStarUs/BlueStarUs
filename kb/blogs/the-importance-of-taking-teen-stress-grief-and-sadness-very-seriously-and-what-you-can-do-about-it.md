@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Importance of Taking Teen Stress, Grief, and Sadness Very Seriously (and What You Can Do About It)"
 description: "I think it's because of this shared experience that my students and I can mourn together. And rage and cry and curse their toxic stress."
-resource: "/blogs/the-importance-of-taking-teen-stress-grief-and-sadness-very-seriously-and-what-you-can-do-about-it"
+resource: "/blog/the-importance-of-taking-teen-stress-grief-and-sadness-very-seriously-and-what-you-can-do-about-it"
 tags: ["Student Well-Being", "21st-Century Teenhood and Toxic Stress"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -28,4 +28,4 @@ I think it's because of this shared experience that my students and I can mourn 
 
 As a culture, we seem so focused on teens, poring over the newest neuroscientific revelation about their brains in the hope that they get that darn time-management thing down and be better mini adults. We study them to mold them into something from our perspective. What is their perspective? Do we adults know? And can we get over ourselves and really hear them, even if they don't yet have the language to tell us explicitly? Listening: in the words of Brenda Ueland, it is a "magnetic and strange thing, a creative force." Through it, we renew each other and lighten things up: we love each other more.
 
-Book A Free Meeting Today!
+Book A Meeting Today!

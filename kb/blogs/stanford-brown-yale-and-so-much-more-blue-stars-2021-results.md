@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Stanford, Brown, Yale, and So Much More: Blue Stars 2021 Results!"
 description: "I want to congratulate the students and parents we at Blue Stars had the privilege of getting to know this year as we all worked through uncharted territory."
-resource: "/blogs/stanford-brown-yale-and-so-much-more-blue-stars-2021-results"
+resource: "/blog/stanford-brown-yale-and-so-much-more-blue-stars-2021-results"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

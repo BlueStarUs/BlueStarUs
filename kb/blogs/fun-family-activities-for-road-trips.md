@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Fun Family Activities for Road Trips"
 description: "Below are activities and resources for parents and teens to explore together while enjoying summer fun!"
-resource: "/blogs/fun-family-activities-for-road-trips"
+resource: "/blog/fun-family-activities-for-road-trips"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

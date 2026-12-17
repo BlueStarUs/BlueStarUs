@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Don't Lock Yourself into One Career Goal: A College Junior Offers Advice to High School Students"
 description: "The best part of Blue Stars is becoming friends with our students and catching up with them in college and beyond."
-resource: "/blogs/alumnus-interview-career-goals"
+resource: "/blog/alumnus-interview-career-goals"
 tags: ["Expert Interviews", "Career", "Interview"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -61,6 +61,6 @@ Matt : I'd believe in myself so much more and give myself credit for what I have
 
 Dr. M : Thank you, Matt, for your powerful feedback!
 
-Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a free meeting with a Blue Stars counselor now!
+Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a meeting with a Blue Stars counselor now!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

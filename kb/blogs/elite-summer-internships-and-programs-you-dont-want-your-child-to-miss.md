@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Elite Summer Internships and Programs You Don't Want Your Child to Miss"
 description: "If you are interested in a unique internship for your child aligned with what top schools expect, get in touch with us to talk about summer planning!"
-resource: "/blogs/elite-summer-internships-and-programs-you-dont-want-your-child-to-miss"
+resource: "/blog/elite-summer-internships-and-programs-you-dont-want-your-child-to-miss"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

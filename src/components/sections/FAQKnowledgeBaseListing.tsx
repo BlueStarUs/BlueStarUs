@@ -1,15 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
 import {
   Search,
   ChevronDown,
   HelpCircle,
-  ArrowRight,
-  BookOpen,
-  Sparkles,
-  MessageCircle,
 } from "lucide-react";
 import { FAQ_CATEGORIES, FAQCategoryItem } from "@/lib/resources-data";
 import { cn } from "@/lib/utils";
@@ -55,8 +50,8 @@ export function FAQKnowledgeBaseListing() {
   }).filter(Boolean) as (FAQCategoryItem & { groupIdx: number })[];
 
   return (
-    <section className="py-12 sm:py-10  bg-white">
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-12 sm:py-10 bg-white">
+      <div className="bs-container">
         {/* Search Bar & Category Navigation */}
         <div className="max-w-5xl mx-auto mb-10 sm:mb-14">
           {/* Search Input Box */}
@@ -67,7 +62,7 @@ export function FAQKnowledgeBaseListing() {
               placeholder="Search by keyword (e.g. Early Decision, UC PIQ, SAT, financial aid)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-12 pr-4 py-3.5 rounded-[5px] text-sm text-brand-navy border border-[#e9e3d8] focus:border-brand-ink focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all shadow-xs"
+              className="w-full pl-12 pr-4 py-3.5 rounded-[6px] text-sm text-brand-navy border border-brand-border focus:border-brand-ink focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all"
             />
             {searchQuery && (
               <button
@@ -90,10 +85,10 @@ export function FAQKnowledgeBaseListing() {
                   type="button"
                   onClick={() => setSelectedCat(cat)}
                   className={cn(
-                    "px-3.5 py-1.5 rounded-[5px] text-xs sm:text-[16px] font-bold font-heading transition-all duration-200 cursor-pointer border",
+                    "px-3.5 py-1.5 rounded-[6px] text-xs sm:text-[16px] font-bold font-heading transition-all duration-200 cursor-pointer border",
                     isActive
-                      ? "bg-brand-ink text-white border-brand-ink shadow-xs"
-                      : "bg-[#f5f1ea] text-brand-navy border-[#e9e3d8] hover:bg-brand-sky/60 hover:text-brand-blue"
+                      ? "bg-brand-ink text-white border-brand-ink"
+                      : "bg-brand-mist text-brand-navy border-brand-border hover:bg-brand-sky/60 hover:text-brand-blue"
                   )}
                 >
                   {cat}
@@ -105,7 +100,7 @@ export function FAQKnowledgeBaseListing() {
 
         {/* Categories and Accordions */}
         {filteredCategories.length === 0 ? (
-          <div className="text-center py-16 p-8 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] max-w-xl mx-auto">
+          <div className="text-center py-16 p-8 rounded-[6px] bg-brand-mist border border-brand-border max-w-xl mx-auto">
             <HelpCircle className="w-12 h-12 text-brand-blue mx-auto mb-3 opacity-60" />
             <h3 className="text-lg font-bold text-brand-navy font-heading mb-1">
               No matching questions found
@@ -119,7 +114,7 @@ export function FAQKnowledgeBaseListing() {
                 setSearchQuery("");
                 setSelectedCat("All");
               }}
-              className="px-4 py-2 rounded-[5px] text-xs font-bold text-white bg-brand-ink hover:bg-brand-blue"
+              className="px-4 py-2 rounded-[6px] text-xs font-bold text-white bg-brand-ink hover:bg-brand-blue"
             >
               Reset Search Filter
             </button>
@@ -129,7 +124,7 @@ export function FAQKnowledgeBaseListing() {
             {filteredCategories.map((group) => (
               <div key={group.category} className="space-y-4">
                 {/* Category Header */}
-                <div className="border-b border-[#e9e3d8] pb-3 mb-4">
+                <div className="border-b border-brand-border pb-3 mb-4">
                   <div className="flex items-center gap-2 mb-1">
                     <span className="w-2 h-2 rounded-full bg-brand-ink" />
                     <h3 className="text-lg sm:text-xl font-extrabold text-brand-navy font-heading">
@@ -151,10 +146,10 @@ export function FAQKnowledgeBaseListing() {
                       <div
                         key={faqIdx}
                         className={cn(
-                          "rounded-[5px] border transition-all duration-200 overflow-hidden",
+                          "rounded-[6px] border transition-all duration-200 overflow-hidden",
                           isOpen
-                            ? "bg-white border-brand-blue/30 shadow-xs"
-                            : "bg-[#f5f1ea] border-[#e9e3d8] hover:bg-white hover:border-[#e9e3d8]"
+                            ? "bg-white border-brand-blue/30"
+                            : "bg-brand-mist border-brand-border hover:bg-white hover:border-brand-border"
                         )}
                       >
                         <button
@@ -168,7 +163,7 @@ export function FAQKnowledgeBaseListing() {
                           </span>
                           <span
                             className={cn(
-                              "w-7 h-7 rounded-[5px] flex items-center justify-center flex-shrink-0 transition-transform duration-200",
+                              "w-7 h-7 rounded-[6px] flex items-center justify-center flex-shrink-0 transition-transform duration-200",
                               isOpen
                                 ? "bg-brand-ink text-white rotate-180"
                                 : "bg-brand-sky text-brand-blue"
@@ -179,7 +174,7 @@ export function FAQKnowledgeBaseListing() {
                         </button>
 
                         {isOpen && (
-                          <div className="px-4 pb-5 sm:px-5 sm:pb-6 text-[14px] sm:text-[14.5px] leading-[23px] sm:leading-[25px] text-brand-text font-sans border-t border-[#e9e3d8] pt-3 animate-in fade-in duration-150">
+                          <div className="px-4 pb-5 sm:px-5 sm:pb-6 text-[14px] sm:text-[14.5px] leading-[23px] sm:leading-[25px] text-brand-text font-sans border-t border-brand-border pt-3 animate-in fade-in duration-150">
                             {faq.answer}
                           </div>
                         )}

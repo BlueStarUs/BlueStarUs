@@ -599,7 +599,7 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
     overview: {
       heading: "The Blue Stars Way: Fostering Curiosity, Authenticity & Confidence",
       intro:
-        "At Blue Stars Admissions Consulting, we believe higher education advising should be transformative rather than transactional. Founded in 2010 by Dr. Amy Morgenstern ('Dr. M'), our practice mentors students to navigate competitive admissions 'The Calm Way'—cultivating genuine intellectual curiosity, personal resilience, and authentic student voice.",
+        "At Blue Stars Admissions Consulting, we believe higher education advising should be transformative. Founded in 2010 by Dr. Amy Morgenstern ('Dr. M'), our practice mentors students to navigate competitive admissions 'The Calm Way'—cultivating genuine intellectual curiosity, personal resilience, and authentic student voice.",
       paragraph2:
         "In today's hyper-competitive admissions landscape, strong grades and test scores alone are rarely enough. Admissions committees look for distinct intellectual spikes, authentic leadership, and self-directed initiatives. We guide teens to discover what genuinely excites them, helping them construct a compelling, cohesive high school profile and application narrative that captivates regional admissions readers.",
       targetAudience: [
@@ -716,9 +716,9 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
       kicker: "MAKE ADMISSIONS STRESS-FREE",
       heading: "Make College Admissions Stress-Free & Exciting",
       description:
-        "Schedule your Initial Consultation to understand where your student stands and chart an actionable roadmap toward dream college acceptances.",
+        "Schedule your Initial Consultation to understand where your student stands and chart a clear, practical plan for the years ahead.",
       bullets: [
-        "One-on-one Initial Consultation with senior advisors",
+        "One-on-one Initial Consultation with a senior counselor",
         "Assessment of student strengths, extracurricular profile, and goals",
         "Actionable roadmap tailored specifically to your family's timeline",
         "No pressure, transparent advising built on 'The Calm Way'",
@@ -791,7 +791,7 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
         quote:
           "Helen has been an absolute gift to our family over the past four years. From the beginning, she respected my daughter’s clarity of purpose and academic direction, supporting her goals rather than trying to reshape her into someone else for the sake of admissions optics.",
         author: "Sharon",
-        role: "Parent of Student Accepted to Washington University ED",
+        role: "Blue Stars Parent",
       },
     ],
   },
@@ -1001,7 +1001,7 @@ export const SERVICES_CATALOG: Record<string, ServiceDetail> = {
         quote:
           "Our sessions between San Francisco and Tel Aviv were an intellectual challenge, but also great fun. Dr. Morgenstern’s great advice and editing skills helped me outshine hundreds of graduate applicants and get accepted to all three programs!",
         author: "Dana",
-        role: "Blue Stars Student, Los Gatos High School",
+        role: "Blue Stars Student",
       },
     ],
   },

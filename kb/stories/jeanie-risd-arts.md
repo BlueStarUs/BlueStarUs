@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "With Blue Stars’ Guidance, I Was Admitted into My Dream School, RISD! (Jeanie)"
 resource: "/stories/jeanie-risd-arts"
-tags: ["RISD Dream School", "Gunn High School", "Art Portfolio", "Weekly Zoom Coaching", "Arts & Architecture"]
+tags: ["RISD Dream School", "Art Portfolio", "Weekly Zoom Coaching", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Gunn High School, Palo Alto, CA
+Blue Stars Student · Palo Alto, CA
 Palo Alto, CA
 Admitted to: Rhode Island School of Design (RISD)
 

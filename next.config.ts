@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 import { MIGRATION_REDIRECTS } from "./src/lib/redirects-data";
 
 const nextConfig: NextConfig = {
+  // The free workbook lives outside /public and is served only after the form is submitted.
+  outputFileTracingIncludes: {
+    "/api/workbook": ["./private/**/*"],
+  },
   images: {
     remotePatterns: [
       {

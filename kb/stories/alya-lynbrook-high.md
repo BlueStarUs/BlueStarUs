@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "A Fantastic Experience & Building Niche Academic Passions (Alya)"
 resource: "/stories/alya-lynbrook-high"
-tags: ["Lynbrook High", "STEM Competitions", "Independent Research", "Science Literacy", "STEM & Engineering"]
+tags: ["STEM Competitions", "Independent Research", "Science Literacy", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Lynbrook High School
+Blue Stars Student
 San Jose, CA
 Admitted to: Top STEM Programs & Independent Research
 

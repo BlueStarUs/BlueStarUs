@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Major in Media Studies and Join the Revolution!"
 description: "If you want a major that is intellectually challenging, interdisciplinary, and leads you to a leading and rapidly growing job market, major in Media Studies."
-resource: "/blogs/major-in-media-studies"
+resource: "/blog/major-in-media-studies"
 tags: ["Art Admissions", "Art School", "College Admissions Tips", "Undergraduate Majors and Minors"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -101,5 +101,5 @@ The emergence of Media Studies in its variety of forms marks an interesting tran
 
 Like the Public Health major, Media Studies is pushing higher ed forward.
 
-Want help getting into college and choosing the right college major? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help getting into college and choosing the right college major? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

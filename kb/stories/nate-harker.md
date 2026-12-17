@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Having Someone to Talk to and Trust Reduced Admissions Stress (Nate)"
 resource: "/stories/nate-harker"
-tags: ["The Harker School", "Stress-Free Process", "Top School Admit", "Life Advice", "Ivy League & Elite"]
+tags: ["Stress-Free Process", "Top School Admit", "Life Advice", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, The Harker School
+Blue Stars Student
 San Jose, CA
 Admitted to: Top-Choice College (The Harker School)
 

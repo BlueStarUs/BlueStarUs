@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: How to Get the Most Out of Your College Visits"
 description: "A college visit is a great way to get a feel for a campus environment, especially those aspects outside the classroom"
-resource: "/blogs/how-to-get-the-most-out-of-your-college-visits"
+resource: "/blog/how-to-get-the-most-out-of-your-college-visits"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

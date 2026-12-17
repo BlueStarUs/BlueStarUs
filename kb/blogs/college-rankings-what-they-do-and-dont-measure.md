@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Rankings: What They Do - and Don't - Measure"
 description: "We're going \"behind the curtain\" of college rankings, looking most closely at the US News rankings, so parents and students know what rankings are - and aren't"
-resource: "/blogs/college-rankings-what-they-do-and-dont-measure"
+resource: "/blog/college-rankings-what-they-do-and-dont-measure"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

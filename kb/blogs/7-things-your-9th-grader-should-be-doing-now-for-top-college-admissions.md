@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "7 Things Your 9th Grader Should Be Doing NOW for Top College Admissions"
 description: "If you dream of your child securing top college admissions at prestigious institutions like Stanford, Harvard, or UC Berkeley, serious planning starting in ninth grade is a must."
-resource: "/blogs/7-things-your-9th-grader-should-be-doing-now-for-top-college-admissions"
+resource: "/blog/7-things-your-9th-grader-should-be-doing-now-for-top-college-admissions"
 tags: ["College Planning", "College Admissions Tips", "College Planning", "Ivy League"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

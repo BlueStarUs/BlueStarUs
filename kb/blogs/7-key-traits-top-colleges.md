@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "7 Core Personality Traits that Impress Top Colleges (It's Not What You Think!)"
 description: "Why is it so important for students to show that they're a humanist to an elite college? For starters, grades and test scores have come to matter less and less in competitive admissions."
-resource: "/blogs/7-key-traits-top-colleges"
+resource: "/blog/7-key-traits-top-colleges"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

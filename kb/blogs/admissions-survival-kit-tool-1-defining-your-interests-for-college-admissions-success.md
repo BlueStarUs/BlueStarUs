@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Defining Your Interests for College Admissions Success"
 description: "Welcome to the Blue Stars College Admissions Survival Kit - Your powerful insider toolkit for getting into the school of your dreams!"
-resource: "/blogs/admissions-survival-kit-tool-1-defining-your-interests-for-college-admissions-success"
+resource: "/blog/admissions-survival-kit-tool-1-defining-your-interests-for-college-admissions-success"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -53,4 +53,4 @@ Need help? Check out our Interest Exploration Tools - you'll be on the path to y
 - Track your insights in an "Interests Journal," on a spreadsheet, or in Evernote
 
 If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you a free in-depth assessment .
-Book A Free Meeting Today!
+Book A Meeting Today!

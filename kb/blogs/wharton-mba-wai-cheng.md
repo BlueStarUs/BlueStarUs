@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Meet Blue Stars Counselor Wai Cheng"
 description: "Meet Wai Cheng, a Wharton MBA graduate, who offers expert college admissions counseling, guiding students to top-tier universities like MIT, Stanford, and Yale."
-resource: "/blogs/wharton-mba-wai-cheng"
+resource: "/blog/wharton-mba-wai-cheng"
 tags: ["Expert Interviews", "Expert Interviews", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

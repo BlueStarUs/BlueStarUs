@@ -70,7 +70,7 @@ const CORE_AREAS_DATA: CoreAreaItem[] = [
 export function CoreAreasSection() {
   return (
     <section id="core-areas" className="relative w-full bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-[1160px] px-6 sm:px-10 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] gap-10 lg:gap-20">
+      <div className="bs-container grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] gap-10 lg:gap-20">
         <div className="lg:sticky lg:top-28 self-start">
           <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
             Personal growth leads the way
@@ -83,9 +83,9 @@ export function CoreAreasSection() {
             dimensions that lead to strong applications and meaningful lives.
           </p>
         </div>
-        <ol className="border-t border-[#e6dfd3]">
+        <ol className="border-t border-brand-border">
           {CORE_AREAS_DATA.map((area, i) => (
-            <li key={area.id} className="border-b border-[#e6dfd3]">
+            <li key={area.id} className="border-b border-brand-border">
               <Link href={area.href} className="group grid grid-cols-[48px_minmax(0,1fr)] gap-4 sm:gap-6 py-7">
                 <span className="font-display text-[18px] text-brand-blue pt-1">{String(i + 1).padStart(2, "0")}</span>
                 <span>

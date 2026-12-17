@@ -70,9 +70,9 @@ async function checkRedirects() {
   const rules = JSON.parse(readFileSync(new URL("../redirects/redirect-map.json", import.meta.url), "utf8"));
   const cases = [];
   for (const r of rules) {
-    const sample = r.source.replace(/\/:path\*$/, "/some-old-subpage").replace(/:(\w+)\*?/g, "sample");
-    // A destination that reuses a captured segment (e.g. /blogs/:slug*) gets the same sample.
-    const destination = r.destination.replace(/:(\w+)\*?/g, "sample");
+    const sample = r.source.replace(/\/:path\*$/, "/some-old-subpage").replace(/:(\w+)(\([^)]*\))?\*?/g, "sample");
+    // A destination that reuses a captured segment (e.g. /blog/:slug*) gets the same sample.
+    const destination = r.destination.replace(/:(\w+)(\([^)]*\))?\*?/g, "sample");
     cases.push({ rule: { ...r, destination }, path: sample }, { rule: { ...r, destination }, path: `${sample}/` });
   }
   let ok = 0;
@@ -92,7 +92,7 @@ async function checkRedirects() {
     }
     const got = normalise(stripOrigin(res.final));
     if (got !== normalise(want)) return fail(`redirect ${path}: ended at ${got}, expected ${want}`);
-    // /blogs/sample is a made-up slug, so only real destinations must load.
+    // /blog/sample is a made-up slug, so only real destinations must load.
     if (res.status !== 200 && !/sample/.test(want)) return fail(`redirect ${path}: destination ${want} returned ${res.status}`);
     ok++;
   });

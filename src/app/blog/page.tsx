@@ -7,7 +7,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { BLOG_POSTS } from "@/lib/blogs-data";
 
 // The listing never shows full article bodies, so leave them out of the page payload
-// (they made /blogs about 0.5 MB of HTML on its own).
+// (they made /blog about 0.5 MB of HTML on its own).
 const LISTING_POSTS = BLOG_POSTS.map(({ contentHtml: _contentHtml, ...post }) => post);
 
 export const metadata: Metadata = {
@@ -15,19 +15,19 @@ export const metadata: Metadata = {
   description:
     "Actionable college admissions insights, Ivy League acceptance strategies, UC PIQ breakdowns, and academic planning advice from expert counselors.",
   alternates: {
-    canonical: "https://bluestars.us/blogs",
+    canonical: "https://bluestars.us/blog",
   },
   openGraph: {
     title: "College Admissions Blog & Strategy Guides | Blue Stars",
     description:
       "Actionable college admissions insights, Ivy League acceptance strategies, UC PIQ breakdowns, and academic planning advice from expert counselors.",
-    url: "https://bluestars.us/blogs",
+    url: "https://bluestars.us/blog",
     images: [
       {
         url: "/images/blogs/blogs1.png",
         width: 1200,
         height: 630,
-        alt: "Blue Stars Admissions Consulting Blogs & Insights",
+        alt: "Blue Stars Admissions Consulting blog",
       },
     ],
   },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 export default function BlogsPage() {
   const breadcrumbItems = [
     { name: "Home", url: "/" },
-    { name: "Blogs & Insights", url: "/blogs" },
+    { name: "Blog", url: "/blog" },
   ];
 
   return (
@@ -51,7 +51,7 @@ export default function BlogsPage() {
       <BreadcrumbJsonLd items={breadcrumbItems} />
       {/* Short, Compact Breadcrumb Hero */}
       <BreadcrumbHero
-        breadcrumbs={[{ label: "Blogs & Insights" }]}
+        breadcrumbs={[{ label: "Blog" }]}
         classic
         badge="EXPERT ADMISSIONS INSIGHTS"
         title="Admissions Insights, Guides & Strategies"

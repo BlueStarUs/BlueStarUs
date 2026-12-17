@@ -34,15 +34,15 @@ export function TeamMembersGrid({ members }: TeamMembersGridProps) {
   };
 
   return (
-    <div className="grid grid-cols-1 items-start gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-1 items-start gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
       {members.map((member) => {
         const isExpanded = !!expandedMembers[member.name];
         const bioId = `bio-${member.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 
         return (
           <article key={member.name} className="mx-auto flex w-full max-w-[300px] flex-col sm:max-w-none">
-            {/* Arched portrait on ivory, matching the homepage team section */}
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-[999px] rounded-b-[6px] bg-[#f3eee5]">
+            {/* Matching square headshots, same crop as the homepage team section */}
+            <div className="relative aspect-square w-full overflow-hidden rounded-[10px] bg-[#DCE9EF]">
               <Image
                 src={member.image}
                 alt={member.name}
@@ -54,7 +54,7 @@ export function TeamMembersGrid({ members }: TeamMembersGridProps) {
 
             <div className="flex flex-1 flex-col pt-5">
               <div className="flex items-start justify-between gap-3">
-                <h3 className="font-display text-[24px] leading-tight !font-medium text-brand-ink">{member.name}</h3>
+                <h3 className="font-display font-semibold !text-[22px] leading-tight text-brand-ink">{member.name}</h3>
                 {member.linkedin && (
                   <a
                     href={member.linkedin}
@@ -67,20 +67,20 @@ export function TeamMembersGrid({ members }: TeamMembersGridProps) {
                   </a>
                 )}
               </div>
-              <p className="mt-2 text-[11.5px] font-semibold uppercase tracking-[0.16em] text-brand-blue">{member.role}</p>
-              <p className="mt-3 text-[14px] leading-[1.55] text-[#4a5568]">{member.credentials}</p>
+              <p className="mt-1.5 text-[15px] font-semibold !text-brand-royal">{member.role}</p>
+              <p className="mt-1.5 text-[15px] leading-[1.55] !text-brand-caption">{member.credentials}</p>
 
-              <div className="mt-4 border-t border-[#ece6db] pt-4">
+              <div className="mt-4 border-t border-brand-border pt-4">
                 <p
                   id={bioId}
-                  className={cn("text-[14.5px] leading-[1.65] text-[#4a5568]", !isExpanded && "line-clamp-3")}
+                  className={cn("text-[16px] leading-[1.6]", !isExpanded && "line-clamp-4")}
                 >
                   {member.bio}
                 </p>
                 <button
                   type="button"
                   onClick={() => toggleMember(member.name)}
-                  className="mt-2 inline-flex cursor-pointer select-none items-center gap-1.5 text-[13.5px] font-semibold text-brand-ink underline decoration-brand-mint decoration-2 underline-offset-[5px] hover:text-brand-blue"
+                  className="bs-link mt-2 cursor-pointer text-[15px]"
                   aria-expanded={isExpanded}
                   aria-controls={bioId}
                 >

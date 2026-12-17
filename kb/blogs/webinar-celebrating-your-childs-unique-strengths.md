@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - Celebrating Your Child's Unique Strengths"
 description: "What a treat it was to converse with Dr. Irena Smith, author of the newly published memoir, The Golden Ticket: A Life in College Admissions Essays, about celebrating your child's unique strengths earlier this week!"
-resource: "/blogs/webinar-celebrating-your-childs-unique-strengths"
+resource: "/blog/webinar-celebrating-your-childs-unique-strengths"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

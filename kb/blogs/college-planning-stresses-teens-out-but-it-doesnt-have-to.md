@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Planning Stresses Teens Out, But It Doesn't Have To"
 description: "If ever there were a universal trigger for teen stress and parent-teen strife in today's society, it's the prospect of college admissions."
-resource: "/blogs/college-planning-stresses-teens-out-but-it-doesnt-have-to"
+resource: "/blog/college-planning-stresses-teens-out-but-it-doesnt-have-to"
 tags: ["Student Well-Being", "How Democratizing College Coaching Tackles Key Problems Plaguing Today’s Teens"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -46,4 +46,4 @@ Because no societal institution - neither secondary education, nor the family, n
 
 As a result, most American teens lack virtually all the resources they need to develop themselves uniquely and independently. Yet that is exactly what they need to become successful adults. College readiness haunts teens who feel rudderless in tumultuous waters with no clear anchors. They feel unequipped and unprepared for the coming challenge, they are right, and they know they are right. This extreme level of indeterminacy combined with a perceived sense of neglect by those around them, from my observational standpoint, contributes to high (even crippling) levels of anxiety in teens.How can we help teens avoid this unnecessary stress and coach them in these vital life skills? Well, first, let's find out what teens themselves say they need to prepare for college with confidence and calm. Find out about our market research in the next blog post.
 
-Book A Free Meeting Today!
+Book A Meeting Today!

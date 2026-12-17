@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - Prepare for a Career in AI as a High Schooler"
 description: "Ready to embark on a future where technology and humanity converge? Dive into the world of AI with our webinar: \"Prepare for a Career in AI\"!"
-resource: "/blogs/webinar-prepare-for-a-career-in-ai-as-a-high-schooler"
+resource: "/blog/webinar-prepare-for-a-career-in-ai-as-a-high-schooler"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

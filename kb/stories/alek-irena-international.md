@@ -5,11 +5,11 @@ resource: "/stories/alek-irena-international"
 tags: ["International Student", "Country of Georgia", "Timezone Flexibility", "Two-Year Journey", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Parents (International)
+Blue Stars Parents · International
 Georgia (Country)
 Admitted to: Top US University (International Success)
 
