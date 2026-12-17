@@ -1,11 +1,11 @@
 ---
 type: "Success Story"
-title: "Exceptionally Adept at Connecting with Students at a Deeper Level (Amy R.)"
+title: "Exceptionally Adept at Connecting with Students at a Deeper Level (Amy)"
 resource: "/stories/amy-r-parent-connection"
 tags: ["Deep Connection", "Computer Science", "Creative Writing Portfolio", "Parent Perspective", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

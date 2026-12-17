@@ -6,7 +6,7 @@ tags: ["consultation", "process", "getting started", "booking"]
 x-bluestars-aliases: ["book a call", "schedule", "free consultation", "initial consultation", "strategy consultation", "how to start", "next steps", "sign up", "get started", "appointment", "meeting"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Our process
 
@@ -17,7 +17,7 @@ generated:
 
 # How does the consultation process work?
 
-You start by booking a complimentary 30-minute Initial Consultation so we can learn about your student's profile and family goals. This is followed by a 75-minute in-depth Strategy Consultation where we diagnose strengths, evaluate transcripts, and present an actionable college roadmap.
+You start by booking an Initial Consultation so we can learn about your student's profile and family goals. This is followed by a 75-minute in-depth Strategy Consultation where we diagnose strengths, evaluate transcripts, and present an actionable college roadmap.
 
 # Do you help with international college applications?
 

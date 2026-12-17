@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Applying to Art School for a BFA"
 description: "If you are reading this, you're probably ignoring your parents' wishes and following your passion for art by applying to art school for a BFA."
-resource: "/blogs/applying-to-art-school-for-a-bfa"
+resource: "/blog/applying-to-art-school-for-a-bfa"
 tags: ["Art Admissions", "Art School", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -97,5 +97,5 @@ As for your artist statement-and again, I can't stress this enough-scrutinize th
 
 More on successful artist statements in a future post, so stay tuned……For now, if you are just beginning to think about art school, you already have your work cut out for you. Be thorough in your research, but also try to enjoy the experience of finding the right school for you. "Get into" your future; don't be scared of it.
 
-Want help applying to a top art school? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help applying to a top art school? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

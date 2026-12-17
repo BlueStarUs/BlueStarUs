@@ -1,11 +1,11 @@
 ---
 type: "Blog Post"
 title: "Stanford Blog Reflections"
-resource: "/blogs/stanford-blog-reflections"
+resource: "/blog/stanford-blog-reflections"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

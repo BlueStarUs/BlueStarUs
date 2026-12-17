@@ -24,8 +24,8 @@ const STEPS = [
 /** Contact page: the boutique promise. Who is behind the inbox and what happens next. */
 export function ContactBoutique() {
   return (
-    <section className="relative w-full bg-brand-ivory py-14 sm:py-20">
-      <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
+    <section className="relative w-full bg-white bs-section">
+      <div className="bs-container">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
           {/* Who is behind the inbox */}
           <div>
@@ -72,9 +72,9 @@ export function ContactBoutique() {
             <p className="mb-5 font-sans text-[11.5px] font-semibold uppercase tracking-[0.22em] text-brand-blue">
               What happens next
             </p>
-            <ol className="border-t border-[#e3dccf]">
+            <ol className="border-t border-brand-border">
               {STEPS.map((step, i) => (
-                <li key={step.title} className="flex gap-5 border-b border-[#e3dccf] py-6 sm:gap-7">
+                <li key={step.title} className="flex gap-5 border-b border-brand-border py-6 sm:gap-7">
                   <span className="w-12 flex-shrink-0 font-display text-[38px] leading-none text-brand-blue/70 sm:w-14 sm:text-[44px]">
                     {String(i + 1).padStart(2, "0")}
                   </span>

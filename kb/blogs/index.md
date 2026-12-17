@@ -14,7 +14,7 @@
 * [Amherst College Tour](amherst-college-tour.md) - Blog Post
 * [5 College Admissions Tips for STEM Students](5-college-admissions-tips-for-stem-students.md) - Blog Post
 * [16 Things Your 11th-Grader Should Be Doing NOW for Top College Admissions](16-things-your-11th-grader-should-be-doing-now-for-top-college-admissions.md) - Blog Post
-* [11x Higher Than Stanford's Own Admission Rate: It's the Blue Stars Way!](11x-higher-than-standfords-own-admission-rate.md) - Blog Post
+* [11x Higher Than Stanford's Own Admission Rate: It's the Blue Stars Way!](11x-higher-than-stanfords-own-admission-rate.md) - Blog Post
 * [Brown ED, 3 Cornell Admits, Berkeley, Duke, NYU Stern, and more! Highlights from Our 2025 Successes](brown-ed-3-cornell-admits-berkeley-duke-nyu-stern-and-more-highlights-from-our-2025-successes-ivy-league-acceptances.md) - Blog Post
 * [Dream Schools are for Everyone!](dream-schools-are-for-everyone.md) - Blog Post
 * [How do you get students to write amazing admissions essays?](how-do-you-get-students-to-write-amazing-admissions-essays-2.md) - Blog Post

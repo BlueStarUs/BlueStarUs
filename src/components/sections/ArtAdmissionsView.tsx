@@ -217,10 +217,10 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       />
 
       {/* 2. Top Key Stats Bar */}
-      <section className="border-b border-[#e9e3d8] bg-[#f5f1ea] py-6 sm:py-8">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="border-b border-brand-border bg-brand-mist py-6 sm:py-8">
+        <div className="bs-container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            <div className="bg-white rounded-[5px] p-4 sm:p-5 border border-[#e9e3d8] shadow-xs text-center">
+            <div className="bg-white rounded-[6px] p-4 sm:p-5 border border-brand-border text-center">
               <span className="block text-2xl sm:text-3xl font-extrabold text-brand-navy font-heading">
                 15+ Years
               </span>
@@ -228,7 +228,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 Creative Admissions Mentorship
               </span>
             </div>
-            <div className="bg-white rounded-[5px] p-4 sm:p-5 border border-[#e9e3d8] shadow-xs text-center">
+            <div className="bg-white rounded-[6px] p-4 sm:p-5 border border-brand-border text-center">
               <span className="block text-2xl sm:text-3xl font-extrabold text-brand-blue font-heading">
                 MFA Led
               </span>
@@ -236,7 +236,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 Contemporary Art Faculty Direction
               </span>
             </div>
-            <div className="bg-white rounded-[5px] p-4 sm:p-5 border border-[#e9e3d8] shadow-xs text-center">
+            <div className="bg-white rounded-[6px] p-4 sm:p-5 border border-brand-border text-center">
               <span className="block text-2xl sm:text-3xl font-extrabold text-brand-navy font-heading">
                 12–20
               </span>
@@ -244,7 +244,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 Curated Works per SlideRoom Portfolio
               </span>
             </div>
-            <div className="bg-white rounded-[5px] p-4 sm:p-5 border border-[#e9e3d8] shadow-xs text-center">
+            <div className="bg-white rounded-[6px] p-4 sm:p-5 border border-brand-border text-center">
               <span className="block text-2xl sm:text-3xl font-extrabold text-[#2F9E5C] font-heading">
                 Top BFA &amp; MFA
               </span>
@@ -258,7 +258,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
 
       {/* 3. Hero Feature 1: Let's Get Your Teen Ready for the Art Program of Their Dreams */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
@@ -313,7 +313,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                   href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-xs hover:shadow-sm"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200"
                 >
                   <span>Book Your Initial Consultation</span>
                   <ArrowRight className="w-4 h-4" />
@@ -322,7 +322,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             </div>
 
             {/* Right Image Container */}
-            <div className="relative rounded-[5px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] group aspect-[4/3] bg-[#f5f1ea]">
+            <div className="relative rounded-[6px] overflow-hidden border border-brand-border group aspect-[4/3] bg-brand-mist">
               <Image
                 src="/images/services/others_images/Dream_art_Programs.png"
                 alt="Student developing art portfolio for dream college admissions"
@@ -331,9 +331,9 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0A3D6B]/50 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[5px] bg-white/90 backdrop-blur-md border border-white/40">
+              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[6px] bg-white/90 backdrop-blur-md border border-white/40">
                 <span className="block text-xs font-bold text-brand-navy font-heading">
-                  Dream College Art Portfolio Mentorship
+                  Art portfolio mentorship
                 </span>
                 <span className="block text-[11px] text-brand-text font-sans">
                   Structured studio guidance that turns creative ideas into admissions offers.
@@ -345,8 +345,8 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       </section>
 
       {/* 4. Hero Feature 2: Creating a Successful Artistic Profile — Start Early to Get Ahead */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-white border-y border-brand-border">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
@@ -355,7 +355,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-14 xl:gap-16 items-center"
           >
             {/* Left Image Container */}
-            <div className="relative rounded-[5px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] group aspect-[4/3] bg-[#f5f1ea] order-2 lg:order-1">
+            <div className="relative rounded-[6px] overflow-hidden border border-brand-border group aspect-[4/3] bg-brand-mist order-2 lg:order-1">
               <Image
                 src="/images/services/others_images/Early_art_Development.png"
                 alt="Early high school art development and sketchbook mentorship"
@@ -364,7 +364,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0A3D6B]/50 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[5px] bg-white/90 backdrop-blur-md border border-white/40">
+              <div className="absolute bottom-4 left-4 right-4 p-3 rounded-[6px] bg-white/90 backdrop-blur-md border border-white/40">
                 <span className="block text-xs font-bold text-brand-navy font-heading">
                   Early Artistic Profile Cultivation
                 </span>
@@ -395,7 +395,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                 Guided by &ldquo;The Calm Way,&rdquo; we structure the entire multi-year timeline into manageable, exciting milestones—preventing senior-year panic and giving your teen the space to take creative risks that truly stand out.
               </p>
 
-              <div className="p-4 rounded-[5px] bg-white border border-[#e9e3d8] shadow-xs mb-8">
+              <div className="p-4 rounded-[6px] bg-white border border-brand-border mb-8">
                 <h4 className="text-sm font-bold text-brand-navy font-heading mb-2 flex items-center gap-2">
                   <Sparkles className="w-4 h-4 text-brand-blue" />
                   <span>The Blue Stars Advantage for Young Artists</span>
@@ -414,7 +414,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
 
       {/* 5. Specialized Art Consulting Services (3 Cards: BFA, High School Mentorship, MFA) */}
       <PhotoBackdropSection image="/images/services/others_images/Dream_art_Programs.png" className="py-14 sm:py-18 lg:py-22">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <BackdropHeading kicker="Tailored programs" title="3 Ways We Can Pave a Successful Path to College Art Programs" intro="From early high school portfolio cultivation to senior BFA/BA applications and advanced MFA graduate advising." />
 
           <motion.div
@@ -428,7 +428,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               <motion.div
                 key={item.title}
                 variants={cardItemVariants}
-                className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all duration-300 hover:-translate-y-1.5 p-6 flex flex-col justify-between group"
+                className="bg-white rounded-[6px] border border-brand-border transition-all duration-300 hover:-translate-y-1.5 p-6 flex flex-col justify-between group"
               >
                 <div>
                   <span className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-ink/70 font-heading mb-3">
@@ -443,7 +443,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                     {item.description}
                   </p>
 
-                  <div className="space-y-2.5 pt-4 border-t border-[#e9e3d8] mb-6">
+                  <div className="space-y-2.5 pt-4 border-t border-brand-border mb-6">
                     {item.bullets.map((b) => (
                       <div key={b} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-brand-navy font-sans leading-snug">
                         <BlueCircleCheck className="w-4 h-4 flex-shrink-0 mt-0.5" />
@@ -460,12 +460,12 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       </PhotoBackdropSection>
 
       {/* 6. The STARS Method for Art Admissions */}
-      <section className="py-14 sm:py-18 lg:py-22 bg-[#073d63] text-white relative overflow-hidden">
+      <section className="py-14 sm:py-18 lg:py-22 bg-brand-deepTeal text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-[#073d63] via-[#094c79]/95 to-[#0c5989]/90 z-0" />
 
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="bs-container relative z-10">
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
               <span>THE BLUE STARS FORMULA</span>
             </div>
 
@@ -482,10 +482,10 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
             {STARS_METHOD_STEPS.map((s) => (
               <div
                 key={s.letter}
-                className="bg-white/10 backdrop-blur-md rounded-[5px] p-5 border border-white/15 hover:bg-white/15 transition-all duration-200 flex flex-col justify-between"
+                className="bg-white/10 backdrop-blur-md rounded-[6px] p-5 border border-white/15 hover:bg-white/15 transition-all duration-200 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-[5px] bg-[#38bdf8] text-brand-navy font-extrabold text-xl font-heading grid place-items-center mb-3 shadow-xs">
+                  <div className="w-10 h-10 rounded-[6px] bg-[#38bdf8] text-brand-navy font-extrabold text-xl font-heading grid place-items-center mb-3">
                     {s.letter}
                   </div>
                   <span className="inline-block px-2 py-0.5 rounded-[4px] bg-white/20 text-[#bfe2fa] text-[10px] font-bold font-heading mb-2">
@@ -505,13 +505,13 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       </section>
 
       {/* 7. Featured Student Testimonial: Jeanie (Admitted to RISD) */}
-      <section className="py-14 sm:py-18 bg-white border-b border-[#e9e3d8]">
+      <section className="py-14 sm:py-18 bg-white border-b border-brand-border">
         <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-6 sm:p-10 shadow-[0_1px_3px_rgba(18,48,90,0.05)] relative overflow-hidden">
-            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6 pb-4 border-b border-[#e9e3d8]">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] text-xs font-bold font-heading">
+          <div className="bg-white rounded-[6px] border border-brand-border p-6 sm:p-10 relative overflow-hidden">
+            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6 pb-4 border-b border-brand-border">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-brand-mist text-[#2F9E5C] text-xs font-bold font-heading">
                 <Award className="w-3.5 h-3.5" />
-                <span>Admitted to Dream School: Rhode Island School of Design (RISD)</span>
+                <span>Admitted to Rhode Island School of Design (RISD)</span>
               </div>
               <div className="flex items-center gap-1" aria-label="5 out of 5 stars">
                 {[...Array(5)].map((_, i) => (
@@ -526,7 +526,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               &ldquo;When I first started working with Blue Stars, I wasn&apos;t completely sure I wanted to pursue art. She encouraged me to immerse myself in the art world by visiting art museums and listening to podcasts. These engaging activities inspired me, and I became more passionate about studying art in the future. With Blue Stars&apos; guidance during the college admissions process, <strong>I was admitted into my dream school, RISD!</strong> It became easier to complete everything once it was broken down into specific tasks. Blue Stars gave me lots of excellent feedback on my essays, and I became more confident in what I wanted to convey in my writing.&rdquo;
             </p>
 
-            <div className="flex items-center justify-between gap-4 pt-4 border-t border-[#e9e3d8]">
+            <div className="flex items-center justify-between gap-4 pt-4 border-t border-brand-border">
               <div>
                 <span className="block text-base font-bold text-brand-navy font-heading">
                   Jeanie
@@ -549,7 +549,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
 
       {/* 8. 4-Step Roadmap to College Art Admissions */}
       <section className="py-14 sm:py-18 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-10 sm:mb-14">
             <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading mb-2">
               HOW TO GET STARTED
@@ -560,7 +560,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            <div className="bg-[#f5f1ea] rounded-[5px] p-5 sm:p-6 border border-[#e9e3d8] shadow-xs">
+            <div className="bg-brand-mist rounded-[6px] p-5 sm:p-6 border border-brand-border">
               <span className="block text-sm font-extrabold text-brand-blue font-heading mb-1">
                 STEP 01
               </span>
@@ -572,7 +572,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               </p>
             </div>
 
-            <div className="bg-[#f5f1ea] rounded-[5px] p-5 sm:p-6 border border-[#e9e3d8] shadow-xs">
+            <div className="bg-brand-mist rounded-[6px] p-5 sm:p-6 border border-brand-border">
               <span className="block text-sm font-extrabold text-brand-blue font-heading mb-1">
                 STEP 02
               </span>
@@ -584,7 +584,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               </p>
             </div>
 
-            <div className="bg-[#f5f1ea] rounded-[5px] p-5 sm:p-6 border border-[#e9e3d8] shadow-xs">
+            <div className="bg-brand-mist rounded-[6px] p-5 sm:p-6 border border-brand-border">
               <span className="block text-sm font-extrabold text-brand-blue font-heading mb-1">
                 STEP 03
               </span>
@@ -596,7 +596,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
               </p>
             </div>
 
-            <div className="bg-[#f5f1ea] rounded-[5px] p-5 sm:p-6 border border-[#e9e3d8] shadow-xs">
+            <div className="bg-brand-mist rounded-[6px] p-5 sm:p-6 border border-brand-border">
               <span className="block text-sm font-extrabold text-brand-blue font-heading mb-1">
                 STEP 04
               </span>
@@ -612,8 +612,8 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       </section>
 
       {/* 9. FAQs */}
-      <section className="py-14 sm:py-18 bg-white border-t border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-14 sm:py-18 bg-white border-t border-brand-border">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-14 items-start">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -655,11 +655,11 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
       {/* 10. Consultation CTA Banner with Student Cutout */}
       <section className="relative w-full py-12 sm:py-16 lg:py-20 bg-white overflow-hidden">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-4">
-          <div className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden">
+          <div className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>READY TO ELEVATE YOUR ART PORTFOLIO?</span>
                 </div>
 
@@ -690,7 +690,7 @@ export function ArtAdmissionsView({ service }: ArtAdmissionsViewProps) {
                   href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[5px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-[15px] font-heading shadow-[0_8px_24px_rgba(0,0,0,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group"
+                  className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-[15px] font-heading hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group"
                 >
                   <span>Book Your Initial Consultation</span>
                   <ArrowRight className="w-4 h-4 text-brand-navy transition-transform duration-200 group-hover:translate-x-1" />

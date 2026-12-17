@@ -36,26 +36,27 @@ const GET_STARTED_STEPS: ProcessStepItem[] = [
 
 export function Process() {
   return (
-    <section id="planning" className="relative w-full bg-brand-ivory py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-[1160px] px-6 sm:px-10">
-        <div className="max-w-[640px] mb-14">
-          <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">
-            How we work with your family
-          </p>
-          <h2 className="text-[32px] sm:text-[42px] leading-[1.1] text-brand-ink mb-5">
-            From a first conversation to a lasting partnership
-          </h2>
-          <p className="text-[16px] leading-[1.7] text-[#5b6472]">
+    <section id="planning" className="relative w-full bg-white bs-section">
+      <div className="bs-container">
+        <div className="max-w-[680px] mb-10">
+          <p className="bs-label mb-3">How we work with your family</p>
+          <h2 className="bs-h2 mb-4">From a first conversation to a lasting partnership</h2>
+          <p className="bs-lead">
             We take on a limited number of families, so we start by making sure we are the right fit for each other.
           </p>
         </div>
 
-        <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-12">
+        <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
           {GET_STARTED_STEPS.map((s) => (
-            <li key={s.stepNumber} className="border-t border-brand-ink/25 pt-6">
-              <span className="block font-display text-[40px] leading-none text-brand-blue mb-5">{s.stepNumber}</span>
-              <h3 className="font-display !text-brand-ink text-[21px] leading-snug !font-medium mb-3">{s.title}</h3>
-              <p className="text-[14.5px] leading-[1.7] text-[#5b6472]">{s.description}</p>
+            <li key={s.stepNumber}>
+              <span
+                className="grid place-items-center w-9 h-9 rounded-full bg-brand-royal text-white text-[15px] font-semibold mb-4"
+                aria-hidden="true"
+              >
+                {Number(s.stepNumber)}
+              </span>
+              <h3 className="font-display font-semibold !text-[21px] leading-snug text-brand-ink mb-2">{s.title}</h3>
+              <p className="text-[16px] leading-[1.6] text-brand-body">{s.description}</p>
             </li>
           ))}
         </ol>

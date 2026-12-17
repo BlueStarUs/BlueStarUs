@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Finding the Best Way to Show Your Unique and Desirable Aspects (Nathan)"
 resource: "/stories/nathan-monta-vista"
-tags: ["Monta Vista High", "Strategic Knowledge", "Holistic Profile", "Essay Positioning", "STEM & Engineering"]
+tags: ["Strategic Knowledge", "Holistic Profile", "Essay Positioning", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Monta Vista High School
+Blue Stars Student
 Cupertino, CA
 Admitted to: Top Universities (Holistic Strategy)
 

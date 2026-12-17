@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "School Selection: The Key to a Brilliant Future (Plus Sample Perfect School List)"
 description: "Admissions time is here and you want to get into the best school possible. Decisions, decisions!"
-resource: "/blogs/school-selection"
+resource: "/blog/school-selection"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -120,5 +120,5 @@ Don't forget, however, that it is important to consider "fit" for your interests
 
 Applying to college is a great challenge. After all, your future is at stake. Get yourself out of the haze and gain control! Think of yourself as the project director of your own life! Be systematic and stay informed. Assess your strengths and weaknesses as objectively as you can. Be specific about your academic and career goals. Stay creative and flexible. Keep your eye on the target and make sure that all of the specific components fit into your overall vision. With a precise master plan, those thick envelopes should be coming your way!
 
-Want additional help with the college selection process? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want additional help with the college selection process? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

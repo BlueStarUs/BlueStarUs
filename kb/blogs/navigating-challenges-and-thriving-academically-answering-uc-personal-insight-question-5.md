@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Navigating Challenges and Thriving Academically: Answering UC Personal Insight Question 5"
 description: "UC Personal Insight Question 5 provides you with the unique opportunity to not only narrate a pivotal moment in your life but also to showcase your growth"
-resource: "/blogs/navigating-challenges-and-thriving-academically-answering-uc-personal-insight-question-5"
+resource: "/blog/navigating-challenges-and-thriving-academically-answering-uc-personal-insight-question-5"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

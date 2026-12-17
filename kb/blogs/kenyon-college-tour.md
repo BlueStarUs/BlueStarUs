@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Kenyon College Tour"
 description: "Blue Stars founder Amy Morgenstern tours Kenyon College in Ohio."
-resource: "/blogs/kenyon-college-tour"
+resource: "/blog/kenyon-college-tour"
 tags: ["College Tours", "College Tours"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

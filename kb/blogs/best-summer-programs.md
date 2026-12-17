@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Dr. M's 10 Favorite Summer Programs"
 description: "Applying to summer programs is the perfect way to practice in advance what it is like to apply to college."
-resource: "/blogs/best-summer-programs"
+resource: "/blog/best-summer-programs"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -111,8 +111,8 @@ The Summer Research Academies offer a dynamic, 4-week summer program that introd
 
 Be sure to also check out this in-depth article on the Best Art Schools In The World . It's an advanced and updated guide with more than 2,500+ words and with more than 35+ universities to pick from.
 
-Best Art Schools In The World Interested in learning more about our services? Contact us or schedule a free meeting with a Blue Stars counselor now!
-Book A Free Meeting Today! Article References
+Best Art Schools In The World Interested in learning more about our services? Contact us or schedule a meeting with a Blue Stars counselor now!
+Book A Meeting Today! Article References
 
 - Most, if not all, of these programs offer financial aid, so be sure to look for information on each website.
 

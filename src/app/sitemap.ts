@@ -40,13 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
-      url: `${baseUrl}/stories`,
-      lastModified: new Date("2026-11-10T00:00:00.000Z"),
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/blogs`,
+      url: `${baseUrl}/blog`,
       lastModified: new Date("2026-11-12T00:00:00.000Z"),
       changeFrequency: "daily",
       priority: 0.9,
@@ -88,22 +82,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.75,
     },
     {
-      url: `${baseUrl}/videos`,
-      lastModified: new Date("2026-11-10T00:00:00.000Z"),
-      changeFrequency: "monthly",
-      priority: 0.75,
-    },
-    {
       url: `${baseUrl}/events`,
       lastModified: new Date("2026-11-10T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/art-admissions`,
-      lastModified: new Date("2026-11-10T00:00:00.000Z"),
-      changeFrequency: "monthly",
-      priority: 0.8,
     },
     {
       url: `${baseUrl}/free-workbook`,
@@ -144,7 +126,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
 
     return {
-      url: `${baseUrl}/blogs/${post.slug}`,
+      url: `${baseUrl}/blog/${post.slug}`,
       lastModified: date,
       changeFrequency: "monthly",
       priority: post.featured ? 0.8 : 0.7,

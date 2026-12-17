@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Comparing Art Colleges: Where to Start and What to Look For (Part II)"
 description: "Among the many factors that will inform your decision, here are three important ones to consider when looking at art colleges:"
-resource: "/blogs/comparing-art-colleges-2"
+resource: "/blog/comparing-art-colleges-2"
 tags: ["Art Admissions", "Art School"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -54,4 +54,4 @@ So - does your program require any professional development training or cour
 The process of applying to art college can be a lot to navigate. But with research and self-assessment, the right school list and path to your dream school is in reach.
 
 Ready to start exploring art colleges? Contact Blue Stars to learn about advising and mentoring services for art students!
-Book A Free Meeting Today!
+Book A Meeting Today!

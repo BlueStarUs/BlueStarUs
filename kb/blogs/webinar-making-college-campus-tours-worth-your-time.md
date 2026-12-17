@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - Making College Campus Tours Worth Your Time"
 description: "Have you ever wondered about the true worth of college campus visits? For many students and parents on the journey to higher education, traditional tours can feel repetitive and superficial, echoing what's already been browsed on the university's webpage."
-resource: "/blogs/webinar-making-college-campus-tours-worth-your-time"
+resource: "/blog/webinar-making-college-campus-tours-worth-your-time"
 tags: ["College Tours", "College Tours"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

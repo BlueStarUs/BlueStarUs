@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Stress Management Tips for Teens (+ a Bonus Pro Tip!)"
 description: "Faced with rigorous academics, activities, college deadlines, family, social media toxicity and adolescence, it's no wonder teens are more stressed than ever."
-resource: "/blogs/stress-management-tips-for-teens-a-bonus-pro-tip"
+resource: "/blog/stress-management-tips-for-teens-a-bonus-pro-tip"
 tags: ["Student Well-Being", "Mental Health"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

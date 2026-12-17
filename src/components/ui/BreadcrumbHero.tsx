@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { BrandStar } from "@/components/ui/Icons";
-import { BRAND_TAGLINE, BRAND_TAGLINE_PARTS } from "@/lib/brand";
+import { BRAND_TAGLINE_PARTS } from "@/lib/brand";
 
 export interface BreadcrumbItem {
   label: string;
@@ -34,19 +33,12 @@ export function BreadcrumbHero({
   actions,
 }: BreadcrumbHeroProps) {
   return (
-    <section className="relative w-full bg-brand-ivory border-b border-[#ece6db] overflow-hidden">
-      <div
-        className="hidden md:block absolute right-10 top-10 w-16 h-16 text-brand-mint/40 pointer-events-none"
-        aria-hidden="true"
-      >
-        <BrandStar className="w-full h-full fill-current" />
-      </div>
-
-      <div className="max-w-[1160px] mx-auto px-6 sm:px-10 pt-10 pb-12 sm:pt-12 sm:pb-16 relative">
+    <section className="relative w-full bg-brand-mist">
+      <div className="bs-container pt-10 pb-14 lg:pt-12 lg:pb-[72px]">
         <nav aria-label="Breadcrumb" className="mb-8">
-          <ol className="flex flex-wrap items-center gap-2 text-[12.5px] text-[#636973]">
+          <ol className="flex flex-wrap items-center gap-2 text-[14px] text-brand-caption">
             <li>
-              <Link href="/" className="hover:text-brand-ink transition-colors">
+              <Link href="/" className="hover:text-brand-ink underline-offset-4 hover:underline">
                 Home
               </Link>
             </li>
@@ -54,15 +46,13 @@ export function BreadcrumbHero({
               const isLast = idx === breadcrumbs.length - 1;
               return (
                 <li key={crumb.label} className="inline-flex items-center gap-2">
-                  <span aria-hidden="true" className="text-[#c9c1b3]">
-                    /
-                  </span>
+                  <span aria-hidden="true">/</span>
                   {isLast || !crumb.href ? (
-                    <span className="text-brand-ink font-medium" aria-current={isLast ? "page" : undefined}>
+                    <span className="text-brand-ink" aria-current={isLast ? "page" : undefined}>
                       {crumb.label}
                     </span>
                   ) : (
-                    <Link href={crumb.href} className="hover:text-brand-ink transition-colors">
+                    <Link href={crumb.href} className="hover:text-brand-ink underline-offset-4 hover:underline">
                       {crumb.label}
                     </Link>
                   )}
@@ -72,34 +62,29 @@ export function BreadcrumbHero({
           </ol>
         </nav>
 
-        <div className="max-w-[760px]">
-          {badge && (
-            <p className="text-[11.5px] font-semibold tracking-[0.22em] uppercase text-brand-blue mb-4">{badge}</p>
-          )}
+        <div className="max-w-[780px]">
+          {badge && <p className="bs-label mb-3">{toSentenceCase(badge)}</p>}
 
-          <h1 className="text-[34px] sm:text-[44px] lg:text-[52px] leading-[1.08] text-brand-ink">{title}</h1>
+          <h1 className="text-[36px] sm:text-[44px] lg:text-[52px] leading-[1.1] text-brand-ink">{title}</h1>
 
-          {description && (
-            <p className="mt-5 text-[16px] sm:text-[17px] leading-[1.7] text-[#5b6472] max-w-[640px]">{description}</p>
-          )}
+          {description && <p className="mt-5 bs-lead max-w-[660px]">{description}</p>}
 
-          {actions && <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">{actions}</div>}
+          {actions && <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">{actions}</div>}
 
           {!classic && (
-            <ul
-              aria-label={BRAND_TAGLINE}
-              className="mt-8 pt-6 border-t border-[#e6dfd3] flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-semibold tracking-[0.18em] uppercase text-[#636973]"
-            >
-              {BRAND_TAGLINE_PARTS.map((part, i) => (
-                <li key={part} className="inline-flex items-center gap-4">
-                  {i > 0 && <BrandStar className="w-2.5 h-2.5 text-brand-mint" aria-hidden="true" />}
-                  <span>{part}</span>
-                </li>
-              ))}
-            </ul>
+            <p className="mt-8 pt-6 border-t border-brand-border text-[15px] !text-brand-caption">
+              {BRAND_TAGLINE_PARTS.join(" \u00b7 ")}
+            </p>
           )}
         </div>
       </div>
     </section>
   );
+}
+
+/** Small labels are sentence case (style sheet). "Ivy League"-style proper nouns are kept as written. */
+function toSentenceCase(text: string) {
+  if (text !== text.toUpperCase() && !/^([A-Z][a-z]+\s){2,}/.test(text)) return text;
+  const lower = text.toLowerCase();
+  return lower.charAt(0).toUpperCase() + lower.slice(1);
 }

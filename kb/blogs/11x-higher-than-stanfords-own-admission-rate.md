@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "11x Higher Than Stanford's Own Admission Rate: It's the Blue Stars Way!"
 description: "Since 2010, Dr. M has meticulously developed a proven methodology that consistently outperforms the admission rates of top colleges like Stanford University . Dr. M's commitment to excellenc…"
-resource: "/blogs/11x-higher-than-standfords-own-admission-rate"
+resource: "/blog/11x-higher-than-stanfords-own-admission-rate"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

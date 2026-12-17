@@ -151,7 +151,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           2. OVERVIEW & THE BLUE STARS WAY (Narrative + Stats + Benefits Card)
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-14 xl:gap-16 items-start">
             {/* Left: Rich Overview Narrative + 3 Stats */}
             <motion.div
@@ -179,44 +179,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 From choosing the right programs to crafting compelling essays and preparing for interviews, we support students at every step. Our goal is to make the process clearer, less stressful, and more rewarding, so students can focus on what truly matters — their growth, learning, and long-term success.
               </p>
 
-              {/* 3 Stats Row (Exact Previous Font Size) */}
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 pt-4 border-t border-brand-border/60">
-                <motion.div
-                  whileHover={{ y: -3 }}
-                  className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-center"
-                >
-                  <div className="text-lg sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
-                    16+
-                  </div>
-                  <div className="text-[11px] sm:text-xs font-semibold text-brand-navy font-heading mt-0.5">
-                    Years Guiding Families
-                  </div>
-                </motion.div>
-
-                <motion.div
-                  whileHover={{ y: -3 }}
-                  className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-center"
-                >
-                  <div className="text-lg sm:text-2xl font-extrabold text-[#2F9E5C] font-heading tracking-tight">
-                    Top 20
-                  </div>
-                  <div className="text-[11px] sm:text-xs font-semibold text-brand-navy font-heading mt-0.5">
-                    Elite & UC Admits
-                  </div>
-                </motion.div>
-
-                <motion.div
-                  whileHover={{ y: -3 }}
-                  className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-center col-span-2 lg:col-span-1"
-                >
-                  <div className="text-lg sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
-                    100%
-                  </div>
-                  <div className="text-[11px] sm:text-xs font-semibold text-brand-navy font-heading mt-0.5">
-                    Personalized Support
-                  </div>
-                </motion.div>
-              </div>
+              
             </motion.div>
 
             {/* Right: Key Benefits Card (Exact Previous Font Size) */}
@@ -225,12 +188,12 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.15 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] p-6 sm:p-8 overflow-hidden"
+              className="relative bg-white rounded-[6px] border border-brand-border p-6 sm:p-8 overflow-hidden"
             >
               {/* Corner Petal Accent */}
 
               <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-xs font-bold font-heading mb-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-brand-mist text-brand-blue text-xs font-bold font-heading mb-4">
                   <span>Key Benefits</span>
                 </div>
 
@@ -270,7 +233,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-sm hover:shadow-md"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200"
                   >
                     <span>Start Your Admissions Journey</span>
                     <ArrowRight className="w-4 h-4" />
@@ -290,7 +253,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
 
         {/* Ambient subtle glow lights */}
 
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="bs-container relative z-10">
           <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* 4 Cards Grid - 2x2 responsive across the full width */}
@@ -305,7 +268,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -5, transition: { duration: 0.2 } }}
-              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
+              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-brand-border p-7 sm:p-8 transition-all flex flex-col justify-between group"
             >
               <div>
                 <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
@@ -314,7 +277,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Curiosity &amp; Intellectual Passion
                 </h3>
-                <ul className="space-y-2.5 pt-3 border-t border-[#e9e3d8]">
+                <ul className="space-y-2.5 pt-3 border-t border-brand-border">
                   <li className="flex items-start gap-2.5 text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-ink flex-shrink-0 mt-2" />
                     <span>Helping students explore their interests deeply and show genuine curiosity.</span>
@@ -335,7 +298,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -5, transition: { duration: 0.2 } }}
-              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
+              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-brand-border p-7 sm:p-8 transition-all flex flex-col justify-between group"
             >
               <div>
                 <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
@@ -344,7 +307,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Authentic Student Voice
                 </h3>
-                <ul className="space-y-2.5 pt-3 border-t border-[#e9e3d8]">
+                <ul className="space-y-2.5 pt-3 border-t border-brand-border">
                   <li className="flex items-start gap-2.5 text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#2F9E5C] flex-shrink-0 mt-2" />
                     <span>Crafting compelling, personal stories that reflect your true experiences.</span>
@@ -365,7 +328,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -5, transition: { duration: 0.2 } }}
-              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
+              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-brand-border p-7 sm:p-8 transition-all flex flex-col justify-between group"
             >
               <div>
                 <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
@@ -374,7 +337,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Confidence &amp; Resilience
                 </h3>
-                <ul className="space-y-2.5 pt-3 border-t border-[#e9e3d8]">
+                <ul className="space-y-2.5 pt-3 border-t border-brand-border">
                   <li className="flex items-start gap-2.5 text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-ink flex-shrink-0 mt-2" />
                     <span>Building a positive mindset for a competitive admissions process.</span>
@@ -395,7 +358,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -5, transition: { duration: 0.2 } }}
-              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all flex flex-col justify-between group"
+              className="bg-white/95 backdrop-blur-md rounded-[8px] border border-brand-border p-7 sm:p-8 transition-all flex flex-col justify-between group"
             >
               <div>
                 <span className="block font-display text-[15px] text-brand-ink/60 tracking-[0.08em] mb-4" aria-hidden="true">
@@ -404,7 +367,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2.5 leading-snug group-hover:text-brand-blue transition-colors">
                   Balanced &amp; Strategic Positioning
                 </h3>
-                <ul className="space-y-2.5 pt-3 border-t border-[#e9e3d8]">
+                <ul className="space-y-2.5 pt-3 border-t border-brand-border">
                   <li className="flex items-start gap-2.5 text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#2F9E5C] flex-shrink-0 mt-2" />
                     <span>Showcasing academic achievements, leadership, and meaningful activities.</span>
@@ -428,19 +391,19 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           4. MAKE COLLEGE ADMISSIONS STRESS-FREE & EXCITING! (Banner)
           ======================================================== */}
       <section className="py-12 sm:py-16 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.15 }}
-            className="relative rounded-[6px] bg-gradient-to-br from-[#013B4C] via-[#1166B0] to-[#025269] text-white p-7 sm:p-10 lg:p-12 overflow-hidden shadow-[0_1px_3px_rgba(18,48,90,0.05)]"
+            className="relative rounded-[6px] bg-gradient-to-br from-[#013B4C] via-[#1166B0] to-[#025269] text-white p-7 sm:p-10 lg:p-12 overflow-hidden"
           >
             {/* Luminous Glows */}
 
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-8 items-center relative z-10">
               <div>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
                   <span>MAKE ADMISSIONS STRESS-FREE</span>
                 </div>
 
@@ -490,7 +453,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[5px] font-bold text-xs sm:text-[14px] font-heading bg-white text-brand-navy hover:bg-[#f3eee5] transition-all duration-200 shadow-sm hover:shadow-md"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[6px] font-bold text-xs sm:text-[14px] font-heading bg-white text-brand-navy hover:bg-brand-mist transition-all duration-200"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4 text-brand-navy" />
@@ -505,8 +468,8 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
       {/* ========================================================
           5. READY TO GET THE COMPETITIVE EDGE (Image Left + Text Right)
           ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#f5f1ea] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
             {/* Image Left (Ready_to_get_competitive_edge.png) */}
             <motion.div
@@ -514,7 +477,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.2 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group"
+              className="relative rounded-[6px] overflow-hidden border border-brand-border bg-white group"
             >
               <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
                 <Image
@@ -564,7 +527,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           6. START EARLY TO GET AHEAD (Text Left + Image Right)
           ======================================================== */}
       <section className="py-12 sm:py-16 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
             {/* Text Left (Exact Previous Font Size) */}
             <motion.div
@@ -614,7 +577,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                 <motion.div whileHover={{ scale: 1.01 }} whileTap={{ scale: 0.99 }} className="inline-block">
                   <Link
                     href="/services/college-planning"
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-xs hover:shadow-sm"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200"
                   >
                     <span>Explore Early Planning Roadmap</span>
                     <ArrowRight className="w-4 h-4" />
@@ -629,7 +592,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.2 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group order-1 lg:order-2"
+              className="relative rounded-[6px] overflow-hidden border border-brand-border bg-white group order-1 lg:order-2"
             >
               <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
                 <Image
@@ -649,8 +612,8 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
       {/* ========================================================
           7. CURIOUS TO SEE HOW WE WORK? (Text Left + Image Right)
           ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#f5f1ea] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 lg:py-20 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
             {/* Text Left (Exact Previous Font Size) */}
             <motion.div
@@ -676,25 +639,25 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-                <div className="flex items-start gap-3 p-4 rounded-[5px] bg-white border border-[#e9e3d8]">
+                <div className="flex items-start gap-3 p-4 rounded-[6px] bg-white border border-brand-border">
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     We start with a one-on-one consultation to understand your goals.
                   </span>
                 </div>
-                <div className="flex items-start gap-3 p-4 rounded-[5px] bg-white border border-[#e9e3d8]">
+                <div className="flex items-start gap-3 p-4 rounded-[6px] bg-white border border-brand-border">
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     Provide expert guidance on applications, essays, and interviews
                   </span>
                 </div>
-                <div className="flex items-start gap-3 p-4 rounded-[5px] bg-white border border-[#e9e3d8]">
+                <div className="flex items-start gap-3 p-4 rounded-[6px] bg-white border border-brand-border">
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     Create a personalized plan tailored to your academic journey.
                   </span>
                 </div>
-                <div className="flex items-start gap-3 p-4 rounded-[5px] bg-white border border-[#e9e3d8]">
+                <div className="flex items-start gap-3 p-4 rounded-[6px] bg-white border border-brand-border">
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
                     Stay with you at every step, from planning to final admission.
@@ -703,7 +666,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
 
               {/* 3 Tags and CTA Row */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 pt-4 border-t border-[#e9e3d8]">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 pt-4 border-t border-brand-border">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs font-bold text-brand-navy font-heading uppercase tracking-wider mr-1">
                     Specializations:
@@ -711,7 +674,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                   {["Personalized Support", "Expert Guidance", "Proven Results"].map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 rounded-[5px] bg-[#f3eee5] text-brand-blue font-bold text-xs font-heading border border-[#e9e3d8]"
+                      className="px-3 py-1 rounded-[6px] bg-brand-mist text-brand-blue font-bold text-xs font-heading border border-brand-border"
                     >
                       {tag}
                     </span>
@@ -727,7 +690,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.2 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group w-full"
+              className="relative rounded-[6px] overflow-hidden border border-brand-border bg-white group w-full"
             >
               <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
                 <Image
@@ -749,8 +712,8 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
              (Strictly Preserving Exact Font Size and Text)
           ======================================================== */}
       {service.testimonials && service.testimonials.length > 0 && (
-        <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white to-[#faf7f2] border-b border-[#e9e3d8]">
-          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white to-[#faf7f2] border-b border-brand-border">
+          <div className="bs-container">
             <motion.div
               variants={fadeUpVariants}
               initial="hidden"
@@ -783,7 +746,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                   key={idx}
                   variants={cardItemVariants}
                   whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                  className="bg-white rounded-[6px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] flex flex-col justify-between relative group"
+                  className="bg-white rounded-[6px] border border-brand-border p-7 sm:p-8 flex flex-col justify-between relative group"
                 >
                   <div>
                     <Quote className="w-8 h-8 text-[#b9dbf7] mb-3" />
@@ -800,7 +763,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-[#e9e3d8] flex items-center justify-between">
+                  <div className="pt-4 border-t border-brand-border flex items-center justify-between">
                     <div>
                       <h4 className="text-[16px] font-bold text-brand-navy font-heading">
                         {t.author}
@@ -821,7 +784,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           9. HOW WE GUIDE YOU STEP-BY-STEP (4 Steps with Images Underneath)
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
@@ -854,10 +817,10 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -6, transition: { duration: 0.25 } }}
-              className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group overflow-hidden"
+              className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-shadow group overflow-hidden"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                   01
                 </div>
 
@@ -871,7 +834,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
 
               {/* Step 1 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
+              <div className="relative w-full aspect-[16/10] rounded-[6px] overflow-hidden border border-brand-border bg-white mt-2">
                 <Image
                   src="/images/services/College_Admissions_Consulting/Initial_Consultation.png"
                   alt="Initial Consultation discussion"
@@ -886,10 +849,10 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -6, transition: { duration: 0.25 } }}
-              className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group overflow-hidden"
+              className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-shadow group overflow-hidden"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                   02
                 </div>
 
@@ -903,7 +866,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
 
               {/* Step 2 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
+              <div className="relative w-full aspect-[16/10] rounded-[6px] overflow-hidden border border-brand-border bg-white mt-2">
                 <Image
                   src="/images/services/College_Admissions_Consulting/Personalized_Strategy_Planning.png"
                   alt="Personalized Strategy and Planning roadmap"
@@ -918,10 +881,10 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -6, transition: { duration: 0.25 } }}
-              className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group overflow-hidden"
+              className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-shadow group overflow-hidden"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                   03
                 </div>
 
@@ -935,7 +898,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
 
               {/* Step 3 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
+              <div className="relative w-full aspect-[16/10] rounded-[6px] overflow-hidden border border-brand-border bg-white mt-2">
                 <Image
                   src="/images/services/College_Admissions_Consulting/Profile_&_Application_Support.png"
                   alt="Profile and Application Support writing assistance"
@@ -950,10 +913,10 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <motion.div
               variants={cardItemVariants}
               whileHover={{ y: -6, transition: { duration: 0.25 } }}
-              className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group overflow-hidden"
+              className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-shadow group overflow-hidden"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                   04
                 </div>
 
@@ -967,7 +930,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               </div>
 
               {/* Step 4 Image */}
-              <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
+              <div className="relative w-full aspect-[16/10] rounded-[6px] overflow-hidden border border-brand-border bg-white mt-2">
                 <Image
                   src="/images/services/College_Admissions_Consulting/Final_Review_&_Submission.png"
                   alt="Final Review and Submission confirmation"
@@ -984,14 +947,14 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
       {/* ========================================================
           10. WHAT'S INCLUDED IN YOUR ENGAGEMENT (Deliverables)
           ======================================================== */}
-      <section className="py-12 sm:py-16 bg-[#faf7f2] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.15 }}
-            className="bg-white rounded-[6px] p-6 sm:p-10 border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)]"
+            className="bg-white rounded-[6px] p-6 sm:p-10 border border-brand-border"
           >
             <div className="max-w-2xl mb-8">
               <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading block mb-2">
@@ -1013,7 +976,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
               ].map((item) => (
                 <div
                   key={item}
-                  className="flex items-center gap-3.5 p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8]"
+                  className="flex items-center gap-3.5 p-4 rounded-[6px] bg-brand-mist border border-brand-border"
                 >
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0" />
                   <span className="text-[15px] sm:text-[16px] font-semibold text-brand-navy font-heading">
@@ -1030,7 +993,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
           11. QUESTIONS ABOUT COLLEGE ADMISSIONS CONSULTING (FAQ)
           ======================================================== */}
       <section className="py-14 sm:py-18 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-14 items-start">
             <motion.div
               variants={fadeUpVariants}
@@ -1093,7 +1056,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.15 }}
-            className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden"
+            className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden"
           >
             {/* Luminous Wave Ribbons */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
@@ -1102,8 +1065,8 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               {/* Left Column */}
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>READY TO TAKE THE NEXT STEP?</span>
                 </div>
 
@@ -1135,7 +1098,7 @@ export function CollegeAdmissionsConsultingView({ service }: CollegeAdmissionsCo
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[5px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-[15px] font-heading shadow-[0_8px_24px_rgba(0,0,0,0.2)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.25)] transition-all duration-200 group"
+                    className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-[15px] font-heading transition-all duration-200 group"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4 text-brand-navy transition-transform duration-200 group-hover:translate-x-1" />

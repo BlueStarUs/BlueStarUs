@@ -4,8 +4,6 @@ import React, { useState, useMemo } from "react";
 import {
   Search,
   GraduationCap,
-  Sparkles,
-  Award,
   BookOpen,
   Compass,
   X,
@@ -76,17 +74,14 @@ export function SuccessesListing() {
   return (
     <section
       id="cycles-records"
-      className="w-full py-8 sm:py-14 bg-white border-y border-[#e9e3d8]"
+      className="w-full bs-section bg-white"
     >
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="bs-container">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5 sm:mb-7">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[5px] bg-[#f5f1ea] text-brand-blue text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase font-heading mb-2">
-              <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
-              <span>Verified Results Archive</span>
-            </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-brand-navy font-heading tracking-tight leading-tight">
+            <p className="bs-label mb-3">Results by year</p>
+            <h2 className="bs-h2">
               College Admissions & Summer Placements
             </h2>
             <p className="text-[14.5px] sm:text-[15.5px] leading-[23px] sm:leading-[25px] text-brand-text font-sans max-w-2xl mt-1.5">
@@ -96,7 +91,7 @@ export function SuccessesListing() {
         </div>
 
         {/* Admissions Cycle Year Tabs */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none mb-4 sm:mb-5">
+        <div className="flex flex-wrap items-center gap-2 mb-4 sm:mb-5">
           {SUCCESS_CYCLES.map((cycle) => {
             const isSelected = selectedYear === cycle.year;
             return (
@@ -112,10 +107,10 @@ export function SuccessesListing() {
                   }
                 }}
                 className={cn(
-                  "flex-shrink-0 px-4 py-2 rounded-[5px] font-heading text-xs sm:text-[13.5px] font-bold transition-all duration-150 border",
+                  "flex-shrink-0 px-4 py-2 rounded-[6px] font-heading text-xs sm:text-[13.5px] font-bold transition-all duration-150 border",
                   isSelected
-                    ? "bg-brand-navy text-white border-brand-navy shadow-sm scale-[1.01]"
-                    : "bg-white text-brand-navy border-[#e9e3d8] hover:bg-[#f5f1ea]/50 hover:text-brand-blue"
+                    ? "bg-brand-navy text-white border-brand-navy scale-[1.01]"
+                    : "bg-white text-brand-navy border-brand-border hover:bg-brand-mist hover:text-brand-blue"
                 )}
               >
                 <span>College {cycle.year}</span>
@@ -125,9 +120,9 @@ export function SuccessesListing() {
         </div>
 
         {/* Active Cycle Context Box & Compact Controls */}
-        <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-4 sm:p-5 shadow-[0_1px_3px_rgba(18,48,90,0.05)] mb-6">
+        <div className="bg-white rounded-[6px] border border-brand-border p-4 sm:p-5 mb-6">
           {/* Top Row: Cycle Headline + Mode Switcher & Total Count Badges */}
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-3.5 border-b border-[#e9e3d8]">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-3.5 border-b border-brand-border">
             <div>
               <span className="text-[11px] font-heading font-bold uppercase tracking-wider text-brand-blue">
                 Admissions Cycle
@@ -140,8 +135,8 @@ export function SuccessesListing() {
             {/* Total Badge & Mode Switcher */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2.5">
               {/* Prominent Total Pill */}
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[5px] bg-[#f5f1ea] border border-brand-blue/20 text-brand-blue text-xs sm:text-[13px] font-extrabold font-heading">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-ink animate-pulse" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] bg-brand-mist border border-brand-blue/20 text-brand-blue text-xs sm:text-[13px] font-extrabold font-heading">
+                
                 <span>
                   {activeTab === "admissions"
                     ? `Total: ${currentCycle.admissions.length} Universities / Colleges`
@@ -150,13 +145,13 @@ export function SuccessesListing() {
               </div>
 
               {/* Mode Switcher */}
-              <div className="inline-flex p-1 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] self-start sm:self-auto">
+              <div className="inline-flex p-1 rounded-[6px] bg-brand-mist border border-brand-border self-start sm:self-auto">
                 <button
                   onClick={() => setActiveTab("admissions")}
                   className={cn(
-                    "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[5px] text-xs sm:text-[13px] font-heading font-bold transition-all",
+                    "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[6px] text-xs sm:text-[13px] font-heading font-bold transition-all",
                     activeTab === "admissions"
-                      ? "bg-brand-ink text-white shadow-xs"
+                      ? "bg-brand-ink text-white"
                       : "text-brand-text hover:text-brand-navy"
                   )}
                 >
@@ -168,9 +163,9 @@ export function SuccessesListing() {
                   <button
                     onClick={() => setActiveTab("summer")}
                     className={cn(
-                      "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[5px] text-xs sm:text-[13px] font-heading font-bold transition-all",
+                      "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[6px] text-xs sm:text-[13px] font-heading font-bold transition-all",
                       activeTab === "summer"
-                        ? "bg-brand-ink text-white shadow-xs"
+                        ? "bg-brand-ink text-white"
                         : "text-brand-text hover:text-brand-navy"
                     )}
                   >
@@ -196,7 +191,7 @@ export function SuccessesListing() {
                     ? "Search university, scholarship..."
                     : "Search summer program..."
                 }
-                className="w-full pl-9 pr-8 py-2 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-xs sm:text-[13.5px] font-sans text-brand-navy placeholder:text-brand-text/50 focus:outline-none focus:ring-1.5 focus:ring-brand-blue/30 focus:border-brand-ink transition-all"
+                className="w-full pl-9 pr-8 py-2 rounded-[6px] bg-brand-mist border border-brand-border text-xs sm:text-[13.5px] font-sans text-brand-navy placeholder:text-brand-text/50 focus:outline-none focus:ring-1.5 focus:ring-brand-blue/30 focus:border-brand-ink transition-all"
               />
               {searchQuery && (
                 <button
@@ -211,16 +206,16 @@ export function SuccessesListing() {
 
             {/* Quick Category Filter Pills */}
             {activeTab === "admissions" && (
-              <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none flex-1">
+              <div className="flex flex-wrap items-center gap-1.5 flex-1">
                 {FILTER_TAGS.map((tag) => (
                   <button
                     key={tag}
                     onClick={() => setSelectedTag(tag)}
                     className={cn(
-                      "px-3 py-1.5 rounded-[5px] text-xs sm:text-[12.5px] font-heading font-semibold transition-all whitespace-nowrap border",
+                      "px-3 py-1.5 rounded-[6px] text-xs sm:text-[12.5px] font-heading font-semibold transition-all whitespace-nowrap border",
                       selectedTag === tag
-                        ? "bg-brand-ink text-white border-brand-ink shadow-xs"
-                        : "bg-[#f5f1ea] text-brand-text border-[#e9e3d8] hover:bg-[#f5f1ea]/60 hover:text-brand-navy"
+                        ? "bg-brand-ink text-white border-brand-ink"
+                        : "bg-brand-mist text-brand-text border-brand-border hover:bg-brand-mist hover:text-brand-navy"
                     )}
                   >
                     {tag}
@@ -235,7 +230,7 @@ export function SuccessesListing() {
         {activeTab === "admissions" && (
           <div>
             {filteredAdmissions.length === 0 ? (
-              <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-8 text-center shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-8 text-center">
                 <Compass className="w-10 h-10 text-brand-lightBlue mx-auto mb-2 opacity-60" />
                 <h4 className="text-base sm:text-lg font-heading font-bold text-brand-navy">
                   No matching university acceptances found
@@ -245,61 +240,29 @@ export function SuccessesListing() {
                 </p>
                 <button
                   onClick={clearFilters}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[5px] bg-brand-navy text-white text-xs sm:text-[13px] font-heading font-semibold hover:bg-brand-darkNavy transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[6px] bg-brand-navy text-white text-xs sm:text-[13px] font-heading font-semibold hover:bg-brand-darkNavy transition-colors"
                 >
                   <X className="w-3.5 h-3.5" />
                   <span>Clear Filters</span>
                 </button>
               </div>
             ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 border-t border-brand-border">
                 {filteredAdmissions.map((item, index) => (
-                  <div
-                    key={`${item.institution}-${index}`}
-                    className="group relative bg-white rounded-[14px] border border-[#e9e3d8] hover:border-brand-blue/50 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:-translate-y-1 p-5 transition-all duration-200 flex flex-col justify-between min-h-[150px]"
-                  >
-                    <div>
-                      {/* Top Row: Institution Name & Optional Count */}
-                      <div className="flex items-start justify-between gap-3 mb-3">
-                        <div className="flex items-start gap-3 min-w-0">
-                          <div className="w-9 h-9 rounded-[10px] bg-[#f5f1ea] flex items-center justify-center flex-shrink-0 text-brand-blue group-hover:bg-brand-ink group-hover:text-white transition-colors duration-200">
-                            <GraduationCap className="w-[18px] h-[18px]" />
-                          </div>
-                          <h4 className="text-[15px] sm:text-[16px] font-heading font-bold text-brand-navy group-hover:text-brand-blue transition-colors duration-200 leading-snug break-words">
-                            {item.institution}
-                          </h4>
-                        </div>
-
-                        <span className="flex-shrink-0 px-2.5 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-[11px] sm:text-xs font-heading font-bold whitespace-nowrap">
-                          {item.count && item.count > 1 ? `${item.count} Admits` : "1 Admit"}
-                        </span>
-                      </div>
-
-                      {/* Special Highlight Ribbon */}
-                      {item.highlight && (
-                        <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F0F8EC] border border-[#7BC144]/30 text-[#7BC144] text-xs sm:text-[12.5px] font-heading font-semibold leading-tight">
-                          <Award className="w-3.5 h-3.5 flex-shrink-0" />
-                          <span>{item.highlight}</span>
-                        </div>
-                      )}
+                  <li key={`${item.institution}-${index}`} className="py-3.5 border-b border-brand-border">
+                    <div className="flex items-baseline justify-between gap-3">
+                      <span className="font-display font-semibold text-[18px] leading-snug text-brand-ink">{item.institution}</span>
+                      <span className="flex-shrink-0 text-[15px] text-brand-caption whitespace-nowrap">
+                        {item.count && item.count > 1 ? `${item.count} admits` : "1 admit"}
+                      </span>
                     </div>
-
-                    {/* Bottom Tags */}
+                    {item.highlight && <p className="text-[15px] font-semibold !text-brand-royal mt-1">{item.highlight}</p>}
                     {item.tags && item.tags.length > 0 && (
-                      <div className="pt-3.5 border-t border-[#e9e3d8]/80 flex items-center gap-1.5 flex-wrap mt-4">
-                        {item.tags.map((tag) => (
-                          <span
-                            key={tag}
-                            className="px-2.5 py-1 rounded-full bg-[#f3eee5] text-[11px] font-sans font-medium text-brand-text"
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
+                      <p className="text-[14px] !text-brand-caption mt-0.5">{item.tags.join(" \u00b7 ")}</p>
                     )}
-                  </div>
+                  </li>
                 ))}
-              </div>
+              </ul>
             )}
           </div>
         )}
@@ -308,7 +271,7 @@ export function SuccessesListing() {
         {activeTab === "summer" && (
           <div>
             {filteredSummerPrograms.length === 0 ? (
-              <div className="bg-white rounded-[5px] border border-[#e9e3d8] p-8 text-center shadow-xs">
+              <div className="bg-white rounded-[6px] border border-brand-border p-8 text-center">
                 <BookOpen className="w-10 h-10 text-brand-lightBlue mx-auto mb-2 opacity-60" />
                 <h4 className="text-base sm:text-lg font-heading font-bold text-brand-navy">
                   No matching summer programs found
@@ -318,46 +281,26 @@ export function SuccessesListing() {
                 </p>
                 <button
                   onClick={() => setSearchQuery("")}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[5px] bg-brand-navy text-white text-xs sm:text-[13px] font-heading font-semibold hover:bg-brand-darkNavy transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[6px] bg-brand-navy text-white text-xs sm:text-[13px] font-heading font-semibold hover:bg-brand-darkNavy transition-colors"
                 >
                   <X className="w-3.5 h-3.5" />
                   <span>Clear Search</span>
                 </button>
               </div>
             ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 border-t border-brand-border">
                 {filteredSummerPrograms.map((prog, index) => (
-                  <div
-                    key={`${prog.name}-${index}`}
-                    className="group relative bg-white rounded-[14px] border border-[#e9e3d8] hover:border-brand-blue/50 shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:-translate-y-1 p-5 transition-all duration-200 flex flex-col justify-between min-h-[150px]"
-                  >
-                    <div>
-                      {/* Top Row: Summer Program Name & Admits Badge */}
-                      <div className="flex items-start justify-between gap-2.5 mb-2">
-                        <div className="flex items-start gap-2.5 min-w-0">
-                          <div className="w-6 h-6 rounded-[5px] bg-[#f3eee5] flex items-center justify-center flex-shrink-0 mt-0.5 text-[#2F9E5C] group-hover:bg-[#2F9E5C] group-hover:text-white transition-colors duration-200">
-                            <BookOpen className="w-3.5 h-3.5" />
-                          </div>
-                          <h4 className="text-[13.5px] sm:text-[14.5px] font-heading font-bold text-brand-navy group-hover:text-brand-blue transition-colors duration-200 leading-snug break-words">
-                            {prog.name}
-                          </h4>
-                        </div>
-
-                        <span className="flex-shrink-0 px-2 py-0.5 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] border border-[#2F9E5C]/25 text-[11px] sm:text-xs font-heading font-bold whitespace-nowrap">
-                          {prog.count && prog.count > 1 ? `${prog.count} Admits` : "1 Admit"}
-                        </span>
-                      </div>
-
-                      {prog.highlight && (
-                        <div className="mt-2 inline-flex items-center gap-1.5 px-2 py-0.5 rounded-[5px] bg-[#f5f1ea] text-brand-blue border border-brand-blue/20 text-[11px] font-heading font-semibold">
-                          <Sparkles className="w-3 h-3" />
-                          <span>{prog.highlight}</span>
-                        </div>
-                      )}
+                  <li key={`${prog.name}-${index}`} className="py-3.5 border-b border-brand-border">
+                    <div className="flex items-baseline justify-between gap-3">
+                      <span className="font-semibold text-[16px] leading-snug text-brand-ink">{prog.name}</span>
+                      <span className="flex-shrink-0 text-[15px] text-brand-caption whitespace-nowrap">
+                        {prog.count && prog.count > 1 ? `${prog.count} admits` : "1 admit"}
+                      </span>
                     </div>
-                  </div>
+                    {prog.highlight && <p className="text-[15px] font-semibold !text-brand-royal mt-1">{prog.highlight}</p>}
+                  </li>
                 ))}
-              </div>
+              </ul>
             )}
           </div>
         )}

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Staying Calm"
 description: "Check out our Mindfulness and Stress­-Reduction Tools for Teens below to start dealing with stress the right way!"
-resource: "/blogs/staying-calm-2"
+resource: "/blog/staying-calm-2"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

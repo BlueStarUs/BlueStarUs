@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Blue Stars School Selection Program"
 description: "She was especially enthusiastic about our school selection program, through which we guide applicants in deep study of their top-choice schools."
-resource: "/blogs/blue-stars-school-selection-program"
+resource: "/blog/blue-stars-school-selection-program"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

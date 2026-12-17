@@ -1,7 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 
 /**
  * Figures are taken from Blue Stars' published acceptance-rate comparison
@@ -20,46 +19,36 @@ const SCALE_MAX = 66;
 const pct = (n: number) => `${(n / SCALE_MAX) * 100}%`;
 const TOP_MULTIPLE = Math.max(...ROWS.map((r) => r.multiple));
 
+/**
+ * TODO(Amy): the review notes ask for the years covered and the number of applicants (N) per college
+ * under this chart. Those come from the source of the published comparison, not from the outcomes workbook,
+ * so `CHART_NOTE` below says only what is certain until Amy supplies them.
+ */
+export const CHART_NOTE =
+  "Blue Stars rate: the share of Blue Stars applicants admitted to each college, from Dr. Morgenstern\u2019s published comparison. Official rate: the college\u2019s published admit rate.";
+
 /** Data-led panel for "Why Choose Blue Stars": glowing bars compare Blue Stars results with official rates. */
 export function DifferencePanel() {
   return (
-    <div className="relative overflow-hidden rounded-[24px] bg-brand-ink text-white p-6 sm:p-9 shadow-[0_28px_70px_rgba(6,38,74,0.35)] ring-1 ring-white/15">
-      {/* Glow waves and constellation (decorative) */}
-      <div
-        className="absolute bottom-0 right-0 w-[420px] h-[260px] pointer-events-none"
-        style={{ background: "radial-gradient(ellipse at bottom right, rgba(56,189,248,0.38), transparent 62%)" }}
-        aria-hidden="true"
-      />
-
+    <div className="relative overflow-hidden rounded-[10px] bg-brand-deepTeal text-white p-6 sm:p-9">
       <div className="relative z-10">
-        <div className="flex items-center gap-3 mb-5">
-          <span className="grid h-10 w-10 place-items-center rounded-[10px] border border-sky-300/40 bg-white/5 text-sky-300">
-            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true">
-              <rect x="4" y="11" width="4" height="9" rx="1" />
-              <rect x="10" y="4" width="4" height="16" rx="1" />
-              <rect x="16" y="8" width="4" height="12" rx="1" />
-            </svg>
-          </span>
-          <p className="text-[11px] sm:text-[11.5px] leading-snug font-semibold tracking-[0.16em] sm:tracking-[0.2em] uppercase text-sky-100 font-sans">
-            Data-driven, not guesswork
-          </p>
-        </div>
+        <p className="text-[15px] font-semibold !text-brand-mint mb-4">Data driven, not guesswork</p>
 
-        <h3 className="font-display !text-white !font-medium leading-[1.05] mb-4">
-          <span className="block text-[48px] sm:text-[62px] !text-[#4cc9f7]">Up to {TOP_MULTIPLE}&times;</span>
+        <h3 className="font-display !text-white font-semibold leading-[1.05] mb-4">
+          <span className="block text-[48px] sm:text-[60px] !text-brand-mint">Up to {TOP_MULTIPLE}&times;</span>
           <span className="relative mt-1 inline-block text-[26px] sm:text-[34px]">
             the official admit rate
           </span>
         </h3>
 
-        <p className="mt-5 text-[14px] sm:text-[15px] leading-[1.6] text-white/80 max-w-[460px] mb-6">
+        <p className="mt-5 text-[16px] leading-[1.6] !text-white/85 max-w-[460px] mb-6">
           Blue Stars students&rsquo; acceptance rate compared with each college&rsquo;s published rate, at selected
           colleges.
         </p>
 
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-white/85 mb-6">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px] text-white/90 mb-6">
           <span className="inline-flex items-center gap-2.5">
-            <span className="h-2.5 w-9 rounded-full bg-gradient-to-r from-[#22b8f0] to-[#5fd6ff]" aria-hidden="true" />
+            <span className="h-2.5 w-9 rounded-full bg-brand-mint" aria-hidden="true" />
             Blue Stars students
           </span>
           <span className="inline-flex items-center gap-2.5">
@@ -68,7 +57,7 @@ export function DifferencePanel() {
           </span>
         </div>
 
-        <ul className="rounded-[18px] border border-white/10 bg-white/[0.05] px-4 sm:px-6 divide-y divide-white/10 backdrop-blur-[2px]">
+        <ul className="rounded-[10px] bg-white/[0.06] px-4 sm:px-6 divide-y divide-white/10">
           {ROWS.map((r) => (
             <li
               key={r.college}
@@ -89,7 +78,7 @@ export function DifferencePanel() {
               <div aria-hidden="true" className="order-last col-span-2 space-y-2 sm:order-none sm:col-span-1 sm:space-y-1.5">
                 <div className="relative h-2.5 rounded-full bg-white/10">
                   <div
-                    className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-[#22b8f0] to-[#5fd6ff] shadow-[0_0_16px_rgba(56,189,248,0.6)]"
+                    className="absolute inset-y-0 left-0 rounded-full bg-brand-mint"
                     style={{ width: pct(r.ours) }}
                   />
                   <span
@@ -112,7 +101,7 @@ export function DifferencePanel() {
 
               <span
                 aria-hidden="true"
-                className="min-w-[3.4rem] justify-self-end rounded-full border border-sky-300/45 bg-sky-400/10 px-3.5 py-1 text-center font-display text-[19px] sm:text-[20px] leading-tight text-white"
+                className="min-w-[3.4rem] justify-self-end text-right font-display font-semibold text-[22px] leading-tight text-white"
               >
                 {r.multiple}&times;
               </span>
@@ -121,10 +110,10 @@ export function DifferencePanel() {
         </ul>
 
         <Link
-          href="/blogs/11x-higher-than-standfords-own-admission-rate"
-          className="mt-7 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-[14px] font-semibold text-[#0b4f94] shadow-[0_10px_28px_rgba(0,0,0,0.25)] transition-colors hover:bg-sky-100"
+          href="/blog/11x-higher-than-stanfords-own-admission-rate"
+          className="bs-btn bs-btn-white mt-7"
         >
-          See all 25 colleges <ArrowRight className="w-4 h-4" />
+          See all 25 colleges
         </Link>
       </div>
     </div>

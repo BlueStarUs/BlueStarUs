@@ -191,7 +191,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       {/* 2. Overview Section */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-14 xl:gap-16 items-start">
             {/* Left: Rich Overview Narrative */}
             <div>
@@ -214,26 +214,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 {service.overview.paragraph2}
               </p>
 
-              {/* Key Stats Row */}
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 pt-4 border-t border-brand-border/60">
-                {service.overview.keyStats.map((stat) => (
-                  <div
-                    key={stat.label}
-                    className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-center"
-                  >
-                    <div className="text-lg sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
-                      {stat.value}
-                    </div>
-                    <div className="text-[11px] sm:text-xs font-semibold text-brand-navy font-heading mt-0.5">
-                      {stat.label}
-                    </div>
-                  </div>
-                ))}
-              </div>
+              {/* Stat chips removed (design guidelines: no vague counters) */}
             </div>
 
             {/* Right: Modern Elevated Program Card */}
-            <div className="relative bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] p-6 sm:p-8 overflow-hidden">
+            <div className="relative bg-white rounded-[6px] border border-brand-border p-6 sm:p-8 overflow-hidden">
               {/* Corner Petal Accent */}
               <svg
                 className="absolute top-0 right-0 w-28 h-28 pointer-events-none"
@@ -250,7 +235,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               </svg>
 
               <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-xs font-bold font-heading mb-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-brand-mist text-brand-blue text-xs font-bold font-heading mb-4">
                   <span>Program Profile</span>
                 </div>
 
@@ -273,7 +258,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                   href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.01] active:scale-[0.99]"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 hover:scale-[1.01] active:scale-[0.99]"
                 >
                   <span>Book a Consultation</span>
                   <ArrowRight className="w-4 h-4" />
@@ -288,7 +273,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       <PhotoBackdropSection image="/images/sub_images/Clean_University_Campus_Background.png" className="py-12 sm:py-16 lg:py-20">
         {/* Background Organic Waves */}
 
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="bs-container relative z-10">
           <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* Pillar Cards Grid */}
@@ -296,7 +281,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             {service.pillars.map((pillar, idx) => (
               <div
                 key={pillar.title}
-                className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all duration-300 hover:-translate-y-1.5 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group"
+                className="bg-white rounded-[6px] border border-brand-border transition-all duration-300 hover:-translate-y-1.5 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group"
               >
                 {/* Decorative Top-Right Corner Arc */}
                 <svg
@@ -327,7 +312,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                     {pillar.description}
                   </p>
 
-                  <ul className="space-y-2 pt-3 border-t border-[#e9e3d8]">
+                  <ul className="space-y-2 pt-3 border-t border-brand-border">
                     {pillar.highlights.map((item) => (
                       <li
                         key={item}
@@ -348,13 +333,13 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       {/* 4. Consultation Highlight Card (If Defined for the Service) */}
       {service.consultationBanner && (
         <section className="py-12 sm:py-16 bg-white">
-          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="relative rounded-[6px] bg-gradient-to-br from-[#013B4C] via-[#1166B0] to-[#025269] text-white p-7 sm:p-10 lg:p-12 overflow-hidden shadow-[0_1px_3px_rgba(18,48,90,0.05)]">
+          <div className="bs-container">
+            <div className="relative rounded-[6px] bg-gradient-to-br from-[#013B4C] via-[#1166B0] to-[#025269] text-white p-7 sm:p-10 lg:p-12 overflow-hidden">
               {/* Background Glow Ribbons */}
 
               <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-8 items-center relative z-10">
                 <div>
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/15 text-[#9ed5ff] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
                     <span>{service.consultationBanner.kicker}</span>
                   </div>
 
@@ -390,7 +375,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
                   <Link
                     href={service.consultationBanner.ctaHref || "/#contact"}
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[5px] font-bold text-xs sm:text-[14px] font-heading bg-white text-brand-navy hover:bg-[#f3eee5] transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.01] active:scale-[0.99]"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[6px] font-bold text-xs sm:text-[14px] font-heading bg-white text-brand-navy hover:bg-brand-mist transition-all duration-200 hover:scale-[1.01] active:scale-[0.99]"
                   >
                     <span>{service.consultationBanner.ctaText}</span>
                     <ArrowRight className="w-4 h-4 text-brand-navy" />
@@ -404,8 +389,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       {/* 5. Modern Feature Stories with Alternative Images (From Screenshots) */}
       {service.stories && service.stories.length > 0 && (
-        <section className="py-8 sm:py-12 lg:py-14 bg-[#f5f1ea] border-y border-[#e9e3d8]">
-          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16 sm:space-y-20 lg:space-y-24">
+        <section className="py-8 sm:py-12 lg:py-14 bg-brand-mist border-y border-brand-border">
+          <div className="bs-container space-y-16 sm:space-y-20 lg:space-y-24">
             {service.stories.map((story, sIdx) => {
               const isImageLeft = story.imagePosition === "left";
               return (
@@ -419,7 +404,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                   {/* Image Column */}
                   <div
                     className={cn(
-                      "relative rounded-[6px] overflow-hidden border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] bg-white group",
+                      "relative rounded-[6px] overflow-hidden border border-brand-border bg-white group",
                       isImageLeft ? "order-1" : "order-1 lg:order-2"
                     )}
                   >
@@ -478,7 +463,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                     <div className="mt-2">
                       <Link
                         href={story.ctaHref || "/#contact"}
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-xs hover:shadow-sm"
+                        className="inline-flex items-center gap-2 px-6 py-3 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200"
                       >
                         <span>{story.ctaText || "Learn More"}</span>
                         <ArrowRight className="w-4 h-4" />
@@ -495,8 +480,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       {/* 6. Specialized Scope of Services (If Defined) */}
       {service.specializedService && (
         <section className="py-12 sm:py-16 lg:py-20 bg-white">
-          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="rounded-[6px] bg-[#f5f1ea] border border-[#e9e3d8] p-7 sm:p-10 lg:p-12 shadow-[0_1px_3px_rgba(18,48,90,0.05)]">
+          <div className="bs-container">
+            <div className="rounded-[6px] bg-brand-mist border border-brand-border p-7 sm:p-10 lg:p-12">
               <div className="max-w-3xl mb-8">
                 <div className="flex items-center gap-2.5 mb-2.5">
                   <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
@@ -519,7 +504,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 {service.specializedService.bullets.map((bullet) => (
                   <div
                     key={bullet}
-                    className="flex items-start gap-3 p-4 rounded-[5px] bg-white border border-[#e9e3d8]"
+                    className="flex items-start gap-3 p-4 rounded-[6px] bg-white border border-brand-border"
                   >
                     <BlueCircleCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
                     <span className="text-[14.5px] sm:text-[15.5px] text-brand-navy font-medium font-sans leading-snug">
@@ -530,7 +515,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               </div>
 
               {/* Tags and CTA Row */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-6 border-t border-[#e9e3d8]">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-6 border-t border-brand-border">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs font-bold text-brand-navy font-heading uppercase tracking-wider mr-1">
                     Specializations:
@@ -538,7 +523,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                   {service.specializedService.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 rounded-[5px] bg-[#f3eee5] text-brand-blue font-bold text-xs font-heading border border-[#e9e3d8]"
+                      className="px-3 py-1 rounded-[6px] bg-brand-mist text-brand-blue font-bold text-xs font-heading border border-brand-border"
                     >
                       {tag}
                     </span>
@@ -547,7 +532,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
                 <Link
                   href={service.specializedService.ctaHref || "/#contact"}
-                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 font-heading shadow-xs self-start sm:self-auto"
+                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 font-heading self-start sm:self-auto"
                 >
                   <span>{service.specializedService.ctaText || "Explore Scope"}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -560,8 +545,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       {/* 7. Dedicated Service Testimonials (If Defined) */}
       {service.testimonials && service.testimonials.length > 0 && (
-        <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white to-[#faf7f2] border-y border-[#e9e3d8]">
-          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white to-[#faf7f2] border-y border-brand-border">
+          <div className="bs-container">
             <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10 sm:mb-14">
               <div className="flex items-center gap-2.5 mb-2.5">
                 <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
@@ -580,7 +565,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {service.testimonials.map((t, idx) => (
                 <div
                   key={idx}
-                  className="bg-white rounded-[6px] border border-[#e9e3d8] p-7 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] flex flex-col justify-between relative group hover:-translate-y-1 transition-all duration-300"
+                  className="bg-white rounded-[6px] border border-brand-border p-7 sm:p-8 flex flex-col justify-between relative group hover:-translate-y-1 transition-all duration-300"
                 >
                   <Quote className="w-8 h-8 text-[#b9dbf7] mb-3" />
 
@@ -595,7 +580,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                     &ldquo;{t.quote}&rdquo;
                   </p>
 
-                  <div className="pt-4 border-t border-[#e9e3d8] flex items-center justify-between">
+                  <div className="pt-4 border-t border-brand-border flex items-center justify-between">
                     <div>
                       <h4 className="text-[16px] font-bold text-brand-navy font-heading">
                         {t.author}
@@ -614,7 +599,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       {/* 8. Methodology & Step-by-Step Flow */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16">
             <div className="flex items-center gap-2.5 mb-2.5">
               <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
@@ -634,10 +619,10 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             {service.methodology.map((step) => (
               <div
                 key={step.stepNumber}
-                className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 shadow-xs hover:shadow-card group"
+                className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 group"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                  <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                     {step.stepNumber}
                   </div>
 
@@ -656,9 +641,9 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       </section>
 
       {/* 9. Key Deliverables Checklist Section */}
-      <section className="py-12 sm:py-16 bg-[#faf7f2] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-[6px] p-6 sm:p-10 border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)]">
+      <section className="py-12 sm:py-16 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
+          <div className="bg-white rounded-[6px] p-6 sm:p-10 border border-brand-border">
             <div className="max-w-2xl mb-8">
               <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading block mb-2">
                 PROGRAM DELIVERABLES
@@ -672,7 +657,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {service.deliverables.map((item) => (
                 <div
                   key={item}
-                  className="flex items-center gap-3.5 p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8]"
+                  className="flex items-center gap-3.5 p-4 rounded-[6px] bg-brand-mist border border-brand-border"
                 >
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0" />
                   <span className="text-[15px] sm:text-[16px] font-semibold text-brand-navy font-heading">
@@ -687,7 +672,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       {/* 10. Service-Specific Interactive FAQ Section */}
       <section className="py-14 sm:py-18 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-14 items-start">
             <div>
               <div className="flex items-center gap-2.5 mb-2.5">
@@ -730,7 +715,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       {/* 12. Modern Elevated CTA Banner Card */}
       <section className="relative w-full py-10 sm:py-14 lg:py-16 bg-white overflow-hidden">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-4">
-          <div className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden">
+          <div className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden">
             {/* Luminous Flowing Wave Ribbons in Background */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
 
@@ -747,8 +732,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {/* Left Column: Text, Highlights & Action Button */}
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left">
                 {/* Glowing Pill Kicker */}
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>READY TO TAKE THE NEXT STEP?</span>
                 </div>
 
@@ -783,7 +768,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                   href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[5px] bg-white hover:bg-[#f3eee5] text-[#0A3D6B] font-bold text-xs sm:text-[15px] font-heading shadow-[0_8px_24px_rgba(0,0,0,0.2)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.25)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group"
+                  className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[6px] bg-white hover:bg-brand-mist text-[#0A3D6B] font-bold text-xs sm:text-[15px] font-heading hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group"
                 >
                   <span>Book Your Initial Consultation</span>
                   <ArrowRight className="w-4 h-4 text-[#0A3D6B] transition-transform duration-200 group-hover:translate-x-1" />

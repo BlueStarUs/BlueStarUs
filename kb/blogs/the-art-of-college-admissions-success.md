@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Art of College Admissions Success"
 description: "Ah, the college admissions officer. Wouldn't you like to get inside their head? Well, you can"
-resource: "/blogs/the-art-of-college-admissions-success"
+resource: "/blog/the-art-of-college-admissions-success"
 tags: ["Art Admissions", "College Admissions Tips", "Graduate Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -33,5 +33,5 @@ Gone are the days when good grades, standardized test scores, and volunteering a
 
 How does your application achieve gem status? As Kingsbury states, most important is "to be yourself in the application process. Trying to be something that you're not is one thing that actually turns a lot of admissions officers off." Know who you are, select the most distinctive "facets" of you, own your experiences and accomplishments, insert your personality into your application essay writing voice, and your admissions application will come alive. There is no formula for this. The key, rather, is to exercise skills in strategy and creativity. This is why admissions success is not a science but an art.
 
-Want personalized, one-on-one help with college admissions? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want personalized, one-on-one help with college admissions? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

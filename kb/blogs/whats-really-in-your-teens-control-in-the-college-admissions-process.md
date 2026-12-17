@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "What's Really in Your Teen's Control in the College Admissions Process"
 description: "If you are the parent of a high-achieving, college-bound teen, you know how confusing the college admissions process can feel. With so many factors at play, it is easy to wonder which ones your child can influence and which ones are entirely out of their hands. The reality is that while some aspects of admissions are beyond control, many of the most important areas can be shaped by a student's preparation, focus, and strategy. Understanding this distinction helps families use their energy where it matters most. The Factors That Matter Most: What's Really in a Student's Control Contrary to the myths […]"
-resource: "/blogs/whats-really-in-your-teens-control-in-the-college-admissions-process"
+resource: "/blog/whats-really-in-your-teens-control-in-the-college-admissions-process"
 tags: ["College Planning", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

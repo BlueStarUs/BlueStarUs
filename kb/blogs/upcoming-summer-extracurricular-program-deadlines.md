@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Upcoming Summer & Extracurricular Program Deadlines"
 description: "Attending summer programs offer amazing growth experiences and more clarity about possible future college majors and careers."
-resource: "/blogs/upcoming-summer-extracurricular-program-deadlines"
+resource: "/blog/upcoming-summer-extracurricular-program-deadlines"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -200,4 +200,4 @@ Feb. 26
 
 Learn more
 
-Want help finding or applying to a summer program? Schedule a free consultation to learn more about our college planning services .
+Want help finding or applying to a summer program? Schedule a consultation to learn more about our college planning services .

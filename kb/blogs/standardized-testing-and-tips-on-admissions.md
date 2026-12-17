@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Standardized Testing and Tips on Admissions"
 description: "In this time of admissions disruption, it's so important to stay informed."
-resource: "/blogs/standardized-testing-and-tips-on-admissions"
+resource: "/blog/standardized-testing-and-tips-on-admissions"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -55,4 +55,4 @@ What I can say is that I'm enjoying coaching our students in responding to rapid
 
 Disruptions are surely irritating. They are also instructive. The more we accept change and understand it, the better we can plan for a successful future. I hope this reportage and these observations are helpful to you!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

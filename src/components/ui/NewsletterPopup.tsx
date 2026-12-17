@@ -1,8 +1,14 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import Image from "next/image";
-import { X, Mail, CheckCircle2, ArrowRight, Sparkles, Loader2, ShieldCheck } from "lucide-react";
+import {
+  X,
+  Mail,
+  CheckCircle2,
+  ArrowRight,
+  Sparkles,
+  Loader2,
+} from "lucide-react";
 import { BrandStar } from "@/components/ui/Icons";
 
 const STORAGE_KEY = "bluestars_newsletter_popup_seen";
@@ -88,7 +94,7 @@ export function NewsletterPopup() {
       aria-labelledby="popup-title"
       className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs animate-in fade-in duration-300"
     >
-      <div className="relative w-full max-w-lg bg-white rounded-[12px] shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] overflow-hidden animate-in zoom-in-95 duration-200">
+      <div className="relative w-full max-w-lg bg-white rounded-[10px] border border-brand-border overflow-hidden animate-in zoom-in-95 duration-200">
         {/* Header Ribbon with Brand Star */}
         <div className="relative bg-brand-ink text-white p-6 sm:p-7 overflow-hidden">
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#00b4d8]/20 rounded-full blur-2xl pointer-events-none" />
@@ -104,7 +110,7 @@ export function NewsletterPopup() {
           </button>
 
           <div className="relative z-10">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-[4px] bg-[#0d4f7c]/90 border border-[#38bdf8]/40 text-[#79c3f7] text-[11px] font-bold tracking-wider uppercase font-heading mb-2.5">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-[4px] bg-brand-deepTeal/90 border border-[#38bdf8]/40 text-[#79c3f7] text-[11px] font-bold tracking-wider uppercase font-heading mb-2.5">
               <Sparkles className="w-3 h-3 text-[#38bdf8]" />
               <span>Admissions Intelligence</span>
             </div>
@@ -121,10 +127,10 @@ export function NewsletterPopup() {
         </div>
 
         {/* Form Body */}
-        <div className="p-6 sm:p-7 bg-[#fbfdff]">
+        <div className="p-6 sm:p-7 bg-brand-mist">
           {status === "success" ? (
             <div className="py-6 text-center animate-in fade-in duration-300">
-              <div className="w-12 h-12 rounded-full bg-[#f3eee5] text-[#2F9E5C] mx-auto flex items-center justify-center mb-3">
+              <div className="w-12 h-12 rounded-full bg-brand-mist text-[#2F9E5C] mx-auto flex items-center justify-center mb-3">
                 <CheckCircle2 className="w-7 h-7" />
               </div>
               <h4 className="font-heading font-extrabold text-lg text-brand-navy">
@@ -154,7 +160,7 @@ export function NewsletterPopup() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@example.com"
-                    className="w-full pl-10 pr-4 py-2.5 sm:py-3 rounded-[6px] border border-[#e9e3d8] focus:border-brand-ink bg-white text-brand-navy placeholder-brand-text/50 text-xs sm:text-[13.5px] outline-none focus:ring-2 focus:ring-brand-blue/20 transition-all font-sans"
+                    className="w-full pl-10 pr-4 py-2.5 sm:py-3 rounded-[6px] border border-brand-border focus:border-brand-ink bg-white text-brand-navy placeholder-brand-text/50 text-xs sm:text-[13.5px] outline-none focus:ring-2 focus:ring-brand-blue/20 transition-all font-sans"
                   />
                 </div>
               </div>
@@ -174,7 +180,7 @@ export function NewsletterPopup() {
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full sm:flex-1 py-3 px-5 rounded-[6px] bg-brand-ink hover:bg-brand-blue active:scale-[0.98] text-white text-xs sm:text-[13.5px] font-bold font-heading transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                  className="w-full sm:flex-1 py-3 px-5 rounded-[6px] bg-brand-ink hover:bg-brand-blue active:scale-[0.98] text-white text-xs sm:text-[13.5px] font-bold font-heading transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                 >
                   {status === "submitting" ? (
                     <>

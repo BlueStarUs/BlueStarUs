@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Admitted into First-Choice School, The University of Michigan! (Leslie)"
 resource: "/stories/leslie-michigan-first-choice"
-tags: ["University of Michigan", "Cupertino High", "First-Choice School", "Early Preparation", "Ivy League & Elite"]
+tags: ["University of Michigan", "First-Choice School", "Early Preparation", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Cupertino High School
+Blue Stars Student
 Cupertino, CA
 Admitted to: University of Michigan (Go Wolverines!)
 

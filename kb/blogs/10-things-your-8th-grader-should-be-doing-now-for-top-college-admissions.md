@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "10 Things Your 8th Grader Should Be Doing Now for Top College Admissions"
 description: "By following these critical steps, your child will not only become a strong applicant but also develop essential skills and values for success in college and life."
-resource: "/blogs/10-things-your-8th-grader-should-be-doing-now-for-top-college-admissions"
+resource: "/blog/10-things-your-8th-grader-should-be-doing-now-for-top-college-admissions"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -67,4 +67,4 @@ With over 15 years of experience, Blue Stars has a proven track record of guidin
 
 We are committed to helping your child reach their full potential and achieve their academic goals.
 
-Click below for a free, 30-minute consultation to learn more about how we can support your 8th grader's journey to top college admissions.
+Click below for a consultation to learn more about how we can support your 8th grader's journey to top college admissions.

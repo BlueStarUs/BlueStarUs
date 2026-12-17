@@ -1,15 +1,15 @@
 ---
 type: "Success Story"
-title: "Dr. M Is So Much More than a Counselor—She’s a Life Mentor (Michael B.)"
+title: "Dr. M Is So Much More than a Counselor—She’s a Life Mentor (Michael)"
 resource: "/stories/michael-b-saratoga"
-tags: ["Saratoga High", "Authentic Spikes", "Interview Prep", "Life Mentor", "Ivy League & Elite"]
+tags: ["Authentic Spikes", "Interview Prep", "Life Mentor", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Saratoga High School
+Blue Stars Student
 Saratoga, CA
 Admitted to: Dream Schools Acceptance
 

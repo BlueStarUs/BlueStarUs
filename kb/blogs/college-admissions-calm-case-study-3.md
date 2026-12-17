@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Admissions Calm Case Study 3: Embrace The Winding Road"
 description: "As it turns out, colleges appreciate students who try things out and present a diverse set of curiosities in their application."
-resource: "/blogs/college-admissions-calm-case-study-3"
+resource: "/blog/college-admissions-calm-case-study-3"
 tags: ["The Calm Way", "College Admissions Tips", "The Calm Way Series"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -47,4 +47,4 @@ A highly creative and intellectually curious person, Rose pursued her interests 
 Being accepted to your dream school for exactly who you are at the time of applying provides an inner calm like no other for student and parent alike. It is a form of recognition that helps build personal strength in a young adult just embarking on their own life journey. Even though it may seem contrary to popular logic, the winding road to college is the real winner.
 
 Curious about College Admissions the Calm Way for you and your child? Schedule a free introductory meeting and start your journey today!
-Book A Free Meeting Today!
+Book A Meeting Today!

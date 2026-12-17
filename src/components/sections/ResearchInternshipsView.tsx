@@ -168,7 +168,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
           2. OVERVIEW & APPROACH SECTION
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-14 xl:gap-16 items-start">
             {/* Left: Rich Overview Narrative + 3 Stats */}
             <motion.div
@@ -196,23 +196,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                 {service.overview.paragraph2}
               </p>
 
-              {/* Key Stats Row */}
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 pt-4 border-t border-brand-border/60">
-                {service.overview.keyStats.map((stat) => (
-                  <motion.div
-                    key={stat.label}
-                    whileHover={{ y: -3 }}
-                    className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-center"
-                  >
-                    <div className="text-lg sm:text-2xl font-extrabold text-brand-blue font-heading tracking-tight">
-                      {stat.value}
-                    </div>
-                    <div className="text-[11px] sm:text-xs font-semibold text-brand-navy font-heading mt-0.5">
-                      {stat.label}
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
+              {/* Stat chips removed (design guidelines: no vague counters) */}
             </motion.div>
 
             {/* Right: Modern Program Profile Card */}
@@ -221,7 +205,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.15 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="relative bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] p-6 sm:p-8 overflow-hidden"
+              className="relative bg-white rounded-[6px] border border-brand-border p-6 sm:p-8 overflow-hidden"
             >
               {/* Corner Petal Accent */}
               <svg
@@ -239,7 +223,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
               </svg>
 
               <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f5f1ea] text-brand-blue text-xs font-bold font-heading mb-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-brand-mist text-brand-blue text-xs font-bold font-heading mb-4">
                   <span>Program Profile</span>
                 </div>
 
@@ -263,7 +247,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[5px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200 shadow-sm hover:shadow-md"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[6px] font-bold text-xs sm:text-[13.5px] font-heading bg-brand-ink text-white hover:bg-brand-blue transition-all duration-200"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4" />
@@ -282,7 +266,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
       <PhotoBackdropSection image="/images/services/research-internships/step_img/Execution_Mentorship_Faculty_Outreach.png" className="py-12 sm:py-16 lg:py-20">
         {/* Background Organic Waves */}
 
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="bs-container relative z-10">
           <BackdropHeading kicker="Core pillars" title="What We Focus On During Your Program" />
 
           {/* 4 Pillar Cards Grid - 2x2 with Compact Height Images */}
@@ -302,7 +286,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                   key={pillar.title}
                   variants={cardItemVariants}
                   whileHover={{ y: -5, transition: { duration: 0.25 } }}
-                  className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)] hover:shadow-[0_1px_3px_rgba(18,48,90,0.05)] transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group"
+                  className="bg-white rounded-[6px] border border-brand-border transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden group"
                 >
                   {/* Decorative Top-Right Corner Arc */}
                   <svg
@@ -337,7 +321,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                       </p>
 
                       {/* Compact Responsive Pillar Image from research-internships folder */}
-                      <div className="relative w-full h-[140px] sm:h-[180px] md:h-[200px] rounded-[6px] overflow-hidden mb-4 border border-[#e9e3d8] bg-[#f5f1ea] shadow-2xs group-hover:shadow-xs transition-shadow">
+                      <div className="relative w-full h-[140px] sm:h-[180px] md:h-[200px] rounded-[6px] overflow-hidden mb-4 border border-brand-border bg-brand-mist group-hover:shadow-xs transition-shadow">
                         <Image
                           src={imageSrc}
                           alt={pillar.title}
@@ -350,7 +334,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                     </div>
 
                     {/* Highlights List */}
-                    <ul className="space-y-2 pt-3 border-t border-[#e9e3d8]">
+                    <ul className="space-y-2 pt-3 border-t border-brand-border">
                       {pillar.highlights.map((item) => (
                         <li
                           key={item}
@@ -374,7 +358,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
              (With 4 Images from step_img folder)
           ======================================================== */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
@@ -412,10 +396,10 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                   key={step.stepNumber}
                   variants={cardItemVariants}
                   whileHover={{ y: -6, transition: { duration: 0.25 } }}
-                  className="relative rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] p-6 sm:p-7 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group overflow-hidden"
+                  className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-shadow group overflow-hidden"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4 shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
                       {step.stepNumber}
                     </div>
 
@@ -429,7 +413,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                   </div>
 
                   {/* Step Image from step_img folder */}
-                  <div className="relative w-full aspect-[16/10] rounded-[5px] overflow-hidden border border-[#e9e3d8] bg-white mt-2">
+                  <div className="relative w-full aspect-[16/10] rounded-[6px] overflow-hidden border border-brand-border bg-white mt-2">
                     <Image
                       src={stepImageSrc}
                       alt={step.title}
@@ -448,14 +432,14 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
       {/* ========================================================
           5. KEY DELIVERABLES SECTION (What's Included)
           ======================================================== */}
-      <section className="py-12 sm:py-16 bg-[#faf7f2] border-y border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 bg-brand-mist border-y border-brand-border">
+        <div className="bs-container">
           <motion.div
             variants={fadeUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.15 }}
-            className="bg-white rounded-[6px] p-6 sm:p-10 border border-[#e9e3d8] shadow-[0_1px_3px_rgba(18,48,90,0.05)]"
+            className="bg-white rounded-[6px] p-6 sm:p-10 border border-brand-border"
           >
             <div className="max-w-2xl mb-8">
               <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading block mb-2">
@@ -470,7 +454,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
               {service.deliverables.map((item) => (
                 <div
                   key={item}
-                  className="flex items-center gap-3.5 p-4 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8]"
+                  className="flex items-center gap-3.5 p-4 rounded-[6px] bg-brand-mist border border-brand-border"
                 >
                   <BlueCircleCheck className="w-5 h-5 flex-shrink-0" />
                   <span className="text-[15px] sm:text-[16px] font-semibold text-brand-navy font-heading">
@@ -487,7 +471,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
           6. FAQ SECTION
           ======================================================== */}
       <section className="py-14 sm:py-18 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bs-container">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-14 items-start">
             <motion.div
               variants={fadeUpVariants}
@@ -549,7 +533,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.15 }}
-            className="relative rounded-[5px] bg-brand-ink text-white shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#2072a7]/40 overflow-hidden"
+            className="relative rounded-[6px] bg-brand-ink text-white border border-[#2072a7]/40 overflow-hidden"
           >
             {/* Luminous Wave Ribbons */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
@@ -558,8 +542,8 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
             <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] items-center relative z-10">
               {/* Left Column: Text, Highlights & Action Button */}
               <div className="p-7 sm:p-10 lg:p-12 xl:p-14 flex flex-col items-start text-left">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[5px] bg-[#0d4f7c]/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3 shadow-xs">
-                  <span className="w-1.5 h-1.5 rounded-[5px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[6px] bg-brand-deepTeal/80 border border-[#2597e0]/50 text-[#79c3f7] text-[11px] sm:text-xs font-bold tracking-[0.14em] uppercase font-heading mb-3">
+                  <span className="w-1.5 h-1.5 rounded-[6px] bg-[#38bdf8] animate-pulse" aria-hidden="true" />
                   <span>READY TO TAKE THE NEXT STEP?</span>
                 </div>
 
@@ -591,7 +575,7 @@ export function ResearchInternshipsView({ service }: ResearchInternshipsViewProp
                     href="https://meetings-na2.hubspot.com/bluestars/initial-consultation"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[5px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-[15px] font-heading shadow-[0_8px_24px_rgba(0,0,0,0.2)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.25)] transition-all duration-200 group"
+                    className="inline-flex items-center gap-2.5 px-7 py-3.5 sm:py-4 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-[15px] font-heading transition-all duration-200 group"
                   >
                     <span>Book Your Initial Consultation</span>
                     <ArrowRight className="w-4 h-4 text-brand-navy transition-transform duration-200 group-hover:translate-x-1" />

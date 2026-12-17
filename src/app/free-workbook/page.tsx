@@ -3,12 +3,8 @@ import { Metadata } from "next";
 import Link from "next/link";
 import {
   BookOpen,
-  CheckCircle2,
   Sparkles,
   ArrowRight,
-  ShieldCheck,
-  Star,
-  Users,
   Award,
 } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
@@ -53,7 +49,7 @@ const WORKBOOK_FAQS = [
   {
     question: "Is this workbook truly 100% free?",
     answer:
-      "Yes, completely free. There are no credit card requirements or surprise paywalls. You can fill out the form for instant email delivery and download the PDF directly to your device right now.",
+      "Yes, completely free. There are no credit card requirements or surprise paywalls. Fill out the form and the PDF downloads to your device right away.",
   },
   {
     question: "What grades is this workbook designed for?",
@@ -104,8 +100,8 @@ export default function FreeWorkbookPage() {
         <FreeWorkbookSection />
 
       {/* Why This Workbook Matters - 3 Column Feature Grid (Services Theme) */}
-      <section className="py-12 sm:py-16 bg-[#f3eee5] border-b border-[#e9e3d8]">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 sm:py-16 bg-brand-mist border-b border-brand-border">
+        <div className="bs-container">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <div className="w-12 h-[3px] bg-brand-ink rounded-full mb-3.5 mx-auto" aria-hidden="true" />
             <h2 className="text-2xl sm:text-[30px] font-extrabold text-brand-navy font-heading tracking-tight leading-snug">
@@ -117,8 +113,8 @@ export default function FreeWorkbookPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f5f1ea] text-brand-blue grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-brand-blue grid place-items-center mb-4">
                 <BookOpen className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
@@ -129,8 +125,8 @@ export default function FreeWorkbookPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f3eee5] text-[#2F9E5C] grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-[#2F9E5C] grid place-items-center mb-4">
                 <Sparkles className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
@@ -141,12 +137,12 @@ export default function FreeWorkbookPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md transition-shadow">
-              <div className="w-11 h-11 rounded-[5px] bg-[#f5f1ea] text-brand-blue grid place-items-center mb-4">
+            <div className="bg-white p-6 rounded-[6px] border border-brand-border transition-shadow">
+              <div className="w-11 h-11 rounded-[6px] bg-brand-mist text-brand-blue grid place-items-center mb-4">
                 <Award className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-brand-navy font-heading mb-2">
-                16+ Years of Proven Results
+                Used in our own counseling since 2010
               </h3>
               <p className="text-[14.5px] sm:text-[15.5px] leading-[24px] text-brand-text font-sans">
                 Created by Dr. Amy Morgenstern, this signature toolkit helps students and families gain clarity and guide their path into Stanford, Harvard, MIT, and premier colleges nationwide.
@@ -165,8 +161,8 @@ export default function FreeWorkbookPage() {
 
       {/* Consultation CTA Banner */}
       <section className="py-12 sm:py-16 bg-white">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[5px] bg-brand-ink text-white p-8 sm:p-12 text-center max-w-4xl mx-auto shadow-lg border border-[#2072a7]/40">
+        <div className="bs-container">
+          <div className="rounded-[6px] bg-brand-ink text-white p-8 sm:p-12 text-center max-w-4xl mx-auto border border-[#2072a7]/40">
             <span className="text-xs font-bold uppercase tracking-wider text-[#79c3f7] font-heading mb-2 inline-block">
               READY FOR 1-ON-1 ADVISING?
             </span>
@@ -181,14 +177,14 @@ export default function FreeWorkbookPage() {
                 href={HUBSPOT_CONSULTATION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-[#f3eee5] shadow-md transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-[#07466f] bg-white hover:bg-brand-mist transition-all"
               >
                 <span>Book Your Initial Consultation</span>
                 <ArrowRight className="w-4 h-4 text-[#07466f]" />
               </Link>
               <Link
                 href="/resources/videos"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-white border border-white/30 hover:bg-white/10 transition-all"
               >
                 <span>Watch Video Masterclasses</span>
               </Link>

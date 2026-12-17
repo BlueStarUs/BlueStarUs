@@ -2,103 +2,114 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ==============================================================================
+   BLUE STARS DESIGN GUIDELINES (December 2026)
+   Headings and large numbers: Source Serif 4 Semibold, upright only.
+   Body, navigation, buttons, forms: Source Sans 3. Montserrat and Lato live only inside the logo.
+   White base page, full-width colour bands, colour only on headings and numbers.
+   ============================================================================== */
 :root {
-  /* ==============================================================================
-     OFFICIAL BLUESTARS BRAND PALETTE (RGB, HEX, CMYK SPEC)
-     ============================================================================== */
-  --brand-teal: #0199bb;         /* RGB: 1-153-187 | HEX: 0199BB | CMYK: 79-23-18-0 */
-  --brand-mint: #8fd2c8;         /* RGB: 143-210-200 | HEX: 8FD2C8 | CMYK: 43-0-25-0 */
-  --brand-blue: #1166b0;         /* RGB: 17-102-176 | HEX: 1166B0 | CMYK: 91-62-1-0 */
-  --brand-navy: #025269;         /* RGB: 2-82-105 | HEX: 025269 | CMYK: 95-60-42-23 */
-  --brand-green: #7bc144;        /* RGB: 123-193-68 | HEX: 7BC144 | CMYK: 57-0-99-0 */
-  --brand-slate-teal: #65a1ac;   /* RGB: 101-161-172 | HEX: 65A1AC | CMYK: 62-23-29-0 */
-  --brand-turquoise: #2fbebc;    /* RGB: 47-190-188 | HEX: 2FBEBC | CMYK: 69-0-31-0 */
-  --brand-gray: #646464;         /* RGB: 100-100-100 | HEX: 646464 | CMYK: 60-52-51-21 */
+  --brand-royal: #1166b0;        /* Royal Blue: white text allowed */
+  --brand-deep-teal: #025269;    /* Deep Teal: white text allowed, headings */
+  --brand-bright-blue: #0199bb;  /* large headings, icons, accents only */
+  --brand-teal: #2fbebc;         /* large headings, icons, accents only */
+  --brand-mint: #8fd2c8;         /* light bands with navy text */
+  --brand-green: #7bc144;        /* sparingly */
+  --brand-steel: #65a1ac;        /* secondary accents and rules */
+  --brand-gray: #646464;         /* captions */
+  --brand-blue: #1166b0;
+  --brand-navy: #025269;
+  --brand-slate-teal: #65a1ac;
+  --brand-turquoise: #2fbebc;
 
-  /* Semantic Theme Mappings */
   --navy: #025269;
   --navy-dark: #013b4c;
   --blue: #1166b0;
   --blue-light: #0199bb;
-  --sky: #f3efe7;
-  --bg: #faf7f2;
-  --text: #646464;
-  --heading: #12305a;
+  --sky: #f2f8fa;
+  --bg: #ffffff;
+  --mist: #f2f8fa;
+  --text: #3d3d3d;
+  --heading: #025269;
   --green: #7bc144;
-  --line: #e9e3d8;
-  --radius: 14px;
-  --shadow: 0 8px 28px rgba(2, 82, 105, 0.08);
+  --line: #dce7ec;
+  --radius: 10px;
+  --shadow: none;
 
-  --font-montserrat: var(--font-montserrat-local), "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-jakarta: var(--font-montserrat);
-  --font-inter: var(--font-montserrat);
-  --font-display: var(--font-fraunces-local), "Fraunces", Georgia, "Times New Roman", serif;
-  --ivory: #faf7f2;
-  --ink: #12305a;
+  --font-sans: var(--font-sans-local), "Source Sans 3", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-montserrat: var(--font-sans);
+  --font-jakarta: var(--font-sans);
+  --font-inter: var(--font-sans);
+  --font-display: var(--font-serif-local), "Source Serif 4", Georgia, "Times New Roman", serif;
+  --ivory: #f2f8fa;
+  --ink: #025269;
 }
-
 
 * {
   box-sizing: border-box;
 }
 
-html {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+html,
+body {
+  font-family: var(--font-sans);
 }
 
 body {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--text);
   background-color: #ffffff;
   line-height: 1.6;
-  font-weight: 400; /* Montserrat Regular */
+  font-weight: 400;
+  font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Headings: Montserrat Bold (700) with brand primary color #1166B0 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
+  font-family: var(--font-display) !important;
+  font-style: normal !important;
+  letter-spacing: -0.005em;
+}
+
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  color: #12305a;
-  letter-spacing: -0.015em;
-  font-weight: 700;
+  color: var(--heading);
+  font-weight: 600;
+}
+/* One heading weight sitewide (Semibold 600), whatever utility a component still carries. */
+:not([data-admin] *):is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 600 !important;
 }
 
-/* Ensure all website headings render in #1166B0 across all viewport sizes unless explicitly inverted/white for dark banners */
-h1:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h2:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h3:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h4:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h5:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h6:not([class*="text-white"]):not([class*="text-slate-"]):not([class*="text-gray-"]):not([class*="text-[#"]):not([class*="text-emerald-"]):not([class*="text-brand-green"]):not([class*="text-brand-teal"]):not([class*="text-brand-ink"]),
-h1.text-brand-navy,
-h2.text-brand-navy,
-h3.text-brand-navy,
-h4.text-brand-navy,
-h5.text-brand-navy,
-h6.text-brand-navy {
-  color: #12305a !important;
+/* Headings are upright only: no italic spans or emphasis inside them. */
+h1 *,
+h2 *,
+h3 *,
+h4 *,
+.font-display * {
+  font-style: normal !important;
 }
 
 h1 {
-  font-weight: 700;
-  line-height: 1.18;
+  line-height: 1.14;
 }
 
 h2 {
-  font-weight: 700;
-  line-height: 1.24;
+  line-height: 1.2;
 }
 
 h3 {
-  font-weight: 700;
   font-size: 1.25rem;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 @media (min-width: 640px) {
   h3 {
@@ -106,57 +117,30 @@ h3 {
   }
 }
 
+h4,
+h5,
+h6 {
+  line-height: 1.35;
+}
+
+/* Body text 17-18px on desktop, black or gray */
 p {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
-  font-size: 15px;
-  line-height: 25px;
-  font-weight: 400; /* Montserrat Regular */
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
   color: var(--text);
 }
 @media (min-width: 640px) {
   p {
-    font-size: 16px;
-    line-height: 27px;
+    font-size: 17px;
   }
 }
 
-h4,
-h5,
-h6 {
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-/* Navigation elements: Montserrat Medium (500) & SemiBold (600) */
 nav,
 nav a,
 [role="navigation"],
-.nav-link {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
-  font-weight: 500;
-}
-
-/* Buttons and interactive submit controls: Montserrat SemiBold (600) */
-button,
-.btn,
-[role="button"],
-input[type="submit"],
-input[type="button"],
-input[type="reset"] {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
-  font-weight: 600;
-}
-
-/* Section titles, kickers, badges, and labels: Montserrat SemiBold / Bold */
-.section-title,
-.section-subtitle,
-.section-kicker,
-.font-heading,
-label {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
-}
-
-/* Body text, descriptions, lists, tables: Montserrat Regular (400) */
+.nav-link,
 p,
 li,
 dd,
@@ -166,24 +150,145 @@ caption,
 table,
 th,
 td,
+label,
 .body-text,
-.font-sans {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+.font-sans,
+input,
+textarea,
+select {
+  font-family: var(--font-sans);
 }
 
-/* Captions and footnotes: Montserrat Light (300) / Regular (400) */
+button,
+.btn,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+input[type="reset"] {
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
 figcaption,
 caption,
 .caption-text {
-  font-weight: 300; /* Montserrat Light */
+  font-weight: 400;
   color: var(--brand-gray);
 }
 
-/* Form input elements use Montserrat */
-input:not([type="submit"]):not([type="button"]):not([type="reset"]),
-textarea,
-select {
-  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+/* ---------- Remove the template feel (public site only) ----------
+   Small labels in sentence case, not all caps or letter-spaced. */
+:where(body) :not([data-admin] *).uppercase {
+  text-transform: none;
+}
+:not([data-admin] *)[class*="tracking-[0.1"],
+:not([data-admin] *)[class*="tracking-[0.2"],
+:not([data-admin] *)[class*="tracking-[0.3"],
+:not([data-admin] *).tracking-widest,
+:not([data-admin] *).tracking-wider {
+  letter-spacing: 0;
+}
+
+/* Shared building blocks for the redesigned pages */
+.bs-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+@media (min-width: 640px) {
+  .bs-container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+.bs-section {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+@media (min-width: 1024px) {
+  .bs-section {
+    padding-top: 88px;
+    padding-bottom: 88px;
+  }
+}
+.bs-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--brand-royal);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.bs-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.16;
+  color: var(--brand-deep-teal);
+}
+@media (min-width: 1024px) {
+  .bs-h2 {
+    font-size: 42px;
+  }
+}
+.bs-lead {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text);
+}
+@media (min-width: 640px) {
+  .bs-lead {
+    font-size: 18px;
+  }
+}
+.bs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 6px;
+  background: var(--brand-royal);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  padding: 14px 24px;
+  transition: background-color 0.15s ease;
+}
+.bs-btn:hover {
+  background: #0d5596;
+}
+.bs-btn:focus-visible,
+.bs-link:focus-visible {
+  outline: 2px solid var(--brand-bright-blue);
+  outline-offset: 3px;
+}
+.bs-btn-white {
+  background: #fff;
+  color: var(--brand-deep-teal);
+}
+.bs-btn-white:hover {
+  background: #e3eef7;
+}
+.bs-link {
+  font-weight: 600;
+  color: var(--brand-royal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.bs-link:hover {
+  color: var(--brand-deep-teal);
+}
+.bs-card {
+  background: #fff;
+  border-radius: 10px;
 }
 
 /* Custom image mask utilities matching original design */
@@ -604,20 +709,4 @@ h3.font-display {
   letter-spacing: -0.005em;
 }
 
-/* Homepage admissions ticker: slow continuous scroll, pauses on hover/focus,
-   and stays still for visitors who prefer reduced motion. */
-@keyframes admits-ticker-scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-.admits-ticker__track {
-  animation: admits-ticker-scroll 90s linear infinite;
-}
-.admits-ticker:hover .admits-ticker__track,
-.admits-ticker:focus-within .admits-ticker__track {
-  animation-play-state: paused;
-}
-@media (prefers-reduced-motion: reduce) {
-  .admits-ticker { overflow-x: auto; }
-  .admits-ticker__track { animation: none; }
-}
+

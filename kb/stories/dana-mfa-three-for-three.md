@@ -5,11 +5,11 @@ resource: "/stories/dana-mfa-three-for-three"
 tags: ["MFA Programs", "Portfolio Composition", "Artist Statement", "3 for 3 Acceptances", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Los Gatos High School
+Blue Stars Student
 Los Gatos, CA / Tel Aviv
 Admitted to: 100% Acceptance to Top MFA Programs
 

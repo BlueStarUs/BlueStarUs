@@ -5,7 +5,7 @@ resource: "/stories/adrian-brown-env"
 tags: ["Brown University", "COSMOS Program", "10th Grade Start", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

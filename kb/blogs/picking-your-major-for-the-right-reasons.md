@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Picking Your Major for the Right Reasons"
 description: "But what if the activities your teen loves relate to a career in which their chances of success are slim?"
-resource: "/blogs/picking-your-major-for-the-right-reasons"
+resource: "/blog/picking-your-major-for-the-right-reasons"
 tags: ["Art Admissions", "Art School", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

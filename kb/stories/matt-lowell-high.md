@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "I Will Be Forever Grateful That My Daughter Found Her Authentic Self (Matt)"
 resource: "/stories/matt-lowell-high"
-tags: ["Lowell High School", "Rising Senior Mentorship", "STEM & Engineering"]
+tags: ["Rising Senior Mentorship", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Dad of Rising Senior, Lowell High School
+Blue Stars Parent
 San Francisco, CA
 Admitted to: Rising Senior, Lowell High School
 

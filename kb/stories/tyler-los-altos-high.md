@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Learning to Become a Better Writer & Managing the Workload (Tyler)"
 resource: "/stories/tyler-los-altos-high"
-tags: ["Los Altos High", "Writing Mastery", "Manageable Workload", "Insider Perspective", "STEM & Engineering"]
+tags: ["Writing Mastery", "Manageable Workload", "Insider Perspective", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Los Altos High School
+Blue Stars Student
 Los Altos, CA
 Admitted to: Top Universities (Insider Perspective)
 

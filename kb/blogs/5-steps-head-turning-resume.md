@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Admissions Survival Toolkit: Five Steps to a Head-Turning Resume"
 description: "Use our Student Resume Guide to get started! You'll find 5 Steps to a Head-Turning Resume, a Resume Checklist, and clear examples"
-resource: "/blogs/5-steps-head-turning-resume"
+resource: "/blog/5-steps-head-turning-resume"
 tags: ["Admissions Strategy", "Admissions Survival Toolkit"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -48,5 +48,5 @@ The stronger your resume is, the more prepared you will be for admissions season
 
 - Don't forget to update regularly!
 
-If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you a free in-depth assessment.
-Book A Free Meeting Today!
+If you decide you might like the support of an expert college counselor, Blue Stars will be happy to give you an in-depth assessment.
+Book A Meeting Today!

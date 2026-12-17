@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Summer & Extracurricular Opportunities"
 description: "It's essential for teens to develop their interests through summer & extracurricular activities starting in ninth grade for college."
-resource: "/blogs/summer-extracurricular-opportunities"
+resource: "/blog/summer-extracurricular-opportunities"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

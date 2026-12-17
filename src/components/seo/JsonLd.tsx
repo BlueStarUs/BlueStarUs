@@ -72,7 +72,7 @@ export function WebSiteJsonLd({ url = SITE_CONFIG.url }: WebSiteJsonLdProps) {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${SITE_CONFIG.url}/blogs?q={search_term_string}`,
+        urlTemplate: `${SITE_CONFIG.url}/blog?q={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },

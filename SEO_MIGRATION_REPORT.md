@@ -36,10 +36,10 @@ A production-ready native XML sitemap (`/sitemap.xml`), comprehensive `robots.tx
 ### Example URL Mappings:
 1. **Old Blog Post (WordPress root permalink):**  
    `https://bluestars.us/10-things-your-8th-grader-should-be-doing-now-for-top-college-admissions/`  
-   ↳ `301 Permanent` → `https://bluestars.us/blogs/10-things-your-8th-grader-should-be-doing-now-for-top-college-admissions`
+   ↳ `301 Permanent` → `https://bluestars.us/blog/10-things-your-8th-grader-should-be-doing-now-for-top-college-admissions`
 2. **Old Category Archive:**  
    `https://bluestars.us/category/college-admissions-tips/`  
-   ↳ `301 Permanent` → `https://bluestars.us/blogs?category=Admissions+Strategy`
+   ↳ `301 Permanent` → `https://bluestars.us/blog?category=Admissions+Strategy`
 3. **Old Testimonial Slug:**  
    `https://bluestars.us/testimonial/jeanie-risd-arts/`  
    ↳ `301 Permanent` → `https://bluestars.us/stories/jeanie-risd-arts`
@@ -59,7 +59,7 @@ Every public indexable page now features a unique SEO title, meta description (1
 
 - **Brand Repetition Elimination:** Configured Next.js Root Layout `title.template` (`%s | Blue Stars Admissions Consulting`) alongside dedicated page titles to guarantee the brand name is never duplicated (e.g. avoiding *"About Us | Blue Stars | Blue Stars"*).
 - **Homepage Absolute Title:** `Blue Stars Admissions Consulting | College Admissions Counselors`
-- **Canonical Consistency:** All query-parameter-based URLs canonicalize back to their clean base path (e.g. `/blogs?category=College+Planning` canonicalizes to `https://bluestars.us/blogs`).
+- **Canonical Consistency:** All query-parameter-based URLs canonicalize back to their clean base path (e.g. `/blog?category=College+Planning` canonicalizes to `https://bluestars.us/blog`).
 - **Noindex / Nofollow:** Private administrative and dashboard surfaces (`/admin/*`, `/dashboard/*`) have been sealed with `robots: { index: false, follow: false, nocache: true }`.
 
 ### B. XML Sitemap (`/sitemap.xml`)
@@ -94,9 +94,9 @@ Implemented through modular components (`src/components/seo/JsonLd.tsx`) with ze
    - Official social profiles: Facebook, Instagram, Pinterest, LinkedIn, YouTube, and Better Business Bureau (BBB) official profile.
    - Founder details: Dr. Amy Morgenstern.
 2. **WebSite:**
-   - Includes `potentialAction` `SearchAction` targeting `https://bluestars.us/blogs?q={search_term_string}`.
+   - Includes `potentialAction` `SearchAction` targeting `https://bluestars.us/blog?q={search_term_string}`.
 3. **Article / BlogPosting:**
-   - Injected dynamically on every single blog post (`/blogs/[slug]`).
+   - Injected dynamically on every single blog post (`/blog/[slug]`).
    - Includes headline, description, absolute cover image, `datePublished`, `dateModified`, author details, publisher entity, word count, and article section.
 4. **BreadcrumbList:**
    - Integrated on all dynamic services, blog posts, resources, guides, webinars, and story pages.
@@ -121,7 +121,7 @@ Implemented through modular components (`src/components/seo/JsonLd.tsx`) with ze
 The search functionality in `src/components/sections/BlogListing.tsx` has been upgraded to meet all technical requirements without altering the existing design:
 - **Search Scope:** Deep indexing across title, excerpt, full body text/intro, key takeaways, categories, tags, and author names.
 - **Case-Insensitive & Partial Matching:** Tokenized query parsing ensures multi-term searches like "stanford stem" match all relevant articles.
-- **URL Synchronization:** Bidirectional sync with URL search parameters (`?category=...`, `?q=...` or `?search=...`). Legacy category redirects (e.g. `/category/art-school/` -> `/blogs?category=Art+Admissions`) automatically activate the filtered view.
+- **URL Synchronization:** Bidirectional sync with URL search parameters (`?category=...`, `?q=...` or `?search=...`). Legacy category redirects (e.g. `/category/art-school/` -> `/blog?category=Art+Admissions`) automatically activate the filtered view.
 - **Debounced Input:** 250ms debounce prevents UI lag and unnecessary CPU overhead.
 - **Empty & No Results State:** Displays a user-friendly empty state with a "Reset All Filters & Search" button matching brand styling.
 - **Accessibility:** Full keyboard navigation, `role="search"`, Esc key clear shortcut, and `aria-live="polite"` result count announcements.
@@ -179,7 +179,7 @@ Running `node scripts/validate-seo-migration.js` yields:
 
 [5/6] Validating Structured Data (JSON-LD)...
   ✓ OrganizationJsonLd: EducationalOrganization schema with official BBB link, phone, address, founder
-  ✓ WebSiteJsonLd: WebSite with SearchAction query-input targeting /blogs?q={search_term_string}
+  ✓ WebSiteJsonLd: WebSite with SearchAction query-input targeting /blog?q={search_term_string}
   ✓ ArticleJsonLd: BlogPosting schema with author, publisher, datePublished, dateModified, image, wordCount
   ✓ BreadcrumbJsonLd: BreadcrumbList schema with item position tracking
   ✓ ServiceJsonLd: Service schema with provider and areaServed
@@ -203,9 +203,9 @@ Running `node scripts/validate-seo-migration.js` yields:
 1. **Production Deployment:** Deploy the build to production hosting (Vercel / AWS Amplify / VPS).
 2. **Submit Sitemap:** Open Google Search Console for `https://bluestars.us`, navigate to *Indexing > Sitemaps*, and submit `https://bluestars.us/sitemap.xml`.
 3. **Verify Robots.txt:** In GSC, use the robots.txt tester to verify that `/` is allowed and `/admin/` / `/dashboard/` / `/api/` are blocked.
-4. **URL Inspection & Live Test:** Inspect `https://bluestars.us/` and `https://bluestars.us/blogs` to verify schema validation and canonical URL resolution.
+4. **URL Inspection & Live Test:** Inspect `https://bluestars.us/` and `https://bluestars.us/blog` to verify schema validation and canonical URL resolution.
 5. **Monitor Coverage Report:** Over the first 14 days, check the *Pages* report for 301 redirect confirmation and ensure 0 legacy URLs 404 unexpectedly.
-6. **GA4 Realtime Verification:** Perform a test search on `/blogs` and submit a test inquiry on `/contact` to confirm events register in GA4 Realtime DebugView.
+6. **GA4 Realtime Verification:** Perform a test search on `/blog` and submit a test inquiry on `/contact` to confirm events register in GA4 Realtime DebugView.
 
 
 ---
@@ -220,8 +220,8 @@ script replaces it and tests the running site rather than the config).
   744/744 land on the expected page with permanent (308) redirects in at most two hops.
   - Fixed: the 36 old category URLs for *UC PIQs & Essays* and *STEM & Research* were landing on
     a broken filter, because Next.js decodes `%26` in redirect destinations and the `&` split the
-    query string. They now use category slugs (`/blogs?category=uc-piqs-essays`,
-    `/blogs?category=stem-research`), which the blog listing accepts.
+    query string. They now use category slugs (`/blog?category=uc-piqs-essays`,
+    `/blog?category=stem-research`), which the blog listing accepts.
   - Added: `/11x-higher-than-stanfords-own-admission-rate-its-the-blue-stars-way` (the original
     permalink, still linked from a UCLA post) and the two event redirects that were in
     `redirects-data.ts` but missing from `redirect-map.json`.

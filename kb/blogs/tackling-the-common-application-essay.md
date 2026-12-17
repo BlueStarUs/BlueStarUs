@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Tackling the Common Application Essay"
 description: "This blog post aims to provide you with valuable insights and tips to help you craft a successful Common Application Essay that will captivate the admissions officers and showcase your unique qualities."
-resource: "/blogs/tackling-the-common-application-essay"
+resource: "/blog/tackling-the-common-application-essay"
 tags: ["UC PIQs & Essays", "Application Essay Writing"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -76,6 +76,6 @@ Writing the Common Application Essay can be a complex and nuanced task, but your
 
 Do you want to ensure your teenager's application essay stands out? Is it important to you that it truly reflects their personality and experiences? Our team of expert application essay editors can provide the guidance you need. They are skilled at enhancing clarity, improving narrative flow, and ensuring your student's unique voice shines through.
 
-Why not take the first step? Sign up for a FREE consultation to learn more about our expert application essay editing service. Let's work together to help your teen make a lasting impression with their Common Application Essay.
+Why not take the first step? Sign up for a consultation to learn more about our expert application essay editing service. Let's work together to help your teen make a lasting impression with their Common Application Essay.
 
 Click below to secure your spot and begin your child's journey towards an exceptional application essay. Let us make the college application process easier and more successful for your family.

@@ -6,7 +6,7 @@ resource: "/resources/faq"
 tags: ["faq", "Extracurriculars, Research & Passions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # What is an 'admissions spike' and is it better than being well-rounded?
 

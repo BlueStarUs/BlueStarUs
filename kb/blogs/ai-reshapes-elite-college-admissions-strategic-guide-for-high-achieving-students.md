@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "AI Reshapes Elite College Admissions: Strategic Guide for High-Achieving Students"
 description: "Elite universities are rapidly integrating AI throughout their admissions processes, fundamentally changing how applications are evaluated and creating new considerations for competitive applicants. About 80% of colleges now use AI in admissions¹ with systems analyzing essays, transcripts, and predicting enrollment likelihood. Simultaneously, institutions have established clear policies governing student AI use, creating a landscape where understanding both sides of this technological shift becomes essential for strategic application planning. The implications are particularly significant for students targeting top-tier schools. Duke University's unprecedented decision in 2024 to eliminate numerical essay scoring specifically cited AI concerns,³ while 33% of high school seniors have used […]"
-resource: "/blogs/ai-reshapes-elite-college-admissions-strategic-guide-for-high-achieving-students"
+resource: "/blog/ai-reshapes-elite-college-admissions-strategic-guide-for-high-achieving-students"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

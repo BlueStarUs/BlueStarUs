@@ -9,7 +9,7 @@ export const HUBSPOT_CONSULTATION_URL =
 // rewritten to the Initial Consultation link by `rewriteLegacyBookingLinks` in src/lib/links.ts.
 
 export const DEFAULT_HERO_CONFIG: HeroConfig = {
-  kicker: "Boutique College Counseling \u00b7 Since 2010",
+  kicker: "Boutique college counseling since 2010",
   headingLine1: "A small team.",
   headingLine2: "Your student\u2019s",
   headingLine3: "whole story.",
@@ -19,7 +19,7 @@ export const DEFAULT_HERO_CONFIG: HeroConfig = {
   primaryBtnHref: HUBSPOT_CONSULTATION_URL,
   secondaryBtnText: "Meet Our Team",
   secondaryBtnHref: "/#team",
-  image: "/images/teams/blue-stars-team-montage.webp",
+  image: "/images/teams/hero-team-blended.webp",
   feature1: "Personalized\nGuidance",
   feature2: "Clear Application\nStrategy",
   feature3: "Support at\nEvery Step",
@@ -56,8 +56,20 @@ export const NAV_LINKS: NavItem[] = [
   { label: "Our Services", href: "/services", hasDropdown: true },
   { label: "Successes", href: "/successes" },
   { label: "Testimonials", href: "/testimonials" },
-  { label: "Blog", href: "/blogs" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
+];
+
+// One services structure everywhere: the three main services, then what is included where needed.
+export const CONTACT_INTERESTS = [
+  "College Planning",
+  "College Admissions",
+  "Art Admissions",
+  "Research and internships",
+  "Application strategy and positioning",
+  "Essay and personal statement guidance",
+  "Something else",
 ];
 
 export const NAV_RESOURCES: NavResourceItem[] = [
@@ -110,7 +122,7 @@ export const NAV_RESOURCES: NavResourceItem[] = [
     id: "blogs",
     title: "Admissions Blog & Articles",
     shortDescription: "In-depth insights, essay breakdowns, and educational strategies from counselors.",
-    href: "/blogs",
+    href: "/blog",
     badge: "Articles",
     accent: "blue",
     iconName: "newspaper",
@@ -119,7 +131,7 @@ export const NAV_RESOURCES: NavResourceItem[] = [
     id: "stories",
     title: "Student Success Stories",
     shortDescription: "Explore 50+ real admissions journeys and client transformations from 16+ years.",
-    href: "/stories",
+    href: "/testimonials",
     badge: "50+ Stories",
     accent: "green",
     iconName: "award",
@@ -271,14 +283,14 @@ export const WHY_CHOOSE_BENEFITS = [
 
 export const TESTIMONIALS: Testimonial[] = [
   {
-    id: "sandy-los-gatos",
+    id: "sandy-saratoga",
     name: "Sandy",
     title: "Trusted Guidance for All Three of Our Children",
     quote:
       "We have trusted Blue Stars with all three of our children. Our first was admitted to NYU Stern, our second to UC Berkeley, and our third was admitted to both Stanford and Harvard. Each child is completely different, and Blue Stars found the story true to each of them. We are deeply grateful for their guidance throughout each journey.",
     image: "/images/person/person1.png",
-    authorRole: "Blue Stars Parent, Los Gatos, CA",
-    location: "Los Gatos, CA",
+    authorRole: "Blue Stars Parent · Saratoga, CA",
+    location: "Saratoga, CA",
     admittedTo: "NYU Stern, UC Berkeley, Stanford & Harvard",
     rating: 5,
     accent: "blue",
@@ -295,7 +307,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "Helen has been an absolute gift to our family over the past four years. From the beginning, she respected my daughter’s clarity of purpose and academic direction, supporting her goals rather than trying to reshape her into someone else for the sake of admissions optics.",
     image: "/images/person/person2.png",
-    authorRole: "Parent of Student Accepted to Washington University ED",
+    authorRole: "Blue Stars Parent",
     location: "United States",
     admittedTo: "Washington University in St. Louis (ED)",
     rating: 5,
@@ -315,7 +327,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "When I first started working with Blue Stars, I wasn’t completely sure I wanted to pursue art. She encouraged me to immerse myself in the art world by visiting art museums and listening to podcasts. With Blue Stars’ guidance during the college admissions process, I was admitted into my dream school, RISD!",
     image: "/images/person/person3.png",
-    authorRole: "Blue Stars Student, Gunn High School, Palo Alto, CA",
+    authorRole: "Blue Stars Student · Palo Alto, CA",
     location: "Palo Alto, CA",
     admittedTo: "Rhode Island School of Design (RISD)",
     rating: 5,
@@ -325,7 +337,7 @@ export const TESTIMONIALS: Testimonial[] = [
       "With Blue Stars’ guidance during the college admissions process, I was admitted into my dream school, RISD! I was very nervous because the applications felt overwhelming at first, but it became easier to complete everything once it was broken down into specific tasks. Blue Stars gave me lots of excellent feedback on my essays, and I became more confident in what I wanted to convey in my writing.",
       "Not only did Blue Stars help me academically, but she also enthusiastically instilled me with valuable life skills that I will take into the future.",
     ],
-    tags: ["RISD Dream School", "Gunn High School", "Art Portfolio"],
+    tags: ["RISD", "Art Portfolio"],
   },
   {
     id: "adrian-brown-env",
@@ -353,7 +365,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
     title: "Harvard, Stanford, CMU, NYU & More: Blue Stars 2026 Admissions Results",
     description: "Explore the standout early and regular decision results, top scholarship awards, and strategic insights.",
     image: "/images/resources/guides/Ivy_League_Top_20_Admissions_Playbook.png",
-    readMoreHref: "/blogs/college-admissions-results-2026-blue-stars",
+    readMoreHref: "/blog/college-admissions-results-2026-blue-stars",
     category: "Admissions Strategy",
   },
   {
@@ -361,7 +373,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
     title: "The CS Job Crisis: What Parents & Students Must Know About STEM Careers",
     description: "Strategic insights into AI-resistant majors, tech job market shifts, and high-impact undergraduate positioning.",
     image: "/images/services/research-internships/Original_Independent_Research_Capstone.png",
-    readMoreHref: "/blogs/cs-job-crisis-future-of-stem-careers-2026",
+    readMoreHref: "/blog/cs-job-crisis-future-of-stem-careers-2026",
     category: "STEM & Research",
   },
   {
@@ -369,7 +381,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
     title: "Demystifying the University of California Personal Insight Questions",
     description: "A comprehensive guide to answering all 8 UC PIQ prompts, avoiding cliché traps, and highlighting authentic impact.",
     image: "/images/services/essay-guidance/Deep_Dive_Narrative_Brainstorming.png",
-    readMoreHref: "/blogs/demystifying-the-uc-personal-insight-questions",
+    readMoreHref: "/blog/demystifying-the-uc-personal-insight-questions",
     category: "UC PIQs & Essays",
   },
 ];
@@ -424,7 +436,7 @@ export const DEFAULT_ANNOUNCEMENTS: Announcement[] = [
     message: "Explore our newly published student success case studies and accepted essays for Stanford, WashU, RISD & UC Berkeley.",
     badge: "NEW RESULTS",
     linkText: "Explore Student Stories",
-    linkUrl: "/stories",
+    linkUrl: "/testimonials",
     type: "success",
     isActive: true,
     priority: 6,

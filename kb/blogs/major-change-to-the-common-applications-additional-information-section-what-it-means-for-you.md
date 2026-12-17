@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Major Change to the Common Application's Additional Information Section: What It Means for You"
 description: "Each year, the Common App undergoes slight modifications, but this year, one change in particular could significantly impact how students present themselves to admissions committees. The Big Change: Reduced Word Limit from 650 to 300 Words Previously, students could use up to 650 words in the Additional Information section to provide context about extenuating circumstances, unique experiences, or anything that didn't fit elsewhere in their application. However, for the 2024-2025 application cycle, the word limit has been cut by more than half-students now have only 300 words to work with. This is a big shift. The Additional Information section has long […]"
-resource: "/blogs/major-change-to-the-common-applications-additional-information-section-what-it-means-for-you"
+resource: "/blog/major-change-to-the-common-applications-additional-information-section-what-it-means-for-you"
 tags: ["UC PIQs & Essays", "Application Essay Writing"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

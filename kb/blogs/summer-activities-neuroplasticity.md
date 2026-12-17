@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Summer Activities & Neuroplasticity!"
 description: "The pandemic did not stop us from helping our students craft exciting, engaged summer activities"
-resource: "/blogs/summer-activities-neuroplasticity"
+resource: "/blog/summer-activities-neuroplasticity"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

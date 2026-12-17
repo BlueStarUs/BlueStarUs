@@ -40,7 +40,7 @@ const GENERAL_SERVICES_FAQS = [
   {
     question: "How do I choose which service package is right for my student?",
     answer:
-      "During your initial consultation, our senior advisors evaluate your student's current grade level, academic profile, and specific timeline to recommend whether our comprehensive multi-year planning, research mentorship, or targeted application package is the best fit.",
+      "During your initial consultation, our senior counselors review your student's current grade level, academic profile, and specific timeline to recommend whether our comprehensive multi-year planning, research mentorship, or targeted application package is the best fit.",
   },
   {
     question: "Do you offer combined or comprehensive full-cycle packages?",
@@ -50,7 +50,7 @@ const GENERAL_SERVICES_FAQS = [
   {
     question: "Who works directly with my student?",
     answer:
-      "Each student is paired with a primary senior admissions consultant alongside a specialized writing coach and strategists overseen by our founder, Dr. Amy Morgenstern.",
+      "Each family works with one dedicated senior counselor, with writing support from our team and oversight from our founder, Dr. Amy Morgenstern.",
   },
   {
     question: "Are your services available remotely for non-California families?",

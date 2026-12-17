@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Students Admitted to 29 Prestigious Summer Courses"
 description: "We are thrilled to announce that our 9th-11th graders have been accepted into 29 selective summer courses this year."
-resource: "/blogs/students-admitted-to-29-prestigious-summer-courses"
+resource: "/blog/students-admitted-to-29-prestigious-summer-courses"
 tags: ["Admissions Strategy", "Extracurriculars &amp; Summer Programs"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -48,7 +48,7 @@ Find out more about our exhaustive database of hundreds of summer opportunities!
 
 In addition to summer programs, Blue Stars has secured exclusive relationships with vendors offering unique internship and research opportunities. These opportunities give students unparalleled access to real-world experiences that enhance their academic and professional profiles.
 
-Click here for a free, 30-minute consultation to find out more about our customized summer planning!
+Click here for a consultation to find out more about our customized summer planning!
 
 Science, Technology, Engineering, and Mathematics (STEM)
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Essential Questions to Ask Before You Hire a College Counselor"
 description: "Choosing the right college counselor can be a daunting task for families. To ease this process, we've compiled essential questions for you to ask"
-resource: "/blogs/essential-questions-to-ask-before-you-hire-a-college-counselor"
+resource: "/blog/essential-questions-to-ask-before-you-hire-a-college-counselor"
 tags: ["Expert Interviews", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "30 Blue Stars Students Admitted to Top UCs and Private Schools: UCLA, Stanford, Cambridge, RISD, and More!"
 description: "We are delighted to announce that 30 Blue Stars Admissions Consulting applicants gained admission this year into a variety of top universities"
-resource: "/blogs/30-blue-stars-students-admitted-to-top-ucs-and-private-schools-ucla-stanford-cambridge-risd-and-more"
+resource: "/blog/30-blue-stars-students-admitted-to-top-ucs-and-private-schools-ucla-stanford-cambridge-risd-and-more"
 tags: ["Art Admissions", "Art Admissions", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "My Favorite Mentor During High School, 'Dr. M' (Liana)"
 resource: "/stories/liana-nyu-liberal-studies"
-tags: ["NYU", "Los Gatos High", "Behind-the-Scenes Leader", "Late Night Coaching", "Ivy League & Elite"]
+tags: ["NYU", "Behind-the-Scenes Leader", "Late Night Coaching", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Los Gatos High School
+Blue Stars Student
 Los Gatos, CA
 Admitted to: New York University (NYU) Liberal Studies Program
 

@@ -240,7 +240,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                 }}
                 placeholder="Search articles by keyword, topic, or school..."
                 aria-label="Search articles by keyword, topic, or school"
-                className="w-full pl-12 pr-11 py-3.5 rounded-full bg-white border border-[#e3dccf] text-sm text-brand-ink placeholder:text-brand-text/60 focus:outline-none focus:ring-2 focus:ring-brand-blue/25 focus:border-brand-ink transition-all font-sans"
+                className="w-full pl-12 pr-11 py-3.5 rounded-full bg-white border border-brand-border text-sm text-brand-ink placeholder:text-brand-text/60 focus:outline-none focus:ring-2 focus:ring-brand-blue/25 focus:border-brand-ink transition-all font-sans"
               />
               {searchInput && (
                 <button
@@ -283,10 +283,10 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                   aria-selected={isSelected}
                   onClick={() => setSelectedCategory(category)}
                   className={cn(
-                    "px-4 sm:px-5 py-2 rounded-full text-[12.5px] sm:text-[13px] font-semibold font-sans whitespace-nowrap transition-colors duration-200 flex-shrink-0",
+                    "px-4 sm:px-5 py-2 rounded-[6px] text-[12.5px] sm:text-[13px] font-semibold font-sans whitespace-nowrap transition-colors duration-200 flex-shrink-0",
                     isSelected
                       ? "bg-brand-ink text-white"
-                      : "bg-white text-brand-ink/80 hover:text-brand-ink hover:border-brand-ink/40 border border-[#e3dccf]"
+                      : "bg-white text-brand-ink/80 hover:text-brand-ink hover:border-brand-ink/40 border border-brand-border"
                   )}
                 >
                   {category}
@@ -302,7 +302,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
         {/* Featured Post Card (Hero Banner on Page 1 Default) */}
         {featuredPost && (
           <div className="mb-10 sm:mb-14">
-            <div className="group relative rounded-[22px] bg-white border border-[#ece6db] overflow-hidden shadow-[0_14px_44px_rgba(18,48,90,0.08)] hover:shadow-[0_24px_60px_rgba(18,48,90,0.14)] transition-shadow duration-300">
+            <div className="group relative rounded-[10px] bg-white border border-brand-border overflow-hidden transition-shadow duration-300">
               <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
                 {/* Image side */}
                 <div className="lg:col-span-6 relative min-h-[260px] sm:min-h-[340px] lg:min-h-[400px] overflow-hidden bg-brand-sky">
@@ -319,7 +319,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                   
                   {/* Floating Badge */}
                   <div className="absolute top-4 left-4 z-10">
-                    <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.16em] font-sans bg-white/95 text-brand-ink shadow-md backdrop-blur-sm">
+                    <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[6px] text-[11px] font-semibold uppercase tracking-[0.16em] font-sans bg-white/95 text-brand-ink backdrop-blur-sm">
                       <span>Featured</span>
                     </span>
                   </div>
@@ -342,7 +342,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                     {/* Title */}
                     <h2 className="text-[26px] sm:text-[32px] leading-[1.15] text-brand-ink mb-4 group-hover:text-brand-blue transition-colors">
                       <Link
-                        href={`/blogs/${featuredPost.slug}`}
+                        href={`/blog/${featuredPost.slug}`}
                         onClick={() => {
                           if (debouncedQuery) {
                             trackSearchResultClick(featuredPost.slug, featuredPost.title, debouncedQuery);
@@ -364,7 +364,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                         {featuredPost.tags.slice(0, 3).map((tag) => (
                           <span
                             key={tag}
-                            className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-brand-ivory border border-[#ece6db] text-xs font-medium text-[#5b6472]"
+                            className="inline-flex items-center gap-1 px-3 py-1 rounded-[6px] bg-brand-ivory border border-brand-border text-xs font-medium text-[#5b6472]"
                           >
                             {tag}
                           </span>
@@ -374,7 +374,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                   </div>
 
                   {/* Author & Read More Button */}
-                  <div className="pt-5 border-t border-[#ece6db] flex items-center justify-between gap-4">
+                  <div className="pt-5 border-t border-brand-border flex items-center justify-between gap-4">
                     <div className="flex items-center gap-2.5">
                       <div className="relative w-9 h-9 rounded-full overflow-hidden bg-brand-sky border border-brand-blue/30 flex items-center justify-center">
                         {featuredPost.author?.avatar ? (
@@ -396,19 +396,19 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                           {featuredPost.author?.name || "Dr. Amy Morgenstern"}
                         </span>
                         <span className="block text-xs text-brand-text font-sans mt-0.5">
-                          {featuredPost.author?.role || "Admissions Consultant"}
+                          {featuredPost.author?.role || "College counselor"}
                         </span>
                       </div>
                     </div>
 
                     <Link
-                      href={`/blogs/${featuredPost.slug}`}
+                      href={`/blog/${featuredPost.slug}`}
                       onClick={() => {
                         if (debouncedQuery) {
                           trackSearchResultClick(featuredPost.slug, featuredPost.title, debouncedQuery);
                         }
                       }}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-ink text-white text-[13px] font-semibold tracking-wide group-hover:bg-brand-ink transition-colors duration-200"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-brand-ink text-white text-[13px] font-semibold tracking-wide group-hover:bg-brand-ink transition-colors duration-200"
                     >
                       <span>Read Article</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
@@ -432,11 +432,11 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                 return (
                   <article
                     key={post.slug}
-                    className="group bg-white rounded-[18px] border border-[#ece6db] hover:border-brand-blue/30 hover:shadow-[0_16px_40px_rgba(18,48,90,0.12)] transition-all duration-300 flex flex-col overflow-hidden"
+                    className="group bg-white rounded-[10px] border border-brand-border hover:border-brand-blue/30 transition-all duration-300 flex flex-col overflow-hidden"
                   >
                     {/* Post Cover Image */}
                     <Link
-                      href={`/blogs/${post.slug}`}
+                      href={`/blog/${post.slug}`}
                       onClick={() => {
                         if (debouncedQuery) {
                           trackSearchResultClick(post.slug, post.title, debouncedQuery);
@@ -453,7 +453,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                       <div className="absolute top-3 left-3 z-10">
-                        <span className="px-3 py-1 rounded-full text-[10.5px] font-semibold uppercase tracking-[0.14em] font-sans bg-white/95 text-brand-ink shadow-xs backdrop-blur-xs">
+                        <span className="px-3 py-1 rounded-[6px] text-[10.5px] font-semibold uppercase tracking-[0.14em] font-sans bg-white/95 text-brand-ink backdrop-blur-xs">
                           {post.category}
                         </span>
                       </div>
@@ -472,7 +472,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                         {/* Title */}
                         <h3 className="font-display text-[20px] sm:text-[21px] !font-medium text-brand-ink group-hover:text-brand-blue transition-colors line-clamp-2 leading-[1.25] mb-3">
                           <Link
-                            href={`/blogs/${post.slug}`}
+                            href={`/blog/${post.slug}`}
                             onClick={() => {
                               if (debouncedQuery) {
                                 trackSearchResultClick(post.slug, post.title, debouncedQuery);
@@ -490,7 +490,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                       </div>
 
                       {/* Author & Link footer */}
-                      <div className="pt-4 border-t border-[#ece6db] flex items-center justify-between gap-3">
+                      <div className="pt-4 border-t border-brand-border flex items-center justify-between gap-3">
                         <div className="flex items-center gap-2 min-w-0">
                           <div className="relative w-6 h-6 rounded-full overflow-hidden bg-brand-sky flex-shrink-0 flex items-center justify-center">
                             {post.author?.avatar ? (
@@ -513,7 +513,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                         </div>
 
                         <Link
-                          href={`/blogs/${post.slug}`}
+                          href={`/blog/${post.slug}`}
                           onClick={() => {
                             if (debouncedQuery) {
                               trackSearchResultClick(post.slug, post.title, debouncedQuery);
@@ -534,7 +534,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
 
             {/* Pagination Controls */}
             {totalPages > 1 && (
-              <div className="mt-12 sm:mt-16 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-[#e3dccf]">
+              <div className="mt-12 sm:mt-16 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-brand-border">
                 <div className="text-xs sm:text-sm text-brand-text font-sans">
                   Showing{" "}
                   <span className="font-bold text-brand-navy">
@@ -557,7 +557,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                     type="button"
                     onClick={() => handlePageChange(currentPage - 1)}
                     disabled={currentPage === 1}
-                    className="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-[#e3dccf] bg-white text-[13px] font-semibold font-sans text-brand-ink hover:bg-brand-ink hover:text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-brand-ink transition-colors"
+                    className="inline-flex items-center gap-1 px-4 py-2 rounded-[6px] border border-brand-border bg-white text-[13px] font-semibold font-sans text-brand-ink hover:bg-brand-ink hover:text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-brand-ink transition-colors"
                     aria-label="Previous page"
                   >
                     <ChevronLeft className="w-4 h-4" />
@@ -589,7 +589,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                           "w-9 h-9 rounded-full text-[13px] font-semibold font-sans transition-colors",
                           isActive
                             ? "bg-brand-ink text-white"
-                            : "bg-white text-brand-ink border border-[#e3dccf] hover:border-brand-ink/50"
+                            : "bg-white text-brand-ink border border-brand-border hover:border-brand-ink/50"
                         )}
                         aria-current={isActive ? "page" : undefined}
                       >
@@ -603,7 +603,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                     type="button"
                     onClick={() => handlePageChange(currentPage + 1)}
                     disabled={currentPage === totalPages}
-                    className="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-[#e3dccf] bg-white text-[13px] font-semibold font-sans text-brand-ink hover:bg-brand-ink hover:text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-brand-ink transition-colors"
+                    className="inline-flex items-center gap-1 px-4 py-2 rounded-[6px] border border-brand-border bg-white text-[13px] font-semibold font-sans text-brand-ink hover:bg-brand-ink hover:text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-brand-ink transition-colors"
                     aria-label="Next page"
                   >
                     <span className="hidden sm:inline">Next</span>
@@ -615,7 +615,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
           </div>
         ) : (
           /* Responsive Empty Search & Filter State */
-          <div className="text-center py-16 px-6 bg-white rounded-[22px] border border-[#ece6db] max-w-2xl mx-auto my-6">
+          <div className="text-center py-16 px-6 bg-white rounded-[10px] border border-brand-border max-w-2xl mx-auto my-6">
             <div className="w-14 h-14 rounded-full bg-brand-sky/80 text-brand-blue grid place-items-center mx-auto mb-4 border border-brand-blue/20">
               <FilterX className="w-6 h-6" />
             </div>
@@ -637,7 +637,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
                 <button
                   type="button"
                   onClick={handleClearSearch}
-                  className="px-5 py-2.5 rounded-full border border-[#e3dccf] bg-white text-brand-ink font-semibold text-[13px] hover:border-brand-ink/50 transition-colors"
+                  className="px-5 py-2.5 rounded-[6px] border border-brand-border bg-white text-brand-ink font-semibold text-[13px] hover:border-brand-ink/50 transition-colors"
                 >
                   Clear Search Query
                 </button>
@@ -645,7 +645,7 @@ export function BlogListing({ initialPosts }: BlogListingProps) {
               <button
                 type="button"
                 onClick={handleResetAll}
-                className="px-6 py-2.5 rounded-full bg-brand-ink text-white font-semibold text-[13px] hover:bg-brand-ink transition-colors"
+                className="px-6 py-2.5 rounded-[6px] bg-brand-ink text-white font-semibold text-[13px] hover:bg-brand-ink transition-colors"
               >
                 Reset All Filters
               </button>

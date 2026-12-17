@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Harvard, Stanford, CMU, NYU & More: Blue Stars 2026 Admissions Results"
 description: "Discover Blue Stars Admissions' 2026 admissions results, featuring Harvard, Stanford, Cornell ED, CMU CS, NYU Stern, WashU, scholarships, and more."
-resource: "/blogs/college-admissions-results-2026-blue-stars"
+resource: "/blog/college-admissions-results-2026-blue-stars"
 tags: ["Admissions Strategy", "College Admissions Tips", "Ivy League", "Student Success", "Undergraduate Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -177,4 +177,4 @@ Our 2026 results weren't a coincidence - they were the result of early engagemen
 
 Contact us today to start building your student's path to college success.
 
-Book A Free Consultation!
+Book A Consultation!

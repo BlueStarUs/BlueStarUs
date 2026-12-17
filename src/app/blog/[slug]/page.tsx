@@ -16,7 +16,6 @@ import {
   BookOpen,
   ArrowLeft,
   User,
-  Compass,
   FileText,
 } from "lucide-react";
 import { CTA } from "@/components/sections/CTA";
@@ -56,7 +55,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const canonicalUrl = `https://bluestars.us/blogs/${post.slug}`;
+  const canonicalUrl = `https://bluestars.us/blog/${post.slug}`;
   const ogImage = post.coverImage || "/images/blogs/blogs1.png";
   const publishedIso = post.dateIso || new Date(post.publishedAt).toISOString();
 
@@ -423,9 +422,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
   const breadcrumbsList = [
     { name: "Home", url: "/" },
-    { name: "Blogs", url: "/blogs" },
-    { name: post.category, url: `/blogs?category=${encodeURIComponent(post.category)}` },
-    { name: post.title, url: `/blogs/${post.slug}` },
+    { name: "Blog", url: "/blog" },
+    { name: post.category, url: `/blog?category=${encodeURIComponent(post.category)}` },
+    { name: post.title, url: `/blog/${post.slug}` },
   ];
 
   return (
@@ -433,7 +432,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
       <ArticleJsonLd
         title={post.title}
         description={post.excerpt}
-        url={`https://bluestars.us/blogs/${post.slug}`}
+        url={`https://bluestars.us/blog/${post.slug}`}
         imageUrl={effectiveCoverImage}
         datePublished={post.dateIso || post.publishedAt}
         dateModified={post.dateIso || post.publishedAt}
@@ -445,7 +444,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
       <BreadcrumbJsonLd items={breadcrumbsList} />
 
       {/* Main Article Content Container */}
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-7 lg:py-9">
+      <div className="bs-container py-5 sm:py-7 lg:py-9">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           {/* Main Article Body (8 cols) */}
           <div className="lg:col-span-8 min-w-0">
@@ -455,12 +454,12 @@ export default async function SingleBlogPage({ params }: PageProps) {
                 Home
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-brand-text/50 flex-shrink-0" />
-              <Link href="/blogs" className="hover:text-brand-blue transition-colors">
+              <Link href="/blog" className="hover:text-brand-blue transition-colors">
                 Blogs
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-brand-text/50 flex-shrink-0" />
               <Link
-                href={`/blogs?category=${encodeURIComponent(post.category)}`}
+                href={`/blog?category=${encodeURIComponent(post.category)}`}
                 className="text-brand-blue font-semibold hover:underline truncate max-w-[240px] sm:max-w-none"
               >
                 {post.category}
@@ -469,7 +468,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
             {/* 2. Category Badge */}
             <div className="mb-2.5">
-              <span className="inline-flex items-center px-3 py-1 rounded-[5px] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading bg-brand-sky text-brand-blue border border-brand-blue/20 shadow-2xs">
+              <span className="inline-flex items-center px-3 py-1 rounded-[6px] text-xs sm:text-[13px] font-bold uppercase tracking-wider font-heading bg-brand-sky text-brand-blue border border-brand-blue/20">
                 {post.category}
               </span>
             </div>
@@ -487,11 +486,11 @@ export default async function SingleBlogPage({ params }: PageProps) {
             )}
 
             {/* 5. Responsive Meta Bar: Author, Role, Date, Read Time & Social Share */}
-            <div className="p-3.5 sm:p-4 rounded-[5px] bg-[#f5f1ea] border border-brand-border/80 mb-5 sm:mb-6 shadow-2xs">
+            <div className="p-3.5 sm:p-4 rounded-[6px] bg-brand-mist border border-brand-border/80 mb-5 sm:mb-6">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 sm:gap-4">
                 {/* Author Info + Date & Read Time */}
                 <div className="flex items-center gap-3 min-w-0">
-                  <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden bg-brand-sky text-brand-blue border border-brand-blue/30 flex items-center justify-center flex-shrink-0 shadow-xs">
+                  <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden bg-brand-sky text-brand-blue border border-brand-blue/30 flex items-center justify-center flex-shrink-0">
                     {post.author?.avatar ? (
                       <Image
                         src={post.author.avatar}
@@ -534,7 +533,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
             {/* 6. Featured Hero Image (with fallback) */}
             {effectiveCoverImage && (
-              <div className="relative w-full h-[220px] sm:h-[320px] md:h-[380px] lg:h-[420px] rounded-[5px] overflow-hidden shadow-card border border-brand-border mb-6 bg-brand-sky">
+              <div className="relative w-full h-[220px] sm:h-[320px] md:h-[380px] lg:h-[420px] rounded-[6px] overflow-hidden border border-brand-border mb-6 bg-brand-sky">
                 <BlogImageWithFallback
                   src={effectiveCoverImage}
                   fallbackSrc={fallbackImage}
@@ -549,9 +548,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
             {/* 7. Key Strategic Takeaways Box (if present) */}
             {post.keyTakeaways && post.keyTakeaways.length > 0 && (
-              <div className="bg-gradient-to-r from-brand-sky/70 via-brand-bg/90 to-brand-sky/40 border border-brand-blue/30 rounded-[5px] p-4 sm:p-5 mb-6 shadow-xs">
+              <div className="bg-gradient-to-r from-brand-sky/70 via-brand-bg/90 to-brand-sky/40 border border-brand-blue/30 rounded-[6px] p-4 sm:p-5 mb-6">
                 <div className="flex items-center gap-2 mb-2.5">
-                  <div className="w-6 h-6 rounded-[5px] bg-brand-ink text-white grid place-items-center flex-shrink-0 shadow-xs">
+                  <div className="w-6 h-6 rounded-[6px] bg-brand-ink text-white grid place-items-center flex-shrink-0">
                     <Sparkles className="w-3.5 h-3.5" />
                   </div>
                   <h2 className="text-sm sm:text-base font-bold font-heading text-brand-navy tracking-tight">
@@ -575,24 +574,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
             {/* 8. Rich Article Body Content (Optimized typography, tight spacing, contained images) */}
             {processedContentHtml ? (
               <div
-                className="blog-content prose max-w-none text-brand-text font-sans text-[16px] sm:text-[17px] leading-[1.75] sm:leading-[1.8]
-                  prose-headings:font-heading prose-headings:text-brand-blue prose-headings:font-extrabold prose-headings:tracking-tight
-                  prose-h2:text-xl sm:prose-h2:text-2xl md:prose-h2:text-[26px] prose-h2:mt-7 sm:prose-h2:mt-9 prose-h2:mb-3 prose-h2:border-b prose-h2:border-brand-border/70 prose-h2:pb-2 prose-h2:text-brand-blue
-                  prose-h3:text-lg sm:prose-h3:text-xl md:prose-h3:text-[22px] prose-h3:mt-6 sm:prose-h3:mt-7 prose-h3:mb-2.5 prose-h3:text-brand-blue
-                  prose-h4:text-base sm:prose-h4:text-lg md:prose-h4:text-[19px] prose-h4:mt-4 sm:prose-h4:mt-5 prose-h4:mb-2 prose-h4:text-brand-blue
-                  prose-p:mt-0 prose-p:mb-3.5 sm:prose-p:mb-4
-                  prose-strong:text-brand-navy prose-strong:font-bold
-                  prose-b:text-brand-navy prose-b:font-bold
-                  prose-a:text-brand-blue prose-a:font-semibold hover:prose-a:underline
-                  prose-ul:my-2.5 prose-ul:space-y-1.5 prose-ul:list-disc prose-ul:pl-5
-                  prose-ol:my-2.5 prose-ol:space-y-1.5 prose-ol:list-decimal prose-ol:pl-5
-                  prose-li:text-brand-text prose-li:my-0.5 prose-li:text-[15px] sm:prose-li:text-[16px]
-                  prose-blockquote:my-4 prose-blockquote:border-l-4 prose-blockquote:border-brand-ink prose-blockquote:bg-brand-sky/40 prose-blockquote:py-3 prose-blockquote:px-4 sm:prose-blockquote:px-5 prose-blockquote:rounded-r-[5px] prose-blockquote:italic prose-blockquote:text-brand-navy
-                  prose-img:rounded-[5px] prose-img:shadow-xs prose-img:my-3 sm:prose-img:my-4 prose-img:mx-auto prose-img:max-w-full prose-img:w-auto prose-img:h-auto prose-img:max-h-[460px] prose-img:object-contain prose-img:block
-                  [&_p[id^='caption']]:text-center [&_p[id^='caption']]:text-xs sm:[&_p[id^='caption']]:text-sm [&_p[id^='caption']]:text-brand-text/80 [&_p[id^='caption']]:italic [&_p[id^='caption']]:-mt-1.5 [&_p[id^='caption']]:mb-4
-                  [&_figcaption]:text-center [&_figcaption]:text-xs sm:[&_figcaption]:text-sm [&_figcaption]:text-brand-text/80 [&_figcaption]:italic [&_figcaption]:mt-1.5 [&_figcaption]:mb-4
-                  [&_blockquote_p]:my-0 [&_blockquote_p]:text-[15px] sm:[&_blockquote_p]:text-[16.5px] [&_blockquote_p]:leading-relaxed
-                  [&_iframe]:w-full [&_iframe]:aspect-video [&_iframe]:rounded-[5px] [&_iframe]:my-4 [&_iframe]:shadow-sm"
+                className="blog-content prose max-w-none text-brand-text font-sans text-[16px] sm:text-[17px] leading-[1.75] sm:leading-[1.8] prose-headings:font-heading prose-headings:text-brand-blue prose-headings:font-extrabold prose-headings:tracking-tight prose-h2:text-xl sm:prose-h2:text-2xl md:prose-h2:text-[26px] prose-h2:mt-7 sm:prose-h2:mt-9 prose-h2:mb-3 prose-h2:border-b prose-h2:border-brand-border/70 prose-h2:pb-2 prose-h2:text-brand-blue prose-h3:text-lg sm:prose-h3:text-xl md:prose-h3:text-[22px] prose-h3:mt-6 sm:prose-h3:mt-7 prose-h3:mb-2.5 prose-h3:text-brand-blue prose-h4:text-base sm:prose-h4:text-lg md:prose-h4:text-[19px] prose-h4:mt-4 sm:prose-h4:mt-5 prose-h4:mb-2 prose-h4:text-brand-blue prose-p:mt-0 prose-p:mb-3.5 sm:prose-p:mb-4 prose-strong:text-brand-navy prose-strong:font-bold prose-b:text-brand-navy prose-b:font-bold prose-a:text-brand-blue prose-a:font-semibold hover:prose-a:underline prose-ul:my-2.5 prose-ul:space-y-1.5 prose-ul:list-disc prose-ul:pl-5 prose-ol:my-2.5 prose-ol:space-y-1.5 prose-ol:list-decimal prose-ol:pl-5 prose-li:text-brand-text prose-li:my-0.5 prose-li:text-[15px] sm:prose-li:text-[16px] prose-blockquote:my-4 prose-blockquote:border-l-4 prose-blockquote:border-brand-ink prose-blockquote:bg-brand-sky/40 prose-blockquote:py-3 prose-blockquote:px-4 sm:prose-blockquote:px-5 prose-blockquote:rounded-r-[5px] prose-blockquote:italic prose-blockquote:text-brand-navy prose-img:rounded-[5px] prose-img:shadow-xs prose-img:my-3 sm:prose-img:my-4 prose-img:mx-auto prose-img:max-w-full prose-img:w-auto prose-img:h-auto prose-img:max-h-[460px] prose-img:object-contain prose-img:block [&_p[id^='caption']]:text-center [&_p[id^='caption']]:text-xs sm:[&_p[id^='caption']]:text-sm [&_p[id^='caption']]:text-brand-text/80 [&_p[id^='caption']]:italic [&_p[id^='caption']]:-mt-1.5 [&_p[id^='caption']]:mb-4 [&_figcaption]:text-center [&_figcaption]:text-xs sm:[&_figcaption]:text-sm [&_figcaption]:text-brand-text/80 [&_figcaption]:italic [&_figcaption]:mt-1.5 [&_figcaption]:mb-4 [&_blockquote_p]:my-0 [&_blockquote_p]:text-[15px] sm:[&_blockquote_p]:text-[16.5px] [&_blockquote_p]:leading-relaxed [&_iframe]:w-full [&_iframe]:aspect-video [&_iframe]:rounded-[5px] [&_iframe]:my-4 [&_iframe]:shadow-sm"
                 dangerouslySetInnerHTML={{ __html: processedContentHtml }}
               />
             ) : (
@@ -636,7 +618,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                           </div>
 
                           {section.bullets && section.bullets.length > 0 && (
-                            <ul className="my-3 space-y-1.5 bg-brand-bg/60 p-4 rounded-[5px] border border-brand-border/60">
+                            <ul className="my-3 space-y-1.5 bg-brand-bg/60 p-4 rounded-[6px] border border-brand-border/60">
                               {section.bullets.map((bullet, bIdx) => (
                                 <li key={bIdx} className="flex items-start gap-2.5">
                                   <span className="w-2 h-2 rounded-full bg-brand-ink mt-2 flex-shrink-0" />
@@ -649,7 +631,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                           )}
 
                           {section.callout && (
-                            <div className="my-4 p-4 rounded-[5px] bg-gradient-to-r from-brand-sky/60 via-brand-bg to-brand-sky/30 border-l-4 border-brand-ink shadow-xs">
+                            <div className="my-4 p-4 rounded-[6px] bg-gradient-to-r from-brand-sky/60 via-brand-bg to-brand-sky/30 border-l-4 border-brand-ink">
                               <div className="flex items-start gap-3">
                                 {section.callout.type === "quote" ? (
                                   <Quote className="w-5 h-5 text-brand-blue flex-shrink-0 mt-0.5" />
@@ -707,7 +689,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                   {post.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs sm:text-sm font-semibold text-brand-navy bg-brand-bg hover:bg-brand-sky px-2.5 py-1 rounded-[5px] border border-brand-border/80 transition-colors"
+                      className="text-xs sm:text-sm font-semibold text-brand-navy bg-brand-bg hover:bg-brand-sky px-2.5 py-1 rounded-[6px] border border-brand-border/80 transition-colors"
                     >
                       {tag}
                     </span>
@@ -725,9 +707,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
             </div>
 
             {/* Author Attribution Card */}
-            <div className="mt-8 p-4 sm:p-5 rounded-[5px] bg-[#f5f1ea] border border-brand-border shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="mt-8 p-4 sm:p-5 rounded-[6px] bg-brand-mist border border-brand-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="flex items-center gap-3.5 min-w-0">
-                <div className="relative w-12 h-12 rounded-[5px] overflow-hidden bg-brand-sky text-brand-blue border border-brand-blue/30 flex items-center justify-center flex-shrink-0 shadow-xs">
+                <div className="relative w-12 h-12 rounded-[6px] overflow-hidden bg-brand-sky text-brand-blue border border-brand-blue/30 flex items-center justify-center flex-shrink-0">
                   {post.author?.avatar ? (
                     <Image
                       src={post.author.avatar}
@@ -755,7 +737,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
               <Link
                 href="/about#team"
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[5px] bg-white hover:bg-brand-sky text-brand-blue hover:text-brand-navy text-xs sm:text-sm font-bold font-heading transition-colors border border-brand-border flex-shrink-0 group self-start sm:self-auto"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[6px] bg-white hover:bg-brand-sky text-brand-blue hover:text-brand-navy text-xs sm:text-sm font-bold font-heading transition-colors border border-brand-border flex-shrink-0 group self-start sm:self-auto"
               >
                 <span>Meet Our Team</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -765,8 +747,8 @@ export default async function SingleBlogPage({ params }: PageProps) {
             {/* Back to Blog Listing button */}
             <div className="mt-6 flex items-center justify-between">
               <Link
-                href="/blogs"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-[5px] bg-brand-bg hover:bg-brand-sky text-brand-navy hover:text-brand-blue font-bold text-xs sm:text-sm font-heading border border-brand-border transition-colors group"
+                href="/blog"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-[6px] bg-brand-bg hover:bg-brand-sky text-brand-navy hover:text-brand-blue font-bold text-xs sm:text-sm font-heading border border-brand-border transition-colors group"
               >
                 <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-1 transition-transform" />
                 <span>Back to All Blogs</span>
@@ -778,7 +760,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
           <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
             {/* Table of Contents Card (if headings exist) */}
             {headings.length > 0 && (
-              <div className="p-5 sm:p-6 rounded-[5px] bg-white border border-brand-border shadow-xs">
+              <div className="p-5 sm:p-6 rounded-[6px] bg-white border border-brand-border">
                 <div className="flex items-center gap-2 mb-3.5 pb-2.5 border-b border-brand-border">
                   <BookOpen className="w-4 h-4 text-brand-blue" />
                   <h3 className="font-heading font-bold text-sm uppercase tracking-wider text-brand-navy">
@@ -801,9 +783,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
             )}
 
             {/* Consultation Booking Card (Direct HubSpot Meeting) */}
-            <div className="p-6 rounded-[5px] bg-brand-ink text-white shadow-card relative overflow-hidden">
+            <div className="p-6 rounded-[6px] bg-brand-ink text-white relative overflow-hidden">
               <div className="relative z-10">
-                <div className="w-9 h-9 rounded-[5px] bg-white/10 backdrop-blur-md border border-white/20 grid place-items-center mb-3.5">
+                <div className="w-9 h-9 rounded-[6px] bg-white/10 backdrop-blur-md border border-white/20 grid place-items-center mb-3.5">
                   <BrandStar className="w-4.5 h-4.5 text-white fill-white" />
                 </div>
                 <h3 className="font-heading font-extrabold text-base sm:text-lg text-white mb-2 leading-tight">
@@ -816,7 +798,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                   href={HUBSPOT_CONSULTATION_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[5px] bg-white hover:bg-[#f3eee5] text-brand-navy font-bold text-xs sm:text-sm font-heading shadow-md transition-all hover:scale-[1.02] active:scale-[0.98]"
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[6px] bg-white hover:bg-brand-mist text-brand-navy font-bold text-xs sm:text-sm font-heading transition-all hover:scale-[1.02] active:scale-[0.98]"
                 >
                   <span>Book Your Initial Consultation</span>
                   <ArrowRight className="w-3.5 h-3.5 text-brand-navy" />
@@ -825,7 +807,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
             </div>
 
             {/* Free Workbook Lead Magnet Card */}
-            <div className="p-5 sm:p-6 rounded-[5px] bg-white border border-brand-border shadow-xs">
+            <div className="p-5 sm:p-6 rounded-[6px] bg-white border border-brand-border">
               <div className="flex items-center gap-2 mb-2 text-brand-blue font-bold text-xs sm:text-[13px] uppercase tracking-wider font-heading">
                 <FileText className="w-4 h-4" />
                 <span>Free Downloadable Toolkit</span>
@@ -838,7 +820,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
               </p>
               <Link
                 href="/free-workbook"
-                className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-[5px] bg-brand-sky hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs font-heading transition-colors"
+                className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-[6px] bg-brand-sky hover:bg-brand-ink text-brand-blue hover:text-white font-bold text-xs font-heading transition-colors"
               >
                 <span>Download Free Workbook</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -846,7 +828,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
             </div>
 
             {/* Quick Article Overview */}
-            <div className="p-5 rounded-[5px] bg-[#f5f1ea] border border-brand-border/70 space-y-2.5 text-xs text-brand-text font-sans">
+            <div className="p-5 rounded-[6px] bg-brand-mist border border-brand-border/70 space-y-2.5 text-xs text-brand-text font-sans">
               <div className="flex justify-between py-1 border-b border-brand-border/40">
                 <span className="font-semibold text-brand-navy">Category:</span>
                 <span className="font-medium text-brand-blue">{post.category}</span>
@@ -884,7 +866,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
               </div>
 
               <Link
-                href="/blogs"
+                href="/blog"
                 className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-brand-blue hover:text-brand-navy font-heading group"
               >
                 <span>View All Articles</span>
@@ -900,11 +882,11 @@ export default async function SingleBlogPage({ params }: PageProps) {
                 return (
                   <article
                     key={related.slug}
-                    className="bg-white rounded-[5px] overflow-hidden shadow-xs hover:shadow-card border border-brand-border transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group"
+                    className="bg-white rounded-[6px] overflow-hidden border border-brand-border transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group"
                   >
                     <div>
                       <Link
-                        href={`/blogs/${related.slug}`}
+                        href={`/blog/${related.slug}`}
                         className="relative block w-full h-[170px] overflow-hidden bg-brand-sky"
                       >
                         <BlogImageWithFallback
@@ -916,7 +898,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                         <div className="absolute top-3 left-3 z-10">
-                          <span className="px-2 py-0.5 rounded-[5px] text-[10px] font-bold uppercase tracking-wider font-heading bg-brand-sky text-brand-blue shadow-xs">
+                          <span className="px-2 py-0.5 rounded-[6px] text-[10px] font-bold uppercase tracking-wider font-heading bg-brand-sky text-brand-blue">
                             {related.category}
                           </span>
                         </div>
@@ -930,7 +912,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
                       </div>
 
                       <h3 className="font-heading font-bold text-[16px] text-brand-navy group-hover:text-brand-blue transition-colors line-clamp-2 leading-snug mb-2">
-                        <Link href={`/blogs/${related.slug}`}>{related.title}</Link>
+                        <Link href={`/blog/${related.slug}`}>{related.title}</Link>
                       </h3>
 
                       <p className="text-xs text-brand-text font-sans line-clamp-2 leading-relaxed">
@@ -941,7 +923,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
                   <div className="p-5 pt-0">
                     <Link
-                      href={`/blogs/${related.slug}`}
+                      href={`/blog/${related.slug}`}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-blue group-hover:text-brand-navy font-heading"
                     >
                       <span>Read Article</span>

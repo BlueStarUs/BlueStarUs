@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Get Unique College Planning Ideas for your Teen!"
 description: "The Blue Stars Strategy Consultation is the foundation of our life-coaching-style college planning service."
-resource: "/blogs/unique-college-planning-ideas-strategy-consultation"
+resource: "/blog/unique-college-planning-ideas-strategy-consultation"
 tags: ["College Planning", "Blue Stars Programs", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -54,4 +54,4 @@ It's never too late to gain that coherent, yet flexible and winning vision for y
 The path to your child being admitted to their dream school begins with an effective strategy. If you've read this far, you might be feeling that you don't know what you don't know. Frankly, it's not about knowing any key fact about admissions, because every student and every admissions case is different. The key is understanding how to identify and activate a student's greatest interests and strengths. This is the core of my practice, and I love sharing my approach with families who are prepared to take the leap into an accelerated path to winning in admissions. If you'd like to keep up with current college planning news, you can sign up for our newsletter below.
 
 If you're interested in a Strategy Consultation, contact us to start the journey!
-Book A Free Meeting Today!
+Book A Meeting Today!

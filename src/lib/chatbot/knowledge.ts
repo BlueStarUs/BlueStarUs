@@ -435,7 +435,7 @@ function blogPage(b: BlogPost): KnowledgePage {
     type: "Blog Post",
     title: clean(b.title),
     description: htmlToText(b.excerpt ?? ""),
-    resource: `/blogs/${b.slug}`,
+    resource: `/blog/${b.slug}`,
     tags: [b.category, ...(b.tags ?? [])].filter(Boolean),
     aliases: [],
     sections: nonEmpty([

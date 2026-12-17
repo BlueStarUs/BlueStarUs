@@ -1,11 +1,11 @@
 ---
 type: "Success Story"
-title: "From Undecided to Highly Competitive EECS at UC Berkeley (Susan P.)"
+title: "From Undecided to Highly Competitive EECS at UC Berkeley (Susan)"
 resource: "/stories/susan-berkeley-eecs"
 tags: ["UC Berkeley EECS", "STEM Admissions", "Sibling Enrollment", "Goal Setting", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 

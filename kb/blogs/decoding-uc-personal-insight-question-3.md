@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Decoding UC Personal Insight Question 3"
 description: "We get it, it's a tricky one. But it's important to remember that this prompt is less about the grandiosity of the skill and more about the journey of developing that talent or skill."
-resource: "/blogs/decoding-uc-personal-insight-question-3"
+resource: "/blog/decoding-uc-personal-insight-question-3"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -1,15 +1,15 @@
 ---
 type: "Success Story"
-title: "Worked Miracles to Cut Down Supplemental Essays & Accepted to Dream School (Karen B.)"
+title: "Worked Miracles to Cut Down Supplemental Essays & Accepted to Dream School (Karen)"
 resource: "/stories/karen-gunn-high-miracles"
-tags: ["Gunn High", "Word-Count Miracles", "Weeks Ahead of Schedule", "Dream School", "Ivy League & Elite"]
+tags: ["Word-Count Miracles", "Weeks Ahead of Schedule", "Dream School", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Gunn High School
+Blue Stars Student
 Palo Alto, CA
 Admitted to: Dream School Acceptance
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Vital to Impressing Top Colleges is Doing Deep School Research: We'll Show You How"
 description: "In this blog post, we will guide you through a step-by-step process to conduct effective school research and impress top colleges."
-resource: "/blogs/vital-to-impressing-top-colleges-is-doing-deep-school-research-well-show-you-how"
+resource: "/blog/vital-to-impressing-top-colleges-is-doing-deep-school-research-well-show-you-how"
 tags: ["STEM & Research", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -5,11 +5,11 @@ resource: "/stories/sharon-washu-ed"
 tags: ["Early Decision", "Washington University", "Essay Timeline", "Parent Partnership", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Parent of Student Accepted to Washington University ED
+Blue Stars Parent
 United States
 Admitted to: Washington University in St. Louis (ED)
 

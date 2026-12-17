@@ -12,6 +12,7 @@ import {
   Loader2,
   Volume2,
   VolumeX,
+  MessageCircle,
 } from "lucide-react";
 import { BrandStar } from "@/components/ui/Icons";
 import { useVoiceInput } from "@/components/ui/useVoiceInput";
@@ -412,10 +413,11 @@ export function ChatBot() {
 
   return (
     <>
-      {/* Launcher: a quiet navy pill in the boutique style (no gradient, pulse or bounce). */}
+      {/* Launcher: the site's only floating element. Icon-only so it sits in the page margin and never
+          covers a link; the text label appears only on very wide screens where there is room. */}
       <div
         className={cn(
-          "fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 sm:bottom-6 sm:right-6 z-50",
+          "fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-3 sm:bottom-5 sm:right-4 z-50",
           // The open drawer has its own close button, so the launcher hides.
           isOpen && "hidden"
         )}
@@ -426,15 +428,14 @@ export function ChatBot() {
           onClick={() => setIsOpen(true)}
           aria-label="Open chat: ask a question"
           className={cn(
-            "flex items-center gap-2 pl-3.5 pr-4 py-2.5 rounded-full cursor-pointer",
-            "bg-brand-ink text-white border border-white/10",
-            "shadow-[0_6px_18px_rgba(18,48,90,0.18)] hover:bg-[#0e2547] transition-colors duration-200",
-            "font-heading font-semibold text-[13.5px] tracking-wide",
-            "focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-ink/50"
+            "flex items-center justify-center gap-2 h-12 min-w-12 px-3 2xl:px-4 rounded-[10px] cursor-pointer",
+            "bg-brand-royal text-white shadow-[0_4px_14px_rgba(2,82,105,0.25)] hover:bg-[#0d5596] transition-colors duration-200",
+            "font-sans font-semibold text-[15px]",
+            "focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-royal"
           )}
         >
-          <BrandStar className="w-4 h-4 text-white/90 fill-white/90 flex-shrink-0" />
-          <span className="leading-none">Ask a question</span>
+          <MessageCircle className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
+          <span className="hidden 2xl:inline leading-none">Ask a question</span>
         </button>
       </div>
 

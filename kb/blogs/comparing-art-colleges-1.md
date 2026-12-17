@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Comparing Art Colleges: Where to Start and What to Look For (Part I)"
 description: "The process of applying to art college can be especially overwhelming, but we've helped students like Jacob who have started from square one"
-resource: "/blogs/comparing-art-colleges-1"
+resource: "/blog/comparing-art-colleges-1"
 tags: ["Art Admissions", "Art School"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -58,4 +58,4 @@ Starting with these three means of comparison, you can easily create a list of a
 * This process involves more than just program rankings. Maybe you've seen U.S. News & World Report's list of best fine arts programs . But keep in mind this applies only to graduate schools, and shouldn't be your only means of comparison.
 
 Ready to start exploring art colleges? Contact Blue Stars to learn about advising and mentoring services for art students!
-Book A Free Meeting Today!
+Book A Meeting Today!

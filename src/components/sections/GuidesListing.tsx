@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Download,
   CheckCircle2,
@@ -66,7 +65,7 @@ export function GuidesListing() {
 
   return (
     <section className="py-12 sm:py-16 lg:py-20 bg-white">
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="bs-container">
         {/* Category Filter Pills */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-10 sm:mb-14">
           {CATEGORIES.map((cat) => {
@@ -77,10 +76,10 @@ export function GuidesListing() {
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
                 className={cn(
-                  "px-4 py-2 rounded-[5px] text-xs sm:text-[13px] font-bold font-heading transition-all duration-200 cursor-pointer border",
+                  "px-4 py-2 rounded-[6px] text-xs sm:text-[13px] font-bold font-heading transition-all duration-200 cursor-pointer border",
                   isActive
-                    ? "bg-brand-ink text-white border-brand-ink shadow-xs"
-                    : "bg-[#f5f1ea] text-brand-navy border-[#e9e3d8] hover:bg-brand-sky/60 hover:text-brand-blue"
+                    ? "bg-brand-ink text-white border-brand-ink"
+                    : "bg-brand-mist text-brand-navy border-brand-border hover:bg-brand-sky/60 hover:text-brand-blue"
                 )}
               >
                 {cat}
@@ -95,11 +94,11 @@ export function GuidesListing() {
             <div
               key={guide.id}
               id={guide.slug}
-              className="bg-white rounded-[5px] border border-[#e9e3d8] shadow-xs hover:shadow-md hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
+              className="bg-white rounded-[6px] border border-brand-border hover:border-brand-blue/40 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
             >
               <div>
                 {/* Cover Image Container */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f3eee5]">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-brand-mist">
                   <Image
                     src={guide.coverImage}
                     alt={guide.title}
@@ -110,7 +109,7 @@ export function GuidesListing() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent pointer-events-none" />
 
                   {/* Category Pill */}
-                  <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[5px] bg-[#07466f]/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
+                  <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-brand-deepTeal/90 backdrop-blur-md text-white text-[10.5px] font-bold uppercase tracking-wider font-heading border border-white/20">
                     <span>{guide.category}</span>
                   </div>
 
@@ -135,12 +134,12 @@ export function GuidesListing() {
                     {guide.subtitle}
                   </p>
 
-                  <p className="text-[15px] sm:text-[16px]  leading-[22px] text-brand-text font-sans mb-5 line-clamp-3">
+                  <p className="text-[15px] sm:text-[16px] leading-[22px] text-brand-text font-sans mb-5 line-clamp-3">
                     {guide.description}
                   </p>
 
                   {/* Key Highlights */}
-                  <div className="space-y-2 pt-4 border-t border-[#e9e3d8] mb-5">
+                  <div className="space-y-2 pt-4 border-t border-brand-border mb-5">
                     <div className="text-[14px] font-bold tracking-wider uppercase text-brand-navy font-heading">
                       What&apos;s Inside:
                     </div>
@@ -153,7 +152,7 @@ export function GuidesListing() {
                   </div>
 
                   {/* Target Audience */}
-                  <div className="p-3 rounded-[5px] bg-[#f5f1ea] border border-[#e9e3d8] text-[13.5px] text-brand-text mb-2">
+                  <div className="p-3 rounded-[6px] bg-brand-mist border border-brand-border text-[13.5px] text-brand-text mb-2">
                     <span className="font-bold text-brand-navy font-heading">Best For: </span>
                     {guide.targetAudience}
                   </div>
@@ -168,7 +167,7 @@ export function GuidesListing() {
                     setActiveGuideModal(guide);
                     setDownloadSuccess(false);
                   }}
-                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-[5px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 font-heading shadow-xs cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-[6px] text-xs sm:text-[13px] font-bold text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 font-heading cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Download Free PDF Guide</span>
@@ -186,11 +185,11 @@ export function GuidesListing() {
             aria-modal="true"
             aria-labelledby="guide-modal-title"
           >
-            <div className="bg-white rounded-[5px] max-w-lg w-full p-6 sm:p-8 shadow-[0_1px_3px_rgba(18,48,90,0.05)] border border-[#e9e3d8] relative animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto">
+            <div className="bg-white rounded-[6px] max-w-lg w-full p-6 sm:p-8 border border-brand-border relative animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto">
               <button
                 type="button"
                 onClick={() => setActiveGuideModal(null)}
-                className="absolute top-4 right-4 w-8 h-8 rounded-[5px] bg-[#f5f1ea] text-brand-navy hover:text-brand-blue grid place-items-center transition-colors focus:outline-none"
+                className="absolute top-4 right-4 w-8 h-8 rounded-[6px] bg-brand-mist text-brand-navy hover:text-brand-blue grid place-items-center transition-colors focus:outline-none"
                 aria-label="Close dialog"
               >
                 <X className="w-4 h-4" />
@@ -212,8 +211,8 @@ export function GuidesListing() {
               </p>
 
               {downloadSuccess ? (
-                <div className="p-6 rounded-[5px] bg-[#f3eee5] border border-[#2F9E5C]/30 text-center animate-in fade-in duration-200">
-                  <div className="w-12 h-12 rounded-full bg-[#2F9E5C] text-white flex items-center justify-center mx-auto mb-3 shadow-sm">
+                <div className="p-6 rounded-[6px] bg-brand-mist border border-[#2F9E5C]/30 text-center animate-in fade-in duration-200">
+                  <div className="w-12 h-12 rounded-full bg-[#2F9E5C] text-white flex items-center justify-center mx-auto mb-3">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
                   <h4 className="text-base font-bold text-brand-navy font-heading mb-1">
@@ -235,7 +234,7 @@ export function GuidesListing() {
                       placeholder="e.g. parent@example.com"
                       value={emailInput}
                       onChange={(e) => setEmailInput(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-[5px] text-sm text-brand-navy border border-[#e9e3d8] focus:border-brand-ink focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all"
+                      className="w-full px-4 py-2.5 rounded-[6px] text-sm text-brand-navy border border-brand-border focus:border-brand-ink focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all"
                     />
                   </div>
 
@@ -253,7 +252,7 @@ export function GuidesListing() {
 
                   <button
                     type="submit"
-                    className="w-full py-3 px-5 rounded-[5px] text-xs sm:text-[13.5px] font-bold font-heading text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 shadow-md cursor-pointer flex items-center justify-center gap-2"
+                    className="w-full py-3 px-5 rounded-[6px] text-xs sm:text-[13.5px] font-bold font-heading text-white bg-brand-ink hover:bg-brand-blue transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
                   >
                     <Download className="w-4 h-4" />
                     <span>Send Me the Free PDF Guide</span>

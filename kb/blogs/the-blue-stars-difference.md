@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The Blue Stars Difference"
 description: "Since founding Blue Stars in 2010, Dr. M has shaped a coaching methodology that serves as the backbone of all Blue Stars engagements, and she's created a multi-year certification program for guiding her counseling team in its master practice."
-resource: "/blogs/the-blue-stars-difference"
+resource: "/blog/the-blue-stars-difference"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

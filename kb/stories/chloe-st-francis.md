@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Discovered New Parts of Myself While Writing Essays (Chloe)"
 resource: "/stories/chloe-st-francis"
-tags: ["St. Francis High", "Insightful Comments", "Self-Discovery", "Essay Editing", "Arts & Architecture"]
+tags: ["Insightful Comments", "Self-Discovery", "Essay Editing", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, St. Francis High School
+Blue Stars Student
 Mountain View, CA
 Admitted to: Top-Choice College & Essay Excellence
 

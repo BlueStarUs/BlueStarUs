@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - The New Digital PSAT/SAT: All You Need to Know"
 description: "If your child is taking the first ever digital PSAT in October, you must have questions!"
-resource: "/blogs/webinar-the-new-digital-psat-sat-all-you-need-to-know"
+resource: "/blog/webinar-the-new-digital-psat-sat-all-you-need-to-know"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Will Offbeat Hobbies Hurt or Help Your Application?"
 description: "When the competition is stiff - as it is with college admissions - it's essential to stand out from the crowd, no doubt."
-resource: "/blogs/collegeapps-hobbies"
+resource: "/blog/collegeapps-hobbies"
 tags: ["UC PIQs & Essays", "Application Essay Writing"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -57,5 +57,5 @@ In reflecting on this curious situation, I've made a few mental notes about cont
 
 With the exception of some outliers - such as Reed, Whitman, Oberlin, Bennington, Occidental, Evergreen State, Brown, University of Chicago, Bard, Beloit, College of the Atlantic, Colorado College, and Earlham - colleges and universities have become focused on grooming students for professional connectedness. Accordingly, in preparing for your spectacular appearance on the admissions stage, your best bet is to focus on displaying professional and intellectual promise, however creatively or conventionally you define it. Once you've made that case, dazzle your audience with your special talent, sealing the deal on your uniqueness. Send your admissions officer off to lunch with a beautiful, sonorous memory of your harmonica-playing, or a chuckle from your improv video montage. Everyone welcomes icing on the cake.
 
-Want additional help putting together your college applications? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want additional help putting together your college applications? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Community Service Tips the Scales for College Applicants"
 description: "A 2018 Businesswire survey of college admissions officers found that community service can be a deciding factor when colleges are considering applicants."
-resource: "/blogs/community-service-tips-the-scales-for-college-applicants"
+resource: "/blog/community-service-tips-the-scales-for-college-applicants"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Dr. Morgenstern Speaks at National Conference on Helping Students Develop Intellectual Curiosity"
 description: "Much of the presentation was devoted to practical tips, with specific examples of how intellectual curiosity shows up in supplemental essays, application activity lists, and letters of recommendation."
-resource: "/blogs/dr-m-speaks-at-national-conference"
+resource: "/blog/dr-m-speaks-at-national-conference"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -40,4 +40,4 @@ Intellectual curiosity is an often-overlooked character trait when it comes to c
 
 Helping students become more intellectually curious is a fine art the Blue Stars team has mastered in its almost 15 years of operation.
 
-Schedule a free consultation to find out how Blue Stars can help your teen become more resilient and find their dream college.
+Schedule a consultation to find out how Blue Stars can help your teen become more resilient and find their dream college.

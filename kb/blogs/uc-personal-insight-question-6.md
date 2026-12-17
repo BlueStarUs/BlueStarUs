@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "UC Personal Insight Question 6"
 description: "Personal Insight Question 6, or PIQ 6, provides the best opportunity for applicants to showcase all of their \"fit-to-major\" activities to make the case for their chosen course of study."
-resource: "/blogs/uc-personal-insight-question-6"
+resource: "/blog/uc-personal-insight-question-6"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

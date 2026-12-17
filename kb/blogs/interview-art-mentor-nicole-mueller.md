@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Interview with Blue Stars Art Mentor Nicole Mueller"
 description: "What was your favorite thing about being an admissions officer at a top art school?"
-resource: "/blogs/interview-art-mentor-nicole-mueller"
+resource: "/blog/interview-art-mentor-nicole-mueller"
 tags: ["Art Admissions", "Art School", "Interview"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -71,5 +71,5 @@ The portfolio is one of the most important parts of your application to art coll
 
 Colleges can tell when the only work in your portfolio is from in-class assignments. They're more interested in how you push beyond this to show your original thoughts and ideas, not how well you can execute on an assignment. If you can connect your work back to something else you care deeply about, then you have a really stand-out portfolio.
 
-Ready to start exploring art colleges? Schedule to a free consultation to learn about our advising and mentoring services for art students!
-Book A Free Meeting Today!
+Ready to start exploring art colleges? Schedule a consultation to learn about our advising and mentoring services for art students!
+Book A Meeting Today!

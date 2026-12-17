@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Don't Do These Things in Your College Application Personal Statement"
 description: "Crafting a compelling college application personal statement can be daunting, but with over 15 years of expertise, Blue Stars has guided countless students to admissions success at top unive…"
-resource: "/blogs/dont-do-these-things-in-your-college-application-personal-statement"
+resource: "/blog/dont-do-these-things-in-your-college-application-personal-statement"
 tags: ["UC PIQs & Essays", "UC PIQs & Essays", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

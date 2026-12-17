@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "A Parent's Guide to the 4-Year High School Timeline for Competitive Students"
 description: "\"What's the formula?\" So many parents ask me this question. Well, help is on the way with this sample four-year high school timeline!"
-resource: "/blogs/parents-guide-high-school-timeline"
+resource: "/blog/parents-guide-high-school-timeline"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -29,4 +29,4 @@ Our sample timeline includes a list of month-by-month milestones for all four ye
 
 If you're looking for the BIG PICTURE with all of the key details laid out for you, I think you will find this timeline very helpful. I certainly hope you do!
 
-Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a free meeting with a Blue Stars counselor now!
+Want to stay in touch with Blue Stars? Sign up for our newsletter below. Interested in learning more about our services? Contact us or schedule a meeting with a Blue Stars counselor now!

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "The New Test-Optional Policy: Does It Help or Hurt Applicants? (Part I)"
 description: "No event has been more disruptive to admissions in the last 50 years than the new test-optional policy adopted by the vast majority of colleges"
-resource: "/blogs/the-new-test-optional-policy-does-it-help-or-hurt-applicants-part-i"
+resource: "/blog/the-new-test-optional-policy-does-it-help-or-hurt-applicants-part-i"
 tags: ["Art Admissions", "COVID", "SAT"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

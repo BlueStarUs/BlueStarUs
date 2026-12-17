@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Our New College Planning Workbook for 7th, 8th, and 9th Graders!"
 description: "We at Blue Stars College have created a FREE WORKBOOK with exercises to help you sketch out your plans for all four years of high school in a fun, interactive, and step-by-step way."
-resource: "/blogs/college-planning-workbook"
+resource: "/blog/college-planning-workbook"
 tags: ["College Planning", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

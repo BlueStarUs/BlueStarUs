@@ -1,15 +1,15 @@
 ---
 type: "Success Story"
-title: "The Magic of Storytelling & REA Acceptance at 4.4% Admit Rate (Laura M.)"
+title: "The Magic of Storytelling & REA Acceptance at 4.4% Admit Rate (Laura)"
 resource: "/stories/laura-mission-san-jose"
-tags: ["Mission San Jose High", "REA 4.4% Admit", "Sibling Enrollment", "Storytelling Magic", "Ivy League & Elite"]
+tags: ["REA 4.4% Admit", "Sibling Enrollment", "Storytelling Magic", "Ivy League & Elite"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Mission San Jose High School
+Blue Stars Student
 Fremont, CA
 Admitted to: Dream School REA (4.4% Admissions Rate)
 

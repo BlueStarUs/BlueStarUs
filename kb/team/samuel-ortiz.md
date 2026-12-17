@@ -1,17 +1,17 @@
 ---
 type: "Team Member"
-title: "Samuel Ortiz, College Admissions Counselor & STEM Specialist"
+title: "Samuel Ortiz, College Admissions Counselor and STEM Specialist"
 resource: "/about#team"
-tags: ["team", "College Admissions Counselor & STEM Specialist"]
+tags: ["team", "College Admissions Counselor and STEM Specialist"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Role and credentials
 
-Samuel Ortiz is College Admissions Counselor & STEM Specialist.
+Samuel Ortiz is College Admissions Counselor and STEM Specialist.
 
-B.A. & M.A. in English, Former Professor of English
+B.A. and M.A. in English, Former Professor of English
 
 # Biography
 

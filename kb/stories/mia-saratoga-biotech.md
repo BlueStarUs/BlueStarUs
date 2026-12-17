@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Finding My Place in Biotech & Acing Applications (Mia)"
 resource: "/stories/mia-saratoga-biotech"
-tags: ["Biotech Focus", "Saratoga High", "SAT Prep", "International / Hong Kong", "STEM & Engineering"]
+tags: ["Biotech Focus", "SAT Prep", "International / Hong Kong", "STEM & Engineering"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, Saratoga High School
+Blue Stars Student
 Saratoga, CA / Hong Kong
 Admitted to: Top Biotech & Pre-Med Program
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Teens Can Improve Focus with the Pomodoro Technique"
 description: "We are big fans of the Pomodoro Technique, a simple time management practice"
-resource: "/blogs/teens-can-improve-focus-with-the-pomodoro-technique"
+resource: "/blog/teens-can-improve-focus-with-the-pomodoro-technique"
 tags: ["Admissions Strategy", "Tools"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

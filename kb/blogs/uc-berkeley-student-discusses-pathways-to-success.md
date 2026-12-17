@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Pathways to Success: Tips from a Blue Stars Alum and Berkeley Undergrad"
 description: "Meet Evan Davis, a current Berkeley computer science student with a passion for shaping economic policy in the political arena."
-resource: "/blogs/uc-berkeley-student-discusses-pathways-to-success"
+resource: "/blog/uc-berkeley-student-discusses-pathways-to-success"
 tags: ["Expert Interviews", "Interview"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Webinar - AI for All: An Interdisciplinary Introduction"
 description: "Dive into the interdisciplinary world of AI with the recorded webinar 'AI for All: An Interdisciplinary Introduction.' Discover the diverse applications of AI across various fields, from education and healthcare to journalism and political science."
-resource: "/blogs/webinar-ai-for-all-an-interdisciplinary-introduction"
+resource: "/blog/webinar-ai-for-all-an-interdisciplinary-introduction"
 tags: ["Admissions Strategy", "Admissions Strategy", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

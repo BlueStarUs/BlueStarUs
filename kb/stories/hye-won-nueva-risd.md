@@ -2,14 +2,14 @@
 type: "Success Story"
 title: "Dr. M Is a Pseudonym for Miracle Worker & Admitted to RISD! (Hye-Won)"
 resource: "/stories/hye-won-nueva-risd"
-tags: ["RISD", "The Nueva School", "Sister Referral", "Beyond Cookie-Cutter", "Fresh Essays", "Arts & Architecture"]
+tags: ["RISD", "Sister Referral", "Beyond Cookie-Cutter", "Fresh Essays", "Arts & Architecture"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Story
 
-Blue Stars Student, The Nueva School
+Blue Stars Student
 San Mateo, CA
 Admitted to: Rhode Island School of Design (RISD)
 

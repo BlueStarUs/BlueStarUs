@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "News Outlets for College Planning"
 description: "Here are some news resources to help you with the college planning process:"
-resource: "/blogs/news-outlets-for-college-planning"
+resource: "/blog/news-outlets-for-college-planning"
 tags: ["College Planning", "College Planning", "Tools"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

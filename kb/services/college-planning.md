@@ -7,7 +7,7 @@ tags: ["FOUNDATIONAL ADMISSIONS SERVICE"]
 x-bluestars-aliases: ["college planning", "4 year plan", "four year roadmap", "high school planning", "8th grade", "9th grade", "freshman", "sophomore", "course selection", "extracurricular planning", "start early"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Overview
 
@@ -68,7 +68,7 @@ Creating a realistic, diagnostic-backed testing timeline to maximize SAT or ACT 
 
 # How it works
 
-01. Free 30-Min Initial Consultation & 75-Min Strategy Consultation: We begin with a complimentary 30-minute Initial Consultation, followed by a comprehensive 75-minute Strategy Consultation analyzing transcripts, diagnostic testing, extracurriculars, and personal values to map your roadmap 'The Calm Way'.
+01. Initial Consultation & 75-Min Strategy Consultation: We begin with an Initial Consultation, followed by a comprehensive 75-minute Strategy Consultation analyzing transcripts, diagnostic testing, extracurriculars, and personal values to map your roadmap 'The Calm Way'.
 02. Custom 4-Year Academic & Extracurricular Blueprint: We construct a semester-by-semester plan detailing course selections, leadership milestones, competition deadlines, and summer opportunities.
 03. Ongoing Mentorship & Project Execution: Bi-weekly or monthly 1-on-1 strategy check-ins ensure the student hits milestones, overcomes academic roadblocks, and develops independent initiatives.
 04. Refinement & College Target Identification: As the student enters junior year, we refine their college preferences, evaluate campus culture fit, and build an intentional admissions foundation.

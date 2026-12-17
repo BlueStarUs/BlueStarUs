@@ -38,7 +38,7 @@ const CASES: { q: string; expect: string[] }[] = [
   // Paraphrases in the family's own words
   { q: "my kid needs writing help for his application", expect: ["/services/essay-guidance"] },
   { q: "can someone review my personal statement", expect: ["/services/essay-guidance"] },
-  { q: "help with UC personal insight questions", expect: ["/services/essay-guidance", "/blogs/", "/resources/guides"] },
+  { q: "help with UC personal insight questions", expect: ["/services/essay-guidance", "/blog/", "/resources/guides"] },
   { q: "my daughter is in 9th grade, is it too early to start?", expect: ["/services/college-planning", "/resources/faq", BOOK] },
   { q: "when should we start planning for college", expect: ["/services/college-planning", "/resources/faq", BOOK] },
   { q: "how many colleges should my son apply to", expect: ["/resources/faq", "/services/application-strategy"] },
@@ -57,8 +57,8 @@ const CASES: { q: string; expect: string[] }[] = [
   { q: "do you have any upcoming webinars", expect: ["/events/"] },
   { q: "do you have free guides I can download", expect: ["/resources/guides"] },
   { q: "do you help with international applications", expect: [BOOK, "/resources/faq", "/services/"] },
-  { q: "do you help with scholarships and financial aid", expect: ["/resources/faq", "/services/", "/blogs/"] },
-  { q: "is the SAT required, test optional?", expect: ["/resources/faq", "/blogs/"] },
+  { q: "do you help with scholarships and financial aid", expect: ["/resources/faq", "/services/", "/blog/"] },
+  { q: "is the SAT required, test optional?", expect: ["/resources/faq", "/blog/"] },
   { q: "do you do mock interviews", expect: ["/services/"] },
   // Typos
   { q: "essy help", expect: ["/services/essay-guidance"] },

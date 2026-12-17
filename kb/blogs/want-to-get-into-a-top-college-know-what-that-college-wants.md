@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Want to Get Into a Top College? Know What That College Wants."
 description: "Assuming that all elite colleges value the same things in an applicant is an easy mistake to make. Strong GPA? Leadership? Research? While these elements matter, each top school has its own unique preferences-and understanding those preferences can make or break an application. That's where strategic admissions planning comes in. To craft a winning application, you need insider knowledge about what each institution truly prioritizes. Enter the Common Data Set (CDS)-one of the most powerful yet overlooked tools in college admissions. Cracking the Code: What Elite Schools Really Want Colleges don't randomly admit students-they follow patterns. The CDS is a standardized […]"
-resource: "/blogs/want-to-get-into-a-top-college-know-what-that-college-wants"
+resource: "/blog/want-to-get-into-a-top-college-know-what-that-college-wants"
 tags: ["UC PIQs & Essays", "Application Essay Writing", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Interview with Dr. Irena Smith - Author of The Golden Ticket: A Life in College Admissions Essays"
 description: "What is it like to live in ultra-aspirational Palo Alto, gain experience as a Stanford University admissions officer, work privately with ultra-ambitious students seeking admission to elite colleges, and mother three children who don't fit into the idealized Silicon Valley model of high-achievement?"
-resource: "/blogs/interview-with-dr-irena-smith-author-of-the-golden-ticket-a-life-in-college-admissions-essays"
+resource: "/blog/interview-with-dr-irena-smith-author-of-the-golden-ticket-a-life-in-college-admissions-essays"
 tags: ["UC PIQs & Essays", "UC PIQs & Essays", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

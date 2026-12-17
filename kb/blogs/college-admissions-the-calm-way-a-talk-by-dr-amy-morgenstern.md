@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Admissions the Calm Way - A Talk by Dr. Amy Morgenstern"
 description: "The college admissions process is constantly evolving, and it can be extremely challenging for parents and students to navigate admissions on their own."
-resource: "/blogs/college-admissions-the-calm-way-a-talk-by-dr-amy-morgenstern"
+resource: "/blog/college-admissions-the-calm-way-a-talk-by-dr-amy-morgenstern"
 tags: ["The Calm Way", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -21,4 +21,4 @@ generated:
 
 Blue Stars invites parents from local organizations and companies to meet with Dr. M for a private lecture event. Click the button below to contact us and arrange for a talk, or watch the video to get a preview of Dr. M's lecture!
 
-Book A Free Meeting Today!
+Book A Meeting Today!

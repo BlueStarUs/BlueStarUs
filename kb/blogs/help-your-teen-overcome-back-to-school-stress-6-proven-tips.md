@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Help Your Teen Overcome Back-to-School Stress: 6 Proven Tips"
 description: "It's that time again for your teen to switch gears from summer fun to the more structured rhythm of high school schedules."
-resource: "/blogs/help-your-teen-overcome-back-to-school-stress-6-proven-tips"
+resource: "/blog/help-your-teen-overcome-back-to-school-stress-6-proven-tips"
 tags: ["Student Well-Being", "Mental Health"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

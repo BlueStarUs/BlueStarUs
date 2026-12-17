@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "UCLA Admissions - 6 Important Updates"
 description: "In the intricate realm of college admissions, it is vital to stay up-to-date. At a recent meeting of the Bay Area Regional Group of the Independent Educational Consultants of America (IECA) featuring UCLA Senior Associate Director of Undergraduate Admission Karyl Brockett, Dr. Morgenstern gained new insight into UCLA admissions practices."
-resource: "/blogs/ucla-admissions-6-important-updates"
+resource: "/blog/ucla-admissions-6-important-updates"
 tags: ["College Planning", "College Admissions Tips", "College Planning"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

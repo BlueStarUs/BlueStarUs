@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "What your college admissions application says about you"
 description: "When you're completing your college admissions application, you're creating an academic and personal profile that's your \"sales pitch\""
-resource: "/blogs/what-your-college-admissions-application-says-about-you"
+resource: "/blog/what-your-college-admissions-application-says-about-you"
 tags: ["Admissions Strategy", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -71,5 +71,5 @@ The essay or essays play a very important role in admissions decisions. If the r
 
 On the other hand, the essay can compensate for shortcomings in other parts of your profile. If you received a C in physics but can tell a hilarious and insightful story about it, you will be imparting a great deal of information to your reader. Wow your reader, write something that sticks, and university doors will open. For more tips on writing the personal essay, see my September post.
 
-Want help applying college applications and the college admissions process? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want help applying college applications and the college admissions process? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

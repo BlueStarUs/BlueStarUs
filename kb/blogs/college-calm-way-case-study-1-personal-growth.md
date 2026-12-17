@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "College Admissions Calm Case Study 1: Personal Growth Leads the Way"
 description: "My advice to parents who want to approach college admissions the calm way? Forget the typical formula."
-resource: "/blogs/college-calm-way-case-study-1-personal-growth"
+resource: "/blog/college-calm-way-case-study-1-personal-growth"
 tags: ["The Calm Way", "College Admissions Tips", "The Calm Way Series"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

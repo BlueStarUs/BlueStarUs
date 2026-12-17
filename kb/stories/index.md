@@ -1,4 +1,4 @@
-* [Trusted Guidance for All Three of Our Children (Sandy)](sandy-los-gatos.md) - Success Story
+* [Trusted Guidance for All Three of Our Children (Sandy)](sandy-saratoga.md) - Success Story
 * [Calm, Structure, and a First-Choice Early Decision Acceptance (Sharon)](sharon-washu-ed.md) - Success Story
 * [With Blue Stars’ Guidance, I Was Admitted into My Dream School, RISD! (Jeanie)](jeanie-risd-arts.md) - Success Story
 * [Personalized Attention and Expert Guidance (Henry)](henry-three-children.md) - Success Story
@@ -24,21 +24,21 @@
 * [Discovered New Parts of Myself While Writing Essays (Chloe)](chloe-st-francis.md) - Success Story
 * [Unmatched Support for an Oldest Sibling in an Immigrant Family (Jeffrey)](jeffrey-mitty-high.md) - Success Story
 * [Learning to Become a Better Writer & Managing the Workload (Tyler)](tyler-los-altos-high.md) - Success Story
-* [Translating College Applications into a Journey of Self-Discovery (Thomas Q.)](thomas-foothill-high.md) - Success Story
+* [Translating College Applications into a Journey of Self-Discovery (Thomas)](thomas-foothill-high.md) - Success Story
 * [The Heavy Burden of College Applications Lifted Off My Shoulders (Jenny)](jenny-irvington-high.md) - Success Story
 * [Highly Recommend for Both Undergraduate and Graduate Admissions (Kelsey)](kelsey-harker-grad.md) - Success Story
-* [Dr. M Is So Much More than a Counselor—She’s a Life Mentor (Michael B.)](michael-b-saratoga.md) - Success Story
+* [Dr. M Is So Much More than a Counselor—She’s a Life Mentor (Michael)](michael-b-saratoga.md) - Success Story
 * [Admitted into First-Choice School, The University of Michigan! (Leslie)](leslie-michigan-first-choice.md) - Success Story
 * [From Undergrad at UC Berkeley to Stanford University Graduate School (Marithza)](marithza-berkeley-stanford.md) - Success Story
 * [Learning to Think Critically and Creatively About Myself (Aaron)](aaron-monta-vista.md) - Success Story
 * [Continuous Multitude of Opportunities & Attending Stanford University (Rose)](rose-stanford-los-altos.md) - Success Story
-* [Exceptionally Adept at Connecting with Students at a Deeper Level (Amy R.)](amy-r-parent-connection.md) - Success Story
-* [Landed a Coveted Research Position at an Ivy League Laboratory (Debra L.)](debra-ivy-lab-research.md) - Success Story
+* [Exceptionally Adept at Connecting with Students at a Deeper Level (Amy)](amy-r-parent-connection.md) - Success Story
+* [Landed a Coveted Research Position at an Ivy League Laboratory (Debra)](debra-ivy-lab-research.md) - Success Story
 * [Making an Incredibly Difficult Year More Manageable and Sane (Erwin)](erwin-pandemic-admissions.md) - Success Story
-* [The Magic of Storytelling & REA Acceptance at 4.4% Admit Rate (Laura M.)](laura-mission-san-jose.md) - Success Story
-* [A Student with a 3.5 GPA Can Also Go to a Top 20 School (Niki S.)](niki-top-20-gpa.md) - Success Story
+* [The Magic of Storytelling & REA Acceptance at 4.4% Admit Rate (Laura)](laura-mission-san-jose.md) - Success Story
+* [A Student with a 3.5 GPA Can Also Go to a Top 20 School (Niki)](niki-top-20-gpa.md) - Success Story
 * [Sharp, Incisive, Precise, and Discerning MFA Guidance (Lori)](lori-mfa-graduate.md) - Success Story
-* [From Undecided to Highly Competitive EECS at UC Berkeley (Susan P.)](susan-berkeley-eecs.md) - Success Story
+* [From Undecided to Highly Competitive EECS at UC Berkeley (Susan)](susan-berkeley-eecs.md) - Success Story
 * [Heading to UPenn to Study Computer Science (Liam)](liam-upenn-cs.md) - Success Story
 * [Wisdom, Encouragement, and Our Daughter's Swarthmore Success (Linda)](linda-swarthmore-college.md) - Success Story
 * [A Full-Tuition Scholarship to Law School (Dylan)](dylan-law-school-scholarship.md) - Success Story
@@ -46,7 +46,7 @@
 * [My Favorite Mentor During High School, 'Dr. M' (Liana)](liana-nyu-liberal-studies.md) - Success Story
 * [Accepted to Every Program: Smith SSEP, Columbia Science Honors & Swarthmore ED (Sharon)](sharon-swarthmore-columbia.md) - Success Story
 * [Tapping into Breadth of Knowledge for MS in IT and Management (Eric)](eric-ut-dallas-ms.md) - Success Story
-* [Worked Miracles to Cut Down Supplemental Essays & Accepted to Dream School (Karen B.)](karen-gunn-high-miracles.md) - Success Story
+* [Worked Miracles to Cut Down Supplemental Essays & Accepted to Dream School (Karen)](karen-gunn-high-miracles.md) - Success Story
 * [She Will NEVER Give Up on You. EVER. (HJ)](hj-mountain-view-tenacious.md) - Success Story
 * [Accepted to Duke Pratt School of Engineering & CMU with Full Scholarships (Grace)](grace-duke-cmu-scholarships.md) - Success Story
 * [Accepted to Each of the Three MFA Programs I Applied To (Dana)](dana-mfa-three-for-three.md) - Success Story

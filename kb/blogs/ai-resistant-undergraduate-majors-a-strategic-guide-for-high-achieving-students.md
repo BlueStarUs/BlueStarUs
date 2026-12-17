@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "AI-Resistant Undergraduate Majors: A Strategic Guide for High-Achieving Students"
 description: "Artificial intelligence is rapidly reshaping the early-career labor market-and not always in the ways families expect. A recent article in the Los Angeles Times drew attention to a striking trend: newly graduated computer science majors from Stanford University reporting difficulty securing entry-level roles. One statistic summarized the shift succinctly: some companies are replacing ten junior developers with two senior engineers and an AI system. The takeaway is not that computer science has lost its value, nor that elite credentials no longer matter. Rather, the article highlights a deeper structural change-one that has implications for how students choose majors, specialize, and position […]"
-resource: "/blogs/ai-resistant-undergraduate-majors-a-strategic-guide-for-high-achieving-students"
+resource: "/blog/ai-resistant-undergraduate-majors-a-strategic-guide-for-high-achieving-students"
 tags: ["Admissions Strategy", "Career", "Undergraduate Majors and Minors"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

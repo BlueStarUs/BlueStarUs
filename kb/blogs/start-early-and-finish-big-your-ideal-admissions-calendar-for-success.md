@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Start early and finish big: Your ideal admissions calendar for success!"
 description: "The key to success in admissions is giving yourselves the calendar space to to think over difficult decisions, craft unique essays, and prepare each component."
-resource: "/blogs/start-early-and-finish-big-your-ideal-admissions-calendar-for-success"
+resource: "/blog/start-early-and-finish-big-your-ideal-admissions-calendar-for-success"
 tags: ["Art Admissions", "College Admissions Tips"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -33,5 +33,5 @@ Follow these three simple steps to keep your college applications on-track for a
 
 Best of wishes for your admissions journey. If you have suggestions for blog post topics, or if you would like to reach out for more personal assistance, don't hesitate to send us a message . We provide free, private one-hour consultations on Saturdays and throughout the week, in-person in the San Francisco Bay Area or via worldwide video chat.
 
-Want more help with the college admissions process? Schedule a free consultation with Blue Stars today!
-Book A Free Meeting Today!
+Want more help with the college admissions process? Schedule a consultation with Blue Stars today!
+Book A Meeting Today!

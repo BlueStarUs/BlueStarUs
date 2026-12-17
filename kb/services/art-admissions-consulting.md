@@ -7,7 +7,7 @@ tags: ["SPECIALIZED CREATIVE SERVICE", "BFA Studio Art Programs", "Visual Arts S
 x-bluestars-aliases: ["art school", "portfolio", "art portfolio", "RISD", "design school", "MFA", "fine arts", "architecture portfolio", "film school", "art admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Overview
 
@@ -68,7 +68,7 @@ Highlighting the artistic journey, preliminary studies, creative risk-taking, an
 
 # How it works
 
-01. Free Portfolio Diagnostic & Initial Consultation: We review existing artwork, sketchbook studies, and creative ambitions to assess technical foundation and conceptual direction.
+01. Portfolio Diagnostic & Initial Consultation: We review existing artwork, sketchbook studies, and creative ambitions to assess technical foundation and conceptual direction.
 02. 75-Minute Strategy Consultation: Evaluating target art schools and university programs, identifying portfolio thematic gaps, and setting production milestones.
 03. Studio Mentorship & Project Production: Ongoing piece-by-piece studio critiques, medium experimentation, and iterative development of 12 to 20 core original works.
 04. Curatorial Selection & SlideRoom Submission: Final artwork ordering, professional high-resolution photography documentation, artist statement polish, and portal uploads.
@@ -125,14 +125,14 @@ Building a premier visual arts portfolio cannot be rushed. Developing technical 
 
 # Make Your Art Portfolio Review Stress-Free
 
-Schedule your free 30-minute portfolio diagnostic with Dr. Amy Morgenstern (MFA in contemporary art, former university faculty) to evaluate current artwork and target elite art schools.
+Schedule a portfolio diagnostic with Dr. Amy Morgenstern (MFA in contemporary art, former university faculty) to evaluate current artwork and target elite art schools.
 
-- Free 30-minute portfolio diagnostic and preliminary review
+- Portfolio diagnostic and preliminary review
 - Direct feedback from MFA-trained faculty on technique and concept
 - Clear roadmap of needed pieces, thematic series, and media variety
 - Strategic list of art school & university visual arts opportunities
 
 # What families say
 
-- "Dr. Amy's feedback transformed my portfolio. Her insights as an MFA artist pushed my conceptual boundaries. I received acceptances to RISD and Pratt with a $28,000/yr merit scholarship!" - Elena R., Admitted to RISD & Pratt Institute
-- "Blue Stars helped my son organize his artwork, write a stunning artist statement, and present his architectural drawings with absolute clarity. The guidance was indispensable." - Marcus T., Parent of Brown University Visual Arts Admit
+- "Dr. M is a pseudonym for Miracle Worker. She encouraged me to explore the depths of my ideas and experiences, which resulted in original, fresh essays. Thanks to her, I am proud to say that I will be attending Rhode Island School of Design (RISD)!" - Hye-Won, Blue Stars Student · Rhode Island School of Design (RISD)
+- "Our sessions between San Francisco and Tel Aviv were an intellectual challenge, but also great fun. Dr. Morgenstern's great advice and editing skills helped me outshine hundreds of graduate applicants and get accepted to all three programs!" - Dana, Blue Stars Student

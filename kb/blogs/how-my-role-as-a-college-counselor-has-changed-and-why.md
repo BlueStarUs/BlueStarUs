@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "How My Role as a College Counselor Has Changed, and Why"
 description: "My role as a private college counselor in the San Francisco Bay Area has shifted considerably over the last decade"
-resource: "/blogs/how-my-role-as-a-college-counselor-has-changed-and-why"
+resource: "/blog/how-my-role-as-a-college-counselor-has-changed-and-why"
 tags: ["Expert Interviews", "21st-Century Teenhood and Toxic Stress"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
@@ -28,4 +28,4 @@ Parents, for their part, still reeling from the Great Recession and completely f
 
 How is it that I've found a way to soothe and strengthen both teens and parents as they face daunting stress? You can find out in Part 2 .
 
-Book A Free Meeting Today!
+Book A Meeting Today!

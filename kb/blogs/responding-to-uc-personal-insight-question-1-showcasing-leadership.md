@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Responding to UC Personal Insight Question #1: Showcasing Leadership"
 description: "Are you ready to crack the UC Personal Insight Question #1 and showcase your leadership skills in an unforgettable essay?"
-resource: "/blogs/responding-to-uc-personal-insight-question-1-showcasing-leadership"
+resource: "/blog/responding-to-uc-personal-insight-question-1-showcasing-leadership"
 tags: ["UC PIQs & Essays", "UC Personal Insight Question"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 

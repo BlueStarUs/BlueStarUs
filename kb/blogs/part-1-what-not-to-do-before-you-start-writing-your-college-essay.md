@@ -2,11 +2,11 @@
 type: "Blog Post"
 title: "Part 1: What Not to Do Before You Start Writing Your College Essay"
 description: "Getting started on your personal statement? Before you write a single word, make sure you're not accidentally setting yourself up for stress later on. At Blue Stars, we've seen that the most…"
-resource: "/blogs/part-1-what-not-to-do-before-you-start-writing-your-college-essay"
+resource: "/blog/part-1-what-not-to-do-before-you-start-writing-your-college-essay"
 tags: ["Art Admissions", "Art Admissions", "Admissions"]
 generated:
   by: "scripts/build-kb.ts"
-  at: "2026-11-26T09:05:05.334Z"
+  at: "2026-12-17T15:24:38.746Z"
 ---
 # Key takeaways
 
