@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { CheckCircle2 } from "lucide-react";
+import { StarTick } from "@/components/motion/StarMotion";
 import { cn } from "@/lib/utils";
 import { HUBSPOT_CONSULTATION_URL } from "@/lib/constants";
 
@@ -178,7 +178,7 @@ export function FreeWorkbookSection({ className }: { className?: string }) {
             </form>
           ) : (
             <div className="py-4">
-              <CheckCircle2 className="w-10 h-10 text-brand-royal mb-4" aria-hidden="true" />
+              <StarTick className="w-14 h-14 mb-4" />
               <h3 className="font-display font-semibold !text-[22px] text-brand-ink mb-2">Your workbook is downloading</h3>
               <p className="text-[16px] mb-6">
                 Thank you, {formData.name.split(" ")[0]}. If the download did not start,{" "}

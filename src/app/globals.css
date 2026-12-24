@@ -286,6 +286,40 @@ caption,
 .bs-link:hover {
   color: var(--brand-deep-teal);
 }
+/* Signature motion: bars that grow once (see RevealOnce in components/motion/StarMotion.tsx) */
+.bs-grow {
+  width: 0;
+  transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s);
+}
+[data-shown="true"] .bs-grow {
+  width: var(--w);
+}
+.bs-grow-label {
+  left: 10px;
+  opacity: 0;
+  transition: left 1.1s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s), opacity 0.5s ease calc(var(--d, 0s) + 0.6s);
+}
+[data-shown="true"] .bs-grow-label {
+  left: calc(var(--w) + 10px);
+  opacity: 1;
+}
+.bs-grow-star {
+  opacity: 0;
+  transform: scale(0.3) rotate(-40deg);
+  transition: opacity 0.4s ease calc(var(--d, 0s) + 1s), transform 0.5s ease calc(var(--d, 0s) + 1s);
+}
+[data-shown="true"] .bs-grow-star {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bs-grow,
+  .bs-grow-label,
+  .bs-grow-star {
+    transition: none;
+  }
+}
+
 .bs-card {
   background: #fff;
   border-radius: 10px;

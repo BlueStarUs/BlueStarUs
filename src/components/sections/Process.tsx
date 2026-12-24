@@ -1,4 +1,5 @@
 import React from "react";
+import { StarTrail } from "@/components/motion/StarMotion";
 
 interface ProcessStepItem {
   stepNumber: string;
@@ -46,20 +47,27 @@ export function Process() {
           </p>
         </div>
 
-        <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
-          {GET_STARTED_STEPS.map((s) => (
-            <li key={s.stepNumber}>
-              <span
-                className="grid place-items-center w-9 h-9 rounded-full bg-brand-royal text-white text-[15px] font-semibold mb-4"
-                aria-hidden="true"
-              >
-                {Number(s.stepNumber)}
-              </span>
-              <h3 className="font-display font-semibold !text-[21px] leading-snug text-brand-ink mb-2">{s.title}</h3>
-              <p className="text-[16px] leading-[1.6] text-brand-body">{s.description}</p>
-            </li>
-          ))}
-        </ol>
+        {/* The signature star travels through the four steps and lights each number as it arrives. */}
+        <div className="relative">
+          <StarTrail duration={2600} />
+          <ol className="relative grid grid-cols-1 lg:grid-cols-4 gap-x-8 gap-y-8">
+            {GET_STARTED_STEPS.map((s) => (
+              <li key={s.stepNumber} className="grid grid-cols-[36px_minmax(0,1fr)] gap-x-4 lg:block">
+                <span
+                  data-star-anchor
+                  className="relative z-10 grid place-items-center w-9 h-9 rounded-full border-2 border-brand-royal bg-white text-brand-royal text-[15px] font-semibold lg:mb-4 transition-colors duration-500 data-[reached=true]:bg-brand-royal data-[reached=true]:text-white"
+                  aria-hidden="true"
+                >
+                  {Number(s.stepNumber)}
+                </span>
+                <div>
+                  <h3 className="font-display font-semibold !text-[21px] leading-snug text-brand-ink mb-2">{s.title}</h3>
+                  <p className="text-[16px] leading-[1.6] text-brand-body">{s.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
     </section>
   );

@@ -18,6 +18,10 @@ import { BrandStar } from "@/components/ui/Icons";
 import { ServiceDetail } from "@/lib/services-data";
 import { cn } from "@/lib/utils";
 import { PhotoBackdropSection, BackdropHeading } from "@/components/ui/PhotoBackdropSection";
+import { StarTrail } from "@/components/motion/StarMotion";
+
+// When each roadmap step happens (from the College Planning service description).
+const ROADMAP_WHEN = ["Starting in 8th to 10th grade", "Planned for all four years", "Every few weeks", "Junior year"];
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -350,59 +354,42 @@ export function CollegePlanningView({ service }: CollegePlanningViewProps) {
       {/* ========================================================
           4. METHODOLOGY SECTION (How We Guide You Step-by-Step)
           ======================================================== */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white">
+      <section className="bs-section bg-white">
         <div className="bs-container">
-          <motion.div
-            variants={fadeUpVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: false, amount: 0.2 }}
-            className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 sm:mb-16"
-          >
-            <div className="flex items-center gap-2.5 mb-2.5">
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-              <span className="text-xs sm:text-[13px] font-bold tracking-[0.14em] uppercase text-brand-blue font-heading">
-                OUR METHODOLOGY
-              </span>
-              <span className="w-6 h-[2px] bg-brand-ink rounded-full" aria-hidden="true" />
-            </div>
+          <div className="max-w-[680px] mb-10">
+            <p className="bs-label mb-3">Your four-year roadmap</p>
+            <h2 className="bs-h2 mb-4">How we guide you, step by step</h2>
+            <p className="bs-lead">
+              College planning is a multi-year journey, not an eleventh-hour sprint. Most families start with us
+              between 8th and 10th grade.
+            </p>
+          </div>
 
-            <h2 className="text-2xl sm:text-3xl md:text-[32px] lg:text-[35px] font-extrabold text-brand-navy font-heading tracking-tight leading-[32px] sm:leading-[38px] lg:leading-[42px]">
-              How We Guide You Step-by-Step
-            </h2>
-          </motion.div>
-
-          {/* 4 Step Cards */}
-          <motion.div
-            variants={staggerContainerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: false, amount: 0.1 }}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-7"
-          >
-            {service.methodology.map((step) => (
-              <motion.div
-                key={step.stepNumber}
-                variants={cardItemVariants}
-                whileHover={{ y: -5, transition: { duration: 0.2 } }}
-                className="relative rounded-[6px] bg-brand-mist border border-brand-border p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 group"
-              >
-                <div>
-                  <div className="w-10 h-10 rounded-full bg-brand-ink text-white font-extrabold text-sm font-heading grid place-items-center mb-4">
-                    {step.stepNumber}
+          {/* The roadmap: the signature star travels from the first conversation to junior year,
+              lighting each milestone as it arrives. */}
+          <div className="relative">
+            <StarTrail duration={3000} bulge={0.12} />
+            <ol className="relative grid grid-cols-1 lg:grid-cols-4 gap-x-8 gap-y-8">
+              {service.methodology.map((step, i) => (
+                <li key={step.stepNumber} className="grid grid-cols-[44px_minmax(0,1fr)] gap-x-4 lg:block">
+                  <span
+                    data-star-anchor
+                    aria-hidden="true"
+                    className="relative z-10 grid place-items-center w-11 h-11 rounded-full border-2 border-brand-royal bg-white text-brand-royal text-[16px] font-semibold lg:mb-5 transition-colors duration-500 data-[reached=true]:bg-brand-royal data-[reached=true]:text-white"
+                  >
+                    {i + 1}
+                  </span>
+                  <div>
+                    <p className="text-[15px] font-semibold !text-brand-royal mb-1.5">{ROADMAP_WHEN[i]}</p>
+                    <h3 className="font-display font-semibold !text-[21px] leading-snug text-brand-ink mb-2">
+                      {step.title.replace(/ & /g, " and ")}
+                    </h3>
+                    <p className="text-[16px] leading-[1.6] text-brand-body">{step.description}</p>
                   </div>
-
-                  <h3 className="text-[20px] sm:text-[22px] font-bold text-brand-navy font-heading mb-2 leading-snug">
-                    {step.title}
-                  </h3>
-
-                  <p className="text-[15px] sm:text-[16px] text-brand-text leading-[22px] sm:leading-[24px] font-sans">
-                    {step.description}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </section>
 

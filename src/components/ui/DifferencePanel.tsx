@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { RevealOnce, STAR_POINTS } from "@/components/motion/StarMotion";
 
 /**
  * Figures are taken from Blue Stars' published acceptance-rate comparison
@@ -57,8 +58,10 @@ export function DifferencePanel() {
           </span>
         </div>
 
+        {/* Bars grow once when the chart scrolls into view; a small star marks the end of each Blue Stars bar. */}
+        <RevealOnce>
         <ul className="rounded-[10px] bg-white/[0.06] px-4 sm:px-6 divide-y divide-white/10">
-          {ROWS.map((r) => (
+          {ROWS.map((r, ri) => (
             <li
               key={r.college}
               className="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[152px_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-3 sm:gap-x-5 py-4 sm:py-3.5"
@@ -78,21 +81,28 @@ export function DifferencePanel() {
               <div aria-hidden="true" className="order-last col-span-2 space-y-2 sm:order-none sm:col-span-1 sm:space-y-1.5">
                 <div className="relative h-2.5 rounded-full bg-white/10">
                   <div
-                    className="absolute inset-y-0 left-0 rounded-full bg-brand-mint"
-                    style={{ width: pct(r.ours) }}
-                  />
+                    className="bs-grow absolute inset-y-0 left-0 rounded-full bg-brand-mint"
+                    style={{ "--w": pct(r.ours), "--d": `${ri * 0.12}s` } as React.CSSProperties}
+                  >
+                    <svg viewBox="-1 -1 2 2" className="bs-grow-star absolute -right-[7px] top-1/2 -mt-[7px] w-[14px] h-[14px]">
+                      <polygon points={STAR_POINTS} fill="#ffffff" />
+                    </svg>
+                  </div>
                   <span
-                    className="absolute top-1/2 -translate-y-1/2 text-[13px] font-semibold text-white"
-                    style={{ left: `calc(${pct(r.ours)} + 10px)` }}
+                    className="bs-grow-label absolute top-1/2 -translate-y-1/2 pl-2 text-[13px] font-semibold text-white"
+                    style={{ "--w": pct(r.ours), "--d": `${ri * 0.12}s` } as React.CSSProperties}
                   >
                     {r.ours}%
                   </span>
                 </div>
                 <div className="relative h-2 rounded-full bg-white/10">
-                  <div className="absolute inset-y-0 left-0 rounded-full bg-white/45" style={{ width: pct(r.official) }} />
+                  <div
+                    className="bs-grow absolute inset-y-0 left-0 rounded-full bg-white/45"
+                    style={{ "--w": pct(r.official), "--d": `${ri * 0.12 + 0.15}s` } as React.CSSProperties}
+                  />
                   <span
-                    className="absolute top-1/2 -translate-y-1/2 text-[12px] text-white/75 whitespace-nowrap"
-                    style={{ left: `calc(${pct(r.official)} + 10px)` }}
+                    className="bs-grow-label absolute top-1/2 -translate-y-1/2 text-[12px] text-white/75 whitespace-nowrap"
+                    style={{ "--w": pct(r.official), "--d": `${ri * 0.12 + 0.15}s` } as React.CSSProperties}
                   >
                     {r.official}%
                   </span>
@@ -108,6 +118,7 @@ export function DifferencePanel() {
             </li>
           ))}
         </ul>
+        </RevealOnce>
 
         <Link
           href="/blog/11x-higher-than-stanfords-own-admission-rate"
