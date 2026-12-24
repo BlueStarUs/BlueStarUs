@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { StarTrail } from "@/components/motion/StarMotion";
 import { STUDENT_JOURNEYS } from "@/lib/journeys-data";
 
 /**
@@ -32,14 +33,37 @@ export function StudentJourneys() {
               <p className="mt-2 text-[15px] !text-brand-caption">{j.started}</p>
               {j.name && <p className="mt-3 text-[16px] leading-[1.6] text-brand-body">{j.name}</p>}
 
-              <ol className="mt-5 space-y-4">
-                {j.steps.map((step) => (
-                  <li key={step.when + step.text} className="text-[16px] leading-[1.6] text-brand-body">
-                    <span className="font-semibold text-brand-ink">{step.when}.</span> {step.text}
+              {/* A star walks down the journey, one step at a time, and lights up the outcome at the end. */}
+              <div className="relative mt-5">
+                <StarTrail duration={2200} delay={i * 350} starSize={7} />
+                <ol className="relative space-y-4">
+                  {j.steps.map((step) => (
+                    <li key={step.when + step.text} className="grid grid-cols-[14px_minmax(0,1fr)] gap-x-3">
+                      <span
+                        data-star-anchor
+                        aria-hidden="true"
+                        className="relative z-10 mt-[7px] w-3 h-3 rounded-full border-2 border-brand-steel bg-white transition-colors duration-500 data-[reached=true]:border-brand-royal data-[reached=true]:bg-brand-royal"
+                      />
+                      <p className="text-[16px] leading-[1.6] text-brand-body">
+                        <span className="font-semibold text-brand-ink">{step.when}.</span> {step.text}
+                      </p>
+                    </li>
+                  ))}
+                  <li className="grid grid-cols-[14px_minmax(0,1fr)] gap-x-3">
+                    <span
+                      data-star-anchor
+                      aria-hidden="true"
+                      className="relative z-10 mt-[5px] w-3.5 h-3.5 -ml-px rotate-45 border-2 border-brand-steel bg-white transition-colors duration-500 data-[reached=true]:border-brand-royal data-[reached=true]:bg-brand-royal"
+                    />
+                    <p
+                      data-star-final
+                      className="text-[16px] leading-[1.55] font-semibold !text-brand-ink transition-colors duration-700 data-[reached=true]:!text-brand-royal"
+                    >
+                      {j.outcome}
+                    </p>
                   </li>
-                ))}
-              </ol>
-              <p className="mt-5 text-[16px] leading-[1.55] font-semibold !text-brand-royal">{j.outcome}</p>
+                </ol>
+              </div>
             </li>
           ))}
         </ol>
