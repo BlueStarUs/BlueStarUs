@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { AboutHero } from "@/components/sections/AboutHero";
 import { TeamMembersGrid } from "@/components/sections/TeamMembersGrid";
+import { GuidingStarFilm } from "@/components/ui/GuidingStarFilm";
 import { CTA } from "@/components/sections/CTA";
 import { DifferencePanel, CHART_NOTE } from "@/components/ui/DifferencePanel";
 import { TEAM_MEMBERS } from "@/lib/team-data";
@@ -236,22 +237,25 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Why "Blue Stars" */}
+      {/* Why "Blue Stars", with the guiding-star film (rebuilt in code from the brand film) */}
       <section className="bs-section bg-brand-deepTeal text-white">
-        <div className="bs-container max-w-[820px]">
-          <p className="mb-3 text-[15px] font-semibold !text-brand-mint">Why &ldquo;Blue Stars&rdquo;</p>
-          <h2 className="mb-6 text-[30px] leading-[1.2] !text-white lg:text-[38px]">
-            More than our name, it&apos;s our guiding star.
-          </h2>
-          <p className="mb-5 text-[17px] leading-[1.7] !text-white/90">
-            In astronomy, blue stars burn the hottest, shine the brightest, and illuminate the farthest corners of
-            space. In our counseling practice, we believe every student possesses a distinct, powerful spark.
-          </p>
-          <p className="mb-6 text-[17px] leading-[1.7] !text-white/90">
-            Our mission is to help teens uncover that spark, develop it and share it with the world: in college
-            applications that sound like them, and in a confidence that lasts a lifetime.
-          </p>
-          <p className="text-[16px] font-semibold !text-white">Dr. Amy Morgenstern, Founder</p>
+        <div className="bs-container grid grid-cols-1 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] gap-8 lg:gap-12 items-center">
+          <div>
+            <p className="mb-3 text-[15px] font-semibold !text-brand-mint">Why &ldquo;Blue Stars&rdquo;</p>
+            <h2 className="mb-6 text-[30px] leading-[1.2] !text-white lg:text-[38px]">
+              More than our name, it&apos;s our guiding star.
+            </h2>
+            <p className="mb-5 text-[17px] leading-[1.7] !text-white/90">
+              In astronomy, blue stars burn the hottest, shine the brightest, and illuminate the farthest corners of
+              space. In our counseling practice, we believe every student possesses a distinct, powerful spark.
+            </p>
+            <p className="mb-6 text-[17px] leading-[1.7] !text-white/90">
+              Our mission is to help teens uncover that spark, develop it and share it with the world: in college
+              applications that sound like them, and in a confidence that lasts a lifetime.
+            </p>
+            <p className="text-[16px] font-semibold !text-white">Dr. Amy Morgenstern, Founder</p>
+          </div>
+          <GuidingStarFilm className="w-full" />
         </div>
       </section>
 
